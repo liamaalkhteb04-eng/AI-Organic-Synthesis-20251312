@@ -1,0 +1,897 @@
+{
+  "schema_version": "0.2",
+  "task": "yields",
+  "model": "rxn_yields",
+  "created_at": "2026-10-31T06:11:54.621303+00:00",
+  "status": "success",
+  "inference_executed": true,
+  "input_path": ".\\results\\benzocaine-live-20261031-03\\routes.json",
+  "input_sha256": "a5256cab92771f695bff3b594e7a29ff0193f343923a51090e9df6da7dab6e63",
+  "adapter_sha256": "5acee0b6e28509c2ef80cacdd0ccf1f50d64b277aba5db565098c6650d0b719c",
+  "predictions": [
+    {
+      "route_id": "route-01",
+      "step_id": "step-01",
+      "reaction_smiles": "CCOC(=O)c1ccc([N+](=O)[O-])cc1>>CCOC(=O)c1ccc(N)cc1",
+      "raw_value": 0.46616947650909424,
+      "yield_percent": 82.95371431744555,
+      "raw_output_scale": "standardized_fraction",
+      "yield_status": "predicted_not_validated",
+      "within_physical_bounds": true,
+      "input_tokens": 46,
+      "max_input_tokens": 300,
+      "input_truncated": false,
+      "applicability": "not_assessed",
+      "conditions_in_input": false
+    },
+    {
+      "route_id": "route-02",
+      "step_id": "step-01",
+      "reaction_smiles": "CCOC(=O)c1ccc(NC(C)=O)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "raw_value": 0.21513395011425018,
+      "yield_percent": 77.69549187778327,
+      "raw_output_scale": "standardized_fraction",
+      "yield_status": "predicted_not_validated",
+      "within_physical_bounds": true,
+      "input_tokens": 47,
+      "max_input_tokens": 300,
+      "input_truncated": false,
+      "applicability": "not_assessed",
+      "conditions_in_input": false
+    },
+    {
+      "route_id": "route-03",
+      "step_id": "step-01",
+      "reaction_smiles": "C[Si](C)(C)N[Si](C)(C)C.CCOC(=O)c1ccc(Br)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "raw_value": -0.1407427340745926,
+      "yield_percent": 70.24125305578036,
+      "raw_output_scale": "standardized_fraction",
+      "yield_status": "predicted_not_validated",
+      "within_physical_bounds": true,
+      "input_tokens": 59,
+      "max_input_tokens": 300,
+      "input_truncated": false,
+      "applicability": "not_assessed",
+      "conditions_in_input": false
+    },
+    {
+      "route_id": "route-04",
+      "step_id": "step-01",
+      "reaction_smiles": "CCOC(=O)c1ccc(C(=O)O)cc1.[N-]=[N+]=NP(=O)(c1ccccc1)c1ccccc1>>CCOC(=O)c1ccc(N)cc1",
+      "raw_value": -0.02788764238357544,
+      "yield_percent": 72.60513032877832,
+      "raw_output_scale": "standardized_fraction",
+      "yield_status": "predicted_not_validated",
+      "within_physical_bounds": true,
+      "input_tokens": 75,
+      "max_input_tokens": 300,
+      "input_truncated": false,
+      "applicability": "not_assessed",
+      "conditions_in_input": false
+    },
+    {
+      "route_id": "route-05",
+      "step_id": "step-01",
+      "reaction_smiles": "CC(=O)O>>CCO",
+      "raw_value": 0.2100452482700348,
+      "yield_percent": 77.58890327412914,
+      "raw_output_scale": "standardized_fraction",
+      "yield_status": "predicted_not_validated",
+      "within_physical_bounds": true,
+      "input_tokens": 13,
+      "max_input_tokens": 300,
+      "input_truncated": false,
+      "applicability": "not_assessed",
+      "conditions_in_input": false
+    },
+    {
+      "route_id": "route-05",
+      "step_id": "step-02",
+      "reaction_smiles": "CCO.Nc1ccc(C(=O)O)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "raw_value": 0.31552639603614807,
+      "yield_percent": 79.79832496878097,
+      "raw_output_scale": "standardized_fraction",
+      "yield_status": "predicted_not_validated",
+      "within_physical_bounds": true,
+      "input_tokens": 43,
+      "max_input_tokens": 300,
+      "input_truncated": false,
+      "applicability": "not_assessed",
+      "conditions_in_input": false
+    },
+    {
+      "route_id": "route-06",
+      "step_id": "step-01",
+      "reaction_smiles": "CCOC(C)=O>>CCO",
+      "raw_value": 0.29851022362709045,
+      "yield_percent": 79.44190203182289,
+      "raw_output_scale": "standardized_fraction",
+      "yield_status": "predicted_not_validated",
+      "within_physical_bounds": true,
+      "input_tokens": 15,
+      "max_input_tokens": 300,
+      "input_truncated": false,
+      "applicability": "not_assessed",
+      "conditions_in_input": false
+    },
+    {
+      "route_id": "route-06",
+      "step_id": "step-02",
+      "reaction_smiles": "CCO.Nc1ccc(C(=O)O)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "raw_value": 0.31552639603614807,
+      "yield_percent": 79.79832496878097,
+      "raw_output_scale": "standardized_fraction",
+      "yield_status": "predicted_not_validated",
+      "within_physical_bounds": true,
+      "input_tokens": 43,
+      "max_input_tokens": 300,
+      "input_truncated": false,
+      "applicability": "not_assessed",
+      "conditions_in_input": false
+    },
+    {
+      "route_id": "route-07",
+      "step_id": "step-01",
+      "reaction_smiles": "CCOCc1ccccc1>>CCO",
+      "raw_value": 0.4255966544151306,
+      "yield_percent": 82.10387076486666,
+      "raw_output_scale": "standardized_fraction",
+      "yield_status": "predicted_not_validated",
+      "within_physical_bounds": true,
+      "input_tokens": 18,
+      "max_input_tokens": 300,
+      "input_truncated": false,
+      "applicability": "not_assessed",
+      "conditions_in_input": false
+    },
+    {
+      "route_id": "route-07",
+      "step_id": "step-02",
+      "reaction_smiles": "CCO.Nc1ccc(C(=O)O)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "raw_value": 0.31552639603614807,
+      "yield_percent": 79.79832496878097,
+      "raw_output_scale": "standardized_fraction",
+      "yield_status": "predicted_not_validated",
+      "within_physical_bounds": true,
+      "input_tokens": 43,
+      "max_input_tokens": 300,
+      "input_truncated": false,
+      "applicability": "not_assessed",
+      "conditions_in_input": false
+    },
+    {
+      "route_id": "route-08",
+      "step_id": "step-01",
+      "reaction_smiles": "COC(C)=O>>CCO",
+      "raw_value": 0.15397490561008453,
+      "yield_percent": 76.41444666152056,
+      "raw_output_scale": "standardized_fraction",
+      "yield_status": "predicted_not_validated",
+      "within_physical_bounds": true,
+      "input_tokens": 14,
+      "max_input_tokens": 300,
+      "input_truncated": false,
+      "applicability": "not_assessed",
+      "conditions_in_input": false
+    },
+    {
+      "route_id": "route-08",
+      "step_id": "step-02",
+      "reaction_smiles": "CCO.Nc1ccc(C(=O)O)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "raw_value": 0.31552639603614807,
+      "yield_percent": 79.79832496878097,
+      "raw_output_scale": "standardized_fraction",
+      "yield_status": "predicted_not_validated",
+      "within_physical_bounds": true,
+      "input_tokens": 43,
+      "max_input_tokens": 300,
+      "input_truncated": false,
+      "applicability": "not_assessed",
+      "conditions_in_input": false
+    },
+    {
+      "route_id": "route-09",
+      "step_id": "step-01",
+      "reaction_smiles": "CCO[Si](C)(C)C(C)(C)C>>CCO",
+      "raw_value": 0.4711652398109436,
+      "yield_percent": 83.05835621843174,
+      "raw_output_scale": "standardized_fraction",
+      "yield_status": "predicted_not_validated",
+      "within_physical_bounds": true,
+      "input_tokens": 24,
+      "max_input_tokens": 300,
+      "input_truncated": false,
+      "applicability": "not_assessed",
+      "conditions_in_input": false
+    },
+    {
+      "route_id": "route-09",
+      "step_id": "step-02",
+      "reaction_smiles": "CCO.Nc1ccc(C(=O)O)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "raw_value": 0.31552639603614807,
+      "yield_percent": 79.79832496878097,
+      "raw_output_scale": "standardized_fraction",
+      "yield_status": "predicted_not_validated",
+      "within_physical_bounds": true,
+      "input_tokens": 43,
+      "max_input_tokens": 300,
+      "input_truncated": false,
+      "applicability": "not_assessed",
+      "conditions_in_input": false
+    },
+    {
+      "route_id": "route-10",
+      "step_id": "step-01",
+      "reaction_smiles": "CCOC(=O)c1ccc([N+](=O)[O-])cc1.CC(C)(C)OC(=O)OC(=O)OC(C)(C)C>>CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1",
+      "raw_value": -0.30631986260414124,
+      "yield_percent": 66.7730532147765,
+      "raw_output_scale": "standardized_fraction",
+      "yield_status": "predicted_not_validated",
+      "within_physical_bounds": true,
+      "input_tokens": 90,
+      "max_input_tokens": 300,
+      "input_truncated": false,
+      "applicability": "not_assessed",
+      "conditions_in_input": false
+    },
+    {
+      "route_id": "route-10",
+      "step_id": "step-02",
+      "reaction_smiles": "CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "raw_value": 0.5715302228927612,
+      "yield_percent": 85.16061406924716,
+      "raw_output_scale": "standardized_fraction",
+      "yield_status": "predicted_not_validated",
+      "within_physical_bounds": true,
+      "input_tokens": 55,
+      "max_input_tokens": 300,
+      "input_truncated": false,
+      "applicability": "not_assessed",
+      "conditions_in_input": false
+    },
+    {
+      "route_id": "route-11",
+      "step_id": "step-01",
+      "reaction_smiles": "CC(C)(C)OC(N)=O.CCOC(=O)c1ccc(Br)cc1>>CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1",
+      "raw_value": -0.17951302230358124,
+      "yield_percent": 69.4291656094912,
+      "raw_output_scale": "standardized_fraction",
+      "yield_status": "predicted_not_validated",
+      "within_physical_bounds": true,
+      "input_tokens": 71,
+      "max_input_tokens": 300,
+      "input_truncated": false,
+      "applicability": "not_assessed",
+      "conditions_in_input": false
+    },
+    {
+      "route_id": "route-11",
+      "step_id": "step-02",
+      "reaction_smiles": "CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "raw_value": 0.5715302228927612,
+      "yield_percent": 85.16061406924716,
+      "raw_output_scale": "standardized_fraction",
+      "yield_status": "predicted_not_validated",
+      "within_physical_bounds": true,
+      "input_tokens": 55,
+      "max_input_tokens": 300,
+      "input_truncated": false,
+      "applicability": "not_assessed",
+      "conditions_in_input": false
+    },
+    {
+      "route_id": "route-12",
+      "step_id": "step-01",
+      "reaction_smiles": "CC(C)(C)O.CCOC(=O)c1ccc(N=C=O)cc1>>CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1",
+      "raw_value": 0.29192715883255005,
+      "yield_percent": 79.3040123095134,
+      "raw_output_scale": "standardized_fraction",
+      "yield_status": "predicted_not_validated",
+      "within_physical_bounds": true,
+      "input_tokens": 69,
+      "max_input_tokens": 300,
+      "input_truncated": false,
+      "applicability": "not_assessed",
+      "conditions_in_input": false
+    },
+    {
+      "route_id": "route-12",
+      "step_id": "step-02",
+      "reaction_smiles": "CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "raw_value": 0.5715302228927612,
+      "yield_percent": 85.16061406924716,
+      "raw_output_scale": "standardized_fraction",
+      "yield_status": "predicted_not_validated",
+      "within_physical_bounds": true,
+      "input_tokens": 55,
+      "max_input_tokens": 300,
+      "input_truncated": false,
+      "applicability": "not_assessed",
+      "conditions_in_input": false
+    }
+  ],
+  "reason": null,
+  "input_step_mapping": [
+    {
+      "step_id": "step-01",
+      "depends_on": [],
+      "precursor_stock_flags": [
+        true
+      ],
+      "reaction_smiles": "CCOC(=O)c1ccc([N+](=O)[O-])cc1>>CCOC(=O)c1ccc(N)cc1",
+      "precursor_smiles": [
+        "CCOC(=O)c1ccc([N+](=O)[O-])cc1"
+      ],
+      "product_smiles": "CCOC(=O)c1ccc(N)cc1",
+      "metadata": {
+        "template_hash": "664f7756f7526ad6c07e82dd3b3c15f7aabccbc99837dd22105068a2cfc385b5",
+        "classification": "0.0 Unrecognized",
+        "library_occurence": 33350,
+        "policy_probability": 0.42239999771118164,
+        "policy_probability_rank": 0,
+        "policy_name": "uspto",
+        "template_code": 17064,
+        "template": "[NH2;D1;+0:1]-[c:2]>>O=[N+;H0;D3:1](-[O-])-[c:2]",
+        "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([N+:10](=[O:13])[O-:14])[cH:11][cH:12]1"
+      },
+      "caveat": "Template-derived disconnection; omitted agents were not reconstructed.",
+      "route_id": "route-01"
+    },
+    {
+      "step_id": "step-01",
+      "depends_on": [],
+      "precursor_stock_flags": [
+        true
+      ],
+      "reaction_smiles": "CCOC(=O)c1ccc(NC(C)=O)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "precursor_smiles": [
+        "CCOC(=O)c1ccc(NC(C)=O)cc1"
+      ],
+      "product_smiles": "CCOC(=O)c1ccc(N)cc1",
+      "metadata": {
+        "template_hash": "8063032398e59c77d82569a4231c9d8f1dc9cd333085943b3f9ae7b5eafd5071",
+        "classification": "0.0 Unrecognized",
+        "library_occurence": 1668,
+        "policy_probability": 0.011800000444054604,
+        "policy_probability_rank": 5,
+        "policy_name": "uspto",
+        "template_code": 21399,
+        "template": "[NH2;D1;+0:1]-[c:2]>>C-C(=O)-[NH;D2;+0:1]-[c:2]",
+        "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH:10][C:13]([CH3:14])=[O:15])[cH:11][cH:12]1"
+      },
+      "caveat": "Template-derived disconnection; omitted agents were not reconstructed.",
+      "route_id": "route-02"
+    },
+    {
+      "step_id": "step-01",
+      "depends_on": [],
+      "precursor_stock_flags": [
+        true,
+        true
+      ],
+      "reaction_smiles": "C[Si](C)(C)N[Si](C)(C)C.CCOC(=O)c1ccc(Br)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "precursor_smiles": [
+        "C[Si](C)(C)N[Si](C)(C)C",
+        "CCOC(=O)c1ccc(Br)cc1"
+      ],
+      "product_smiles": "CCOC(=O)c1ccc(N)cc1",
+      "metadata": {
+        "template_hash": "da486c14b949364bbad0a80d030bfb42636d243c23ed7c3a39e69b37c1cd5b78",
+        "classification": "0.0 Unrecognized",
+        "library_occurence": 61,
+        "policy_probability": 0.0013000000035390258,
+        "policy_probability_rank": 19,
+        "policy_name": "uspto",
+        "template_code": 36294,
+        "template": "[NH2;D1;+0:4]-[c;H0;D3;+0:1](:[c:2]):[c:3]>>Br-[c;H0;D3;+0:1](:[c:2]):[c:3].C-[Si](-C)(-C)-[NH;D2;+0:4]-[Si](-C)(-C)-C",
+        "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([Br:13])[cH:11][cH:12]1.[NH:10]([Si:14]([CH3:15])([CH3:16])[CH3:17])[Si:18]([CH3:19])([CH3:20])[CH3:21]"
+      },
+      "caveat": "Template-derived disconnection; omitted agents were not reconstructed.",
+      "route_id": "route-03"
+    },
+    {
+      "step_id": "step-01",
+      "depends_on": [],
+      "precursor_stock_flags": [
+        true,
+        true
+      ],
+      "reaction_smiles": "CCOC(=O)c1ccc(C(=O)O)cc1.[N-]=[N+]=NP(=O)(c1ccccc1)c1ccccc1>>CCOC(=O)c1ccc(N)cc1",
+      "precursor_smiles": [
+        "CCOC(=O)c1ccc(C(=O)O)cc1",
+        "[N-]=[N+]=NP(=O)(c1ccccc1)c1ccccc1"
+      ],
+      "product_smiles": "CCOC(=O)c1ccc(N)cc1",
+      "metadata": {
+        "template_hash": "ce6d7f4d8f151411474dd8b20aa72a759717b847f7a70371bc1f8953b7a24100",
+        "classification": "0.0 Unrecognized",
+        "library_occurence": 70,
+        "policy_probability": 0.00019999999494757503,
+        "policy_probability_rank": 49,
+        "policy_name": "uspto",
+        "template_code": 34347,
+        "template": "[NH2;D1;+0:4]-[c;H0;D3;+0:1](:[c:2]):[c:3]>>O-C(=O)-[c;H0;D3;+0:1](:[c:2]):[c:3].O=P(-[N;H0;D2;+0:4]=[N+]=[N-])(-c1:c:c:c:c:c:1)-c1:c:c:c:c:c:1",
+        "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([C:13]([OH:14])=[O:15])[cH:11][cH:12]1.[N:10]([P:16](=[O:17])([c:18]1[cH:19][cH:20][cH:21][cH:22][cH:23]1)[c:24]1[cH:25][cH:26][cH:27][cH:28][cH:29]1)=[N+:30]=[N-:31]"
+      },
+      "caveat": "Template-derived disconnection; omitted agents were not reconstructed.",
+      "route_id": "route-04"
+    },
+    {
+      "step_id": "step-01",
+      "depends_on": [],
+      "precursor_stock_flags": [
+        true
+      ],
+      "reaction_smiles": "CC(=O)O>>CCO",
+      "precursor_smiles": [
+        "CC(=O)O"
+      ],
+      "product_smiles": "CCO",
+      "metadata": {
+        "template_hash": "c42f96a0658c03bc12dc20efce06e66daaeccc675d73631eea24ea610a7227b8",
+        "classification": "0.0 Unrecognized",
+        "library_occurence": 3921,
+        "policy_probability": 0.09149999916553497,
+        "policy_probability_rank": 0,
+        "policy_name": "uspto",
+        "template_code": 32658,
+        "template": "[C:2]-[CH2;D2;+0:1]-[O;D1;H1:3]>>O=[C;H0;D3;+0:1](-[C:2])-[O;D1;H1:3]",
+        "mapped_reaction_smiles": "[CH3:1][CH2:2][OH:3]>>[CH3:1][C:2]([OH:3])=[O:4]"
+      },
+      "caveat": "Template-derived disconnection; omitted agents were not reconstructed.",
+      "route_id": "route-05"
+    },
+    {
+      "step_id": "step-02",
+      "depends_on": [
+        "step-01"
+      ],
+      "precursor_stock_flags": [
+        false,
+        true
+      ],
+      "reaction_smiles": "CCO.Nc1ccc(C(=O)O)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "precursor_smiles": [
+        "CCO",
+        "Nc1ccc(C(=O)O)cc1"
+      ],
+      "product_smiles": "CCOC(=O)c1ccc(N)cc1",
+      "metadata": {
+        "template_hash": "bf6bd9047791f3252d0082f87523bda9bf230f930fe417ac7de9fa8c502cbf89",
+        "classification": "0.0 Unrecognized",
+        "library_occurence": 6214,
+        "policy_probability": 0.1680999994277954,
+        "policy_probability_rank": 2,
+        "policy_name": "uspto",
+        "template_code": 31869,
+        "template": "[C:4]-[O;H0;D2;+0:5]-[C;H0;D3;+0:1](=[O;D1;H0:2])-[c:3]>>O-[C;H0;D3;+0:1](=[O;D1;H0:2])-[c:3].[C:4]-[OH;D1;+0:5]",
+        "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[C:4](=[O:5])([c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1)[OH:13].[CH3:1][CH2:2][OH:3]"
+      },
+      "caveat": "Template-derived disconnection; omitted agents were not reconstructed.",
+      "route_id": "route-05"
+    },
+    {
+      "step_id": "step-01",
+      "depends_on": [],
+      "precursor_stock_flags": [
+        true
+      ],
+      "reaction_smiles": "CCOC(C)=O>>CCO",
+      "precursor_smiles": [
+        "CCOC(C)=O"
+      ],
+      "product_smiles": "CCO",
+      "metadata": {
+        "template_hash": "13a53dfded53d8e3e9188e0a246098e61687a926572896c49176fbd03c843f33",
+        "classification": "0.0 Unrecognized",
+        "library_occurence": 5091,
+        "policy_probability": 0.07039999961853027,
+        "policy_probability_rank": 1,
+        "policy_name": "uspto",
+        "template_code": 3300,
+        "template": "[C:3]-[C:2]-[OH;D1;+0:1]>>C-C(=O)-[O;H0;D2;+0:1]-[C:2]-[C:3]",
+        "mapped_reaction_smiles": "[CH3:1][CH2:2][OH:3]>>[CH3:1][CH2:2][O:3][C:4]([CH3:5])=[O:6]"
+      },
+      "caveat": "Template-derived disconnection; omitted agents were not reconstructed.",
+      "route_id": "route-06"
+    },
+    {
+      "step_id": "step-02",
+      "depends_on": [
+        "step-01"
+      ],
+      "precursor_stock_flags": [
+        false,
+        true
+      ],
+      "reaction_smiles": "CCO.Nc1ccc(C(=O)O)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "precursor_smiles": [
+        "CCO",
+        "Nc1ccc(C(=O)O)cc1"
+      ],
+      "product_smiles": "CCOC(=O)c1ccc(N)cc1",
+      "metadata": {
+        "template_hash": "bf6bd9047791f3252d0082f87523bda9bf230f930fe417ac7de9fa8c502cbf89",
+        "classification": "0.0 Unrecognized",
+        "library_occurence": 6214,
+        "policy_probability": 0.1680999994277954,
+        "policy_probability_rank": 2,
+        "policy_name": "uspto",
+        "template_code": 31869,
+        "template": "[C:4]-[O;H0;D2;+0:5]-[C;H0;D3;+0:1](=[O;D1;H0:2])-[c:3]>>O-[C;H0;D3;+0:1](=[O;D1;H0:2])-[c:3].[C:4]-[OH;D1;+0:5]",
+        "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[C:4](=[O:5])([c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1)[OH:13].[CH3:1][CH2:2][OH:3]"
+      },
+      "caveat": "Template-derived disconnection; omitted agents were not reconstructed.",
+      "route_id": "route-06"
+    },
+    {
+      "step_id": "step-01",
+      "depends_on": [],
+      "precursor_stock_flags": [
+        true
+      ],
+      "reaction_smiles": "CCOCc1ccccc1>>CCO",
+      "precursor_smiles": [
+        "CCOCc1ccccc1"
+      ],
+      "product_smiles": "CCO",
+      "metadata": {
+        "template_hash": "81e5d479b07120952b3f1fc090d28c2998576f7437fc81cc6464bff14c12c10a",
+        "classification": "0.0 Unrecognized",
+        "library_occurence": 1954,
+        "policy_probability": 0.027899999171495438,
+        "policy_probability_rank": 3,
+        "policy_name": "uspto",
+        "template_code": 21642,
+        "template": "[C:1]-[OH;D1;+0:2]>>[C:1]-[O;H0;D2;+0:2]-C-c1:c:c:c:c:c:1",
+        "mapped_reaction_smiles": "[CH3:1][CH2:2][OH:3]>>[CH3:1][CH2:2][O:3][CH2:4][c:5]1[cH:6][cH:7][cH:8][cH:9][cH:10]1"
+      },
+      "caveat": "Template-derived disconnection; omitted agents were not reconstructed.",
+      "route_id": "route-07"
+    },
+    {
+      "step_id": "step-02",
+      "depends_on": [
+        "step-01"
+      ],
+      "precursor_stock_flags": [
+        false,
+        true
+      ],
+      "reaction_smiles": "CCO.Nc1ccc(C(=O)O)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "precursor_smiles": [
+        "CCO",
+        "Nc1ccc(C(=O)O)cc1"
+      ],
+      "product_smiles": "CCOC(=O)c1ccc(N)cc1",
+      "metadata": {
+        "template_hash": "bf6bd9047791f3252d0082f87523bda9bf230f930fe417ac7de9fa8c502cbf89",
+        "classification": "0.0 Unrecognized",
+        "library_occurence": 6214,
+        "policy_probability": 0.1680999994277954,
+        "policy_probability_rank": 2,
+        "policy_name": "uspto",
+        "template_code": 31869,
+        "template": "[C:4]-[O;H0;D2;+0:5]-[C;H0;D3;+0:1](=[O;D1;H0:2])-[c:3]>>O-[C;H0;D3;+0:1](=[O;D1;H0:2])-[c:3].[C:4]-[OH;D1;+0:5]",
+        "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[C:4](=[O:5])([c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1)[OH:13].[CH3:1][CH2:2][OH:3]"
+      },
+      "caveat": "Template-derived disconnection; omitted agents were not reconstructed.",
+      "route_id": "route-07"
+    },
+    {
+      "step_id": "step-01",
+      "depends_on": [],
+      "precursor_stock_flags": [
+        true
+      ],
+      "reaction_smiles": "COC(C)=O>>CCO",
+      "precursor_smiles": [
+        "COC(C)=O"
+      ],
+      "product_smiles": "CCO",
+      "metadata": {
+        "template_hash": "fa0d851e142c3b477b32521aea18d9f060fb648ef723206a28e37b25b71593bd",
+        "classification": "0.0 Unrecognized",
+        "library_occurence": 2881,
+        "policy_probability": 0.020099999383091927,
+        "policy_probability_rank": 5,
+        "policy_name": "uspto",
+        "template_code": 41576,
+        "template": "[C:3]-[CH2;D2;+0:2]-[OH;D1;+0:1]>>C-[O;H0;D2;+0:1]-[C;H0;D3;+0:2](=O)-[C:3]",
+        "mapped_reaction_smiles": "[CH3:1][CH2:2][OH:3]>>[CH3:1][C:2]([O:3][CH3:4])=[O:5]"
+      },
+      "caveat": "Template-derived disconnection; omitted agents were not reconstructed.",
+      "route_id": "route-08"
+    },
+    {
+      "step_id": "step-02",
+      "depends_on": [
+        "step-01"
+      ],
+      "precursor_stock_flags": [
+        false,
+        true
+      ],
+      "reaction_smiles": "CCO.Nc1ccc(C(=O)O)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "precursor_smiles": [
+        "CCO",
+        "Nc1ccc(C(=O)O)cc1"
+      ],
+      "product_smiles": "CCOC(=O)c1ccc(N)cc1",
+      "metadata": {
+        "template_hash": "bf6bd9047791f3252d0082f87523bda9bf230f930fe417ac7de9fa8c502cbf89",
+        "classification": "0.0 Unrecognized",
+        "library_occurence": 6214,
+        "policy_probability": 0.1680999994277954,
+        "policy_probability_rank": 2,
+        "policy_name": "uspto",
+        "template_code": 31869,
+        "template": "[C:4]-[O;H0;D2;+0:5]-[C;H0;D3;+0:1](=[O;D1;H0:2])-[c:3]>>O-[C;H0;D3;+0:1](=[O;D1;H0:2])-[c:3].[C:4]-[OH;D1;+0:5]",
+        "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[C:4](=[O:5])([c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1)[OH:13].[CH3:1][CH2:2][OH:3]"
+      },
+      "caveat": "Template-derived disconnection; omitted agents were not reconstructed.",
+      "route_id": "route-08"
+    },
+    {
+      "step_id": "step-01",
+      "depends_on": [],
+      "precursor_stock_flags": [
+        true
+      ],
+      "reaction_smiles": "CCO[Si](C)(C)C(C)(C)C>>CCO",
+      "precursor_smiles": [
+        "CCO[Si](C)(C)C(C)(C)C"
+      ],
+      "product_smiles": "CCO",
+      "metadata": {
+        "template_hash": "5a6df5201d3deedc0c8a2e95760ac64e7b20bed15455d053a10230fddcd650d2",
+        "classification": "0.0 Unrecognized",
+        "library_occurence": 5956,
+        "policy_probability": 0.008799999952316284,
+        "policy_probability_rank": 7,
+        "policy_name": "uspto",
+        "template_code": 15128,
+        "template": "[C:2]-[OH;D1;+0:1]>>C-C(-C)(-C)-[Si](-C)(-C)-[O;H0;D2;+0:1]-[C:2]",
+        "mapped_reaction_smiles": "[CH3:1][CH2:2][OH:3]>>[CH3:1][CH2:2][O:3][Si:4]([C:5]([CH3:6])([CH3:7])[CH3:8])([CH3:9])[CH3:10]"
+      },
+      "caveat": "Template-derived disconnection; omitted agents were not reconstructed.",
+      "route_id": "route-09"
+    },
+    {
+      "step_id": "step-02",
+      "depends_on": [
+        "step-01"
+      ],
+      "precursor_stock_flags": [
+        false,
+        true
+      ],
+      "reaction_smiles": "CCO.Nc1ccc(C(=O)O)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "precursor_smiles": [
+        "CCO",
+        "Nc1ccc(C(=O)O)cc1"
+      ],
+      "product_smiles": "CCOC(=O)c1ccc(N)cc1",
+      "metadata": {
+        "template_hash": "bf6bd9047791f3252d0082f87523bda9bf230f930fe417ac7de9fa8c502cbf89",
+        "classification": "0.0 Unrecognized",
+        "library_occurence": 6214,
+        "policy_probability": 0.1680999994277954,
+        "policy_probability_rank": 2,
+        "policy_name": "uspto",
+        "template_code": 31869,
+        "template": "[C:4]-[O;H0;D2;+0:5]-[C;H0;D3;+0:1](=[O;D1;H0:2])-[c:3]>>O-[C;H0;D3;+0:1](=[O;D1;H0:2])-[c:3].[C:4]-[OH;D1;+0:5]",
+        "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[C:4](=[O:5])([c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1)[OH:13].[CH3:1][CH2:2][OH:3]"
+      },
+      "caveat": "Template-derived disconnection; omitted agents were not reconstructed.",
+      "route_id": "route-09"
+    },
+    {
+      "step_id": "step-01",
+      "depends_on": [],
+      "precursor_stock_flags": [
+        true,
+        true
+      ],
+      "reaction_smiles": "CCOC(=O)c1ccc([N+](=O)[O-])cc1.CC(C)(C)OC(=O)OC(=O)OC(C)(C)C>>CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1",
+      "precursor_smiles": [
+        "CCOC(=O)c1ccc([N+](=O)[O-])cc1",
+        "CC(C)(C)OC(=O)OC(=O)OC(C)(C)C"
+      ],
+      "product_smiles": "CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1",
+      "metadata": {
+        "template_hash": "6c1f0998f5a1204d803a7d26455d4b60ade442865bd5ae920a2684c3975f067c",
+        "classification": "0.0 Unrecognized",
+        "library_occurence": 47,
+        "policy_probability": 0.008200000040233135,
+        "policy_probability_rank": 16,
+        "policy_name": "uspto",
+        "template_code": 18019,
+        "template": "[C;D1;H3:5]-[C:4](-[C;D1;H3:6])(-[C;D1;H3:7])-[#8:3]-[C;H0;D3;+0:1](=[O;D1;H0:2])-[NH;D2;+0:8]-[c:9]>>C-C(-C)(-C)-O-C(=O)-O-[C;H0;D3;+0:1](=[O;D1;H0:2])-[#8:3]-[C:4](-[C;D1;H3:5])(-[C;D1;H3:6])-[C;D1;H3:7].O=[N+;H0;D3:8](-[O-])-[c:9]",
+        "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH:10][C:13]([O:14][C:15]([CH3:16])([CH3:17])[CH3:18])=[O:19])[cH:11][cH:12]1>>[C:13]([O:14][C:15]([CH3:16])([CH3:17])[CH3:18])(=[O:19])[O:20][C:21]([O:22][C:23]([CH3:24])([CH3:25])[CH3:26])=[O:27].[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([N+:10](=[O:28])[O-:29])[cH:11][cH:12]1"
+      },
+      "caveat": "Template-derived disconnection; omitted agents were not reconstructed.",
+      "route_id": "route-10"
+    },
+    {
+      "step_id": "step-02",
+      "depends_on": [
+        "step-01"
+      ],
+      "precursor_stock_flags": [
+        false
+      ],
+      "reaction_smiles": "CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "precursor_smiles": [
+        "CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1"
+      ],
+      "product_smiles": "CCOC(=O)c1ccc(N)cc1",
+      "metadata": {
+        "template_hash": "303ca079c60ed19d48241eab345c45a0301370b759b04d5bf70d770b04fd164b",
+        "classification": "0.0 Unrecognized",
+        "library_occurence": 1947,
+        "policy_probability": 0.0052999998442828655,
+        "policy_probability_rank": 7,
+        "policy_name": "uspto",
+        "template_code": 8083,
+        "template": "[NH2;D1;+0:1]-[c:2]>>C-C(-C)(-C)-O-C(=O)-[NH;D2;+0:1]-[c:2]",
+        "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH:10][C:13]([O:14][C:15]([CH3:16])([CH3:17])[CH3:18])=[O:19])[cH:11][cH:12]1"
+      },
+      "caveat": "Template-derived disconnection; omitted agents were not reconstructed.",
+      "route_id": "route-10"
+    },
+    {
+      "step_id": "step-01",
+      "depends_on": [],
+      "precursor_stock_flags": [
+        true,
+        true
+      ],
+      "reaction_smiles": "CC(C)(C)OC(N)=O.CCOC(=O)c1ccc(Br)cc1>>CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1",
+      "precursor_smiles": [
+        "CC(C)(C)OC(N)=O",
+        "CCOC(=O)c1ccc(Br)cc1"
+      ],
+      "product_smiles": "CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1",
+      "metadata": {
+        "template_hash": "75721415d53dcdeab06befe74ff673721c6b194c12e47ced2154269ce281cede",
+        "classification": "0.0 Unrecognized",
+        "library_occurence": 59,
+        "policy_probability": 0.0032999999821186066,
+        "policy_probability_rank": 23,
+        "policy_name": "uspto",
+        "template_code": 19596,
+        "template": "[C;D1;H3:4]-[C:5](-[C;D1;H3:6])(-[C;D1;H3:7])-[#8:8]-[C:9](=[O;D1;H0:11])-[NH;D2;+0:10]-[c;H0;D3;+0:1](:[c:2]):[c:3]>>Br-[c;H0;D3;+0:1](:[c:2]):[c:3].[C;D1;H3:4]-[C:5](-[C;D1;H3:6])(-[C;D1;H3:7])-[#8:8]-[C:9](-[NH2;D1;+0:10])=[O;D1;H0:11]",
+        "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH:10][C:13]([O:14][C:15]([CH3:16])([CH3:17])[CH3:18])=[O:19])[cH:11][cH:12]1>>[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([Br:20])[cH:11][cH:12]1.[NH2:10][C:13]([O:14][C:15]([CH3:16])([CH3:17])[CH3:18])=[O:19]"
+      },
+      "caveat": "Template-derived disconnection; omitted agents were not reconstructed.",
+      "route_id": "route-11"
+    },
+    {
+      "step_id": "step-02",
+      "depends_on": [
+        "step-01"
+      ],
+      "precursor_stock_flags": [
+        false
+      ],
+      "reaction_smiles": "CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "precursor_smiles": [
+        "CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1"
+      ],
+      "product_smiles": "CCOC(=O)c1ccc(N)cc1",
+      "metadata": {
+        "template_hash": "303ca079c60ed19d48241eab345c45a0301370b759b04d5bf70d770b04fd164b",
+        "classification": "0.0 Unrecognized",
+        "library_occurence": 1947,
+        "policy_probability": 0.0052999998442828655,
+        "policy_probability_rank": 7,
+        "policy_name": "uspto",
+        "template_code": 8083,
+        "template": "[NH2;D1;+0:1]-[c:2]>>C-C(-C)(-C)-O-C(=O)-[NH;D2;+0:1]-[c:2]",
+        "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH:10][C:13]([O:14][C:15]([CH3:16])([CH3:17])[CH3:18])=[O:19])[cH:11][cH:12]1"
+      },
+      "caveat": "Template-derived disconnection; omitted agents were not reconstructed.",
+      "route_id": "route-11"
+    },
+    {
+      "step_id": "step-01",
+      "depends_on": [],
+      "precursor_stock_flags": [
+        true,
+        true
+      ],
+      "reaction_smiles": "CC(C)(C)O.CCOC(=O)c1ccc(N=C=O)cc1>>CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1",
+      "precursor_smiles": [
+        "CC(C)(C)O",
+        "CCOC(=O)c1ccc(N=C=O)cc1"
+      ],
+      "product_smiles": "CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1",
+      "metadata": {
+        "template_hash": "8b76950ffe2d69e2b5c3a150443a9d193a187a5fe22642a78f99bf6e6890e3b9",
+        "classification": "0.0 Unrecognized",
+        "library_occurence": 436,
+        "policy_probability": 0.003100000089034438,
+        "policy_probability_rank": 27,
+        "policy_name": "uspto",
+        "template_code": 23231,
+        "template": "[C:1]-[O;H0;D2;+0:2]-[C;H0;D3;+0:4](=[O;D1;H0:3])-[NH;D2;+0:5]-[c:6]>>[C:1]-[OH;D1;+0:2].[O;D1;H0:3]=[C;H0;D2;+0:4]=[N;H0;D2;+0:5]-[c:6]",
+        "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH:10][C:13]([O:14][C:15]([CH3:16])([CH3:17])[CH3:18])=[O:19])[cH:11][cH:12]1>>[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([N:10]=[C:13]=[O:19])[cH:11][cH:12]1.[OH:14][C:15]([CH3:16])([CH3:17])[CH3:18]"
+      },
+      "caveat": "Template-derived disconnection; omitted agents were not reconstructed.",
+      "route_id": "route-12"
+    },
+    {
+      "step_id": "step-02",
+      "depends_on": [
+        "step-01"
+      ],
+      "precursor_stock_flags": [
+        false
+      ],
+      "reaction_smiles": "CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "precursor_smiles": [
+        "CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1"
+      ],
+      "product_smiles": "CCOC(=O)c1ccc(N)cc1",
+      "metadata": {
+        "template_hash": "303ca079c60ed19d48241eab345c45a0301370b759b04d5bf70d770b04fd164b",
+        "classification": "0.0 Unrecognized",
+        "library_occurence": 1947,
+        "policy_probability": 0.0052999998442828655,
+        "policy_probability_rank": 7,
+        "policy_name": "uspto",
+        "template_code": 8083,
+        "template": "[NH2;D1;+0:1]-[c:2]>>C-C(-C)(-C)-O-C(=O)-[NH;D2;+0:1]-[c:2]",
+        "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH:10][C:13]([O:14][C:15]([CH3:16])([CH3:17])[CH3:18])=[O:19])[cH:11][cH:12]1"
+      },
+      "caveat": "Template-derived disconnection; omitted agents were not reconstructed.",
+      "route_id": "route-12"
+    }
+  ],
+  "command": [
+    "<historical external model/runtime root; not included>\\.venv-parrot\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    ".\\scripts\\predict_yields.py",
+    "--worker",
+    "rxn_yields",
+    ".\\results\\benzocaine-live-20261031-03\\routes.json",
+    ".\\configs\\runtime.json",
+    ".\\results\\benzocaine-live-20261031-03\\yields-rxn_yields.raw.json"
+  ],
+  "checkpoint_sha256": "2931dab333037a120ec4ec4de9ea91a4cd27da5caf0173b16e8b224e1c982fbb",
+  "checkpoint_metadata": {
+    "checkpoint_sha256": "2931dab333037a120ec4ec4de9ea91a4cd27da5caf0173b16e8b224e1c982fbb",
+    "training_data_reference": "https://ibm.ent.box.com/v/uspto-yields-data",
+    "training_domain": "USPTO gram-scale random split; target-specific applicability not assessed",
+    "output_scale": "standardized_fraction",
+    "normalization_reference": "https://github.com/rxn4chemistry/rxn_yields/blob/d9e6b87ce1b881978490d68bfc00021e3b48127a/training_scripts/launch_uspto_training.py",
+    "normalization_note": "Recovered from original gram random_split=train rows using the authors' preprocessing and pandas sample standard deviation. Not global-dataset substitute statistics.",
+    "source_commit": "d9e6b87ce1b881978490d68bfc00021e3b48127a",
+    "training_yield_mean": 0.7318926847478698,
+    "training_yield_std": 0.20946128682168402,
+    "training_yield_units": "fraction",
+    "std_ddof": 1,
+    "normalization_formula": "yield_percent = 100 * (raw_z * training_yield_std + training_yield_mean)",
+    "normalization_provenance": {
+      "recovered_at": "2026-10-30T13:28:49.726548+00:00",
+      "source_url": "https://ibm.ent.box.com/index.php?rm=box_download_shared_file&shared_name=p08w6nysh4ua0nqie04qnspe0unri0ll&file_id=f_682273338317",
+      "source_file": "models/rxn_yields/data/yields_above_200622.tsv",
+      "source_sha256": "0e5952a277d4fa1ba0a24b753c3cd3c7da4b2de7af24a0164226db0aeb1274f4",
+      "source_size_bytes": 95196581,
+      "source_total_rows": 197619,
+      "train_rows": 158095,
+      "test_rows": 39524,
+      "preprocessing_reference": "https://github.com/rxn4chemistry/rxn_yields/blob/d9e6b87ce1b881978490d68bfc00021e3b48127a/nbs/02_uspto_data_exploration.ipynb",
+      "training_reference": "https://github.com/rxn4chemistry/rxn_yields/blob/d9e6b87ce1b881978490d68bfc00021e3b48127a/training_scripts/launch_uspto_training.py",
+      "selection": "random_split == 'train'; calc_yield_above / 100",
+      "published_checkpoint": "uspto_gram_random_test_epochs_2_pretrained/checkpoint-19762-epoch-2",
+      "pandas_version": "3.0.1"
+    }
+  },
+  "raw_path": ".\\results\\benzocaine-live-20261031-03\\yields-rxn_yields.raw.json",
+  "applicability": "not_assessed; numeric inference does not establish target-specific validity",
+  "completed_at": "2026-10-31T06:12:18.239114+00:00",
+  "log_path": ".\\results\\benzocaine-live-20261031-03\\yields-rxn_yields.log"
+}

@@ -1,0 +1,49 @@
+{
+  "harness": "opencode",
+  "run_id": "opencode-trial-02",
+  "timestamp_utc": "2026-11-03T12:27:31Z",
+  "upstream_model": "solar-pro4-260806",
+  "upstream_status": 200,
+  "latency_ms": 14796.2,
+  "usage": {
+    "prompt_tokens": 65764,
+    "completion_tokens": 1128,
+    "total_tokens": 66892,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "estimated_api_cost_usd_ex_vat": 0.0210828,
+  "estimated_api_cost_usd_including_vat": 0.02319108,
+  "cached_input_tokens": 0,
+  "input_utf8_bytes": 201862,
+  "serialized_request_bytes": 225248,
+  "request_controls": {
+    "upstream_posts_total_max": 4,
+    "upstream_posts_this_harness_max": 2,
+    "cumulative_budget_usd": 1.0,
+    "max_input_tokens_estimate": 360000,
+    "max_output_tokens": 10000,
+    "temperature": 0,
+    "reasoning_effort": "none",
+    "tools": "disabled",
+    "retries_to_upstream": 0,
+    "removed_unsupported_request_fields": [
+      "max_completion_tokens",
+      "stream_options",
+      "tool_choice",
+      "tools"
+    ]
+  },
+  "reserved_max_cost_usd_including_vat": 0.132,
+  "transport_error_type": null,
+  "api_key_logged": false,
+  "auto_retry": false
+}

@@ -1,0 +1,32 @@
+{
+  "source_scope": "public submission derivative of verified2026-12-15 writer",
+  "unit_sources": {
+    "target": "references/evidence/files/S33__report-context.json",
+    "routes_and_steps": "references/evidence/files/S02__report-evidence.json",
+    "parrot_candidates": "references/evidence/files/S44__parrot-candidates.csv",
+    "token_identity": "references/evidence/files/S03__token-identity-evidence.json",
+    "normalization": "references/evidence/files/S02__report-evidence.json",
+    "checkpoint_eval": "references/evidence/current/reconciled-primary-facts.json",
+    "official_training_code": "references/evidence/current/source-projections.json",
+    "public_table_lookup": "references/evidence/current/source-projections.json",
+    "training_input_sample": "references/evidence/current/source-projections.json",
+    "mapping": "references/evidence/current/source-projections.json",
+    "route_tree": "references/evidence/current/reconciled-primary-facts.json",
+    "primary_literature": "references/evidence/current/source-projections.json",
+    "mcmaster_procedure": "references/evidence/files/S15__yield-improvement-review.source.txt",
+    "mopac_all_conformers": "references/evidence/files/S30__mopac_conformer_data.csv",
+    "mopac_selected": "references/evidence/files/S23__selected_conformers.csv",
+    "mopac_bonds": "analyses/mopac/optimized-bond-lengths.csv",
+    "mopac_charges": "analyses/mopac/net-atomic-charges.csv",
+    "epi_data": "references/evidence/files/S29__epi_plot_data.csv",
+    "additional_run_metadata": "references/evidence/current/reconciled-primary-facts.json",
+    "visualizer_measurements": "analyses/visualizer/visualizer-measurements.csv",
+    "visualizer_home": "references/evidence/files/S20__new_observations.csv",
+    "course_reference": "references/evidence/current/source-projections.json",
+    "citation_registry": "references/evidence/current/report-citation-registry.json",
+    "yield_review_method": "references/evidence/files/S08__applicability_method_comparison.source.txt",
+    "yield_review_steps": "references/evidence/files/S09__applicability_step_verdicts.csv",
+    "yield_review_catalog": "references/evidence/files/S13__applicability_evidence_catalog.csv"
+  },
+  "completed_manuscript_in_prompts": false
+}

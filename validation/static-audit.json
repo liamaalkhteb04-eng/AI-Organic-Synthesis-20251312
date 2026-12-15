@@ -1,0 +1,15 @@
+{
+  "broken_local_links": [],
+  "personal_absolute_path_files": [],
+  "credential_findings": [],
+  "private_files": [],
+  "python_syntax_errors": [],
+  "over100MB_files": [],
+  "final_report_changes": [],
+  "manifest_missing_or_changed": [],
+  "missing_source_units": [],
+  "report_figure_errors": [],
+  "remote_URL_availability": "not checked offline",
+  "scope": "text, JSON/source syntax, DOCX XML/links, PDF text/links/metadata; raster privacy not OCR-classified",
+  "pass": true
+}

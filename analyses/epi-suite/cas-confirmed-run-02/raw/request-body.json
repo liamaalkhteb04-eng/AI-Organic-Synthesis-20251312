@@ -1,0 +1,42 @@
+[
+  {
+    "modules": [
+      "physicalProperties"
+    ],
+    "cas": "150-13-0",
+    "smiles": "Nc1ccc(C(=O)O)cc1",
+    "chemicalName": "4-Aminobenzoic acid"
+  },
+  {
+    "modules": [
+      "physicalProperties"
+    ],
+    "cas": "64-17-5",
+    "smiles": "CCO",
+    "chemicalName": "Ethanol"
+  },
+  {
+    "modules": [
+      "physicalProperties"
+    ],
+    "cas": "64-19-7",
+    "smiles": "CC(=O)O",
+    "chemicalName": "Acetic acid"
+  },
+  {
+    "modules": [
+      "physicalProperties"
+    ],
+    "cas": "109-99-9",
+    "smiles": "C1CCOC1",
+    "chemicalName": "Tetrahydrofuran"
+  },
+  {
+    "modules": [
+      "physicalProperties"
+    ],
+    "cas": "60-29-7",
+    "smiles": "CCOCC",
+    "chemicalName": "Diethyl ether"
+  }
+]

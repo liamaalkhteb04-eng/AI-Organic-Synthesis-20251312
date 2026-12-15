@@ -1,0 +1,102 @@
+[
+  {
+    "name": "ACETIC ACID",
+    "smiles": "CC(=O)O",
+    "cas": "000064-19-7"
+  },
+  {
+    "name": "Acetic Acid",
+    "smiles": "CC(=O)O",
+    "cas": "000071-50-1"
+  },
+  {
+    "name": "Acetic acid 3,4-dimethyl-phenyl ester",
+    "smiles": "CC1=CC=C(C=C1C)OC(=O)C",
+    "cas": "022618-23-1"
+  },
+  {
+    "name": "Acetic acid 5-isopropyl-2-methyl-phenyl ester",
+    "smiles": "CC(C)C1=CC=C(C)C(=C1)OC(=O)C",
+    "cas": "006380-28-5"
+  },
+  {
+    "name": "Acetic acid acetoxy-(3-nitro-phenyl)methyl ester",
+    "smiles": "CC(=O)OC(C1=CC=CC(=C1)N(=O)=O)OC(=O)C",
+    "cas": "029949-19-7"
+  },
+  {
+    "name": "Acetic acid chlorocarbonyl-phenyl-methyl ester",
+    "smiles": "CC(=O)OC(C1=CC=CC=C1)C(=O)Cl",
+    "cas": "001638-63-7"
+  },
+  {
+    "name": "VINYL ACETATE",
+    "smiles": "C=COC(=O)C",
+    "cas": "000108-05-4"
+  },
+  {
+    "name": "ETHYL ACETATE",
+    "smiles": "CCOC(=O)C",
+    "cas": "000141-78-6"
+  },
+  {
+    "name": "ACETIC ACID HYDRAZIDE",
+    "smiles": "CC(=O)NN",
+    "cas": "001068-57-1"
+  },
+  {
+    "name": "Acetic acid, (((methyl(phenylmethyl)amino)thioxo",
+    "smiles": "CN(CC1=CC=CC=C1)C(=S)SCOC(=O)OC",
+    "cas": "064057-87-0"
+  },
+  {
+    "name": "Acetic acid, ((1,2-dimethylethylene)dinitrilo)te",
+    "smiles": "CC(=C(C)N(CC(=O)O)CC(=O)O)N(CC(=O)O)CC(=O)O",
+    "cas": "002458-58-4"
+  },
+  {
+    "name": "Acetic acid, ((2,5-dichlorophenyl)thio)-",
+    "smiles": "C1=C(C=C(C(=C1)Cl)SCC(=O)O)Cl",
+    "cas": "006274-27-7"
+  },
+  {
+    "name": "Acetic acid, ((2,5-dioxo-3-cyclohexen-1-yl)thio)",
+    "smiles": "C1=CC(=O)C(CC1=O)SCC(=O)O",
+    "cas": "063905-80-6"
+  },
+  {
+    "name": "Acetic acid, ((2-hydroxypropenyl)thio)-, ethyl e",
+    "smiles": "CCOC(=S)CC=C(C)O",
+    "cas": "004195-96-4"
+  },
+  {
+    "name": "Acetic acid, ((2-stibonophenyl)thio)-",
+    "smiles": "C1=CC(=C(C=C1)[Sb](=O)(O)O)SCOC=O",
+    "cas": "063938-93-2"
+  },
+  {
+    "name": "Acetic acid, ((3,5,6-trichloro-2-pyridinyl)oxy)-, ethyl ester",
+    "smiles": "CCOC(=O)COC1=NC(=C(C=C1Cl)Cl)Cl",
+    "cas": "060825-27-6"
+  },
+  {
+    "name": "ACETIC ACID, ((3-CHLOROPHENYL)HYDRAZONO)CYANO-,",
+    "smiles": "COC(=O)C(=NNC1=CC(=CC=C1)Cl)C#N",
+    "cas": "036874-69-8"
+  },
+  {
+    "name": "Acetic acid, ((4-chloro-o-tolyl)oxy)-, butyl est",
+    "smiles": "CCCCOC(=O)COC1=CC=C(C=C1C)Cl",
+    "cas": "001713-12-8"
+  },
+  {
+    "name": "Acetic acid, ((4-chloro-o-tolyl)oxy)-, compd. wi",
+    "smiles": "CC1=CC(=CC=C1OCC(=O)O)Cl",
+    "cas": "020405-19-0"
+  },
+  {
+    "name": "Acetic acid, ((4-chloro-o-tolyl)oxy)-, potassium",
+    "smiles": "CC1=CC(=CC=C1OCC(=O)O)Cl",
+    "cas": "005221-16-9"
+  }
+]

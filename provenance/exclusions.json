@@ -1,0 +1,38 @@
+[
+  {
+    "source_id": "benzocaine-repro-validation-20261119/work/benzocaine-authoring-20261215-01/benzocaine.json",
+    "reason": "redundant/historical copy excluded or relocated; not a required runtime input"
+  },
+  {
+    "source_id": "benzocaine-repro-validation-20261119/work/benzocaine-authoring-20261215-01/writer/data/review-only/bonus/sources/E_ANALYSIS/analysis.md",
+    "reason": "redundant/historical copy excluded or relocated; not a required runtime input"
+  },
+  {
+    "source_id": "benzocaine-repro-validation-20261119/work/benzocaine-authoring-20261215-01/writer/data/review-only/bonus/sources/E_LATER/S18__yield-epi-integration-review.md",
+    "reason": "redundant/historical copy excluded or relocated; not a required runtime input"
+  },
+  {
+    "source_id": "benzocaine-repro-validation-20261119/work/benzocaine-authoring-20261215-01/writer/data/review-only/bonus/sources/H_PREVIOUS/trial-02-comparison-evaluation.md",
+    "reason": "redundant/historical copy excluded or relocated; not a required runtime input"
+  },
+  {
+    "source_id": "benzocaine-repro-validation-20261119/work/benzocaine-authoring-20261215-01/writer/data/review-only/bonus/sources/H_TASK/comparison-task.md",
+    "reason": "redundant/historical copy excluded or relocated; not a required runtime input"
+  },
+  {
+    "source_id": "benzocaine-repro-validation-20261119/work/benzocaine-authoring-20261215-01/writer/data/review-only/bonus/sources/SKILL_CURRENT_ENTRY/SKILL.md",
+    "reason": "redundant/historical copy excluded or relocated; not a required runtime input"
+  },
+  {
+    "source_id": "benzocaine-repro-validation-20261119/work/benzocaine-authoring-20261215-01/writer/data/review-only/bonus/sources/SKILL_CURRENT_OLD_TREE/synthesis_report_skill.md",
+    "reason": "redundant/historical copy excluded or relocated; not a required runtime input"
+  },
+  {
+    "source_id": "benzocaine-repro-validation-20261119/work/benzocaine-authoring-20261215-01/writer/data/review-only/bonus/sources/V_INTERPRET/visualizer-measurement-interpretation.md",
+    "reason": "redundant/historical copy excluded or relocated; not a required runtime input"
+  },
+  {
+    "source_id": "benzocaine-repro-validation-20261119/work/benzocaine-authoring-20261215-01/writer/data/review-only/bonus/sources/V_LATER/S19__README.md",
+    "reason": "redundant/historical copy excluded or relocated; not a required runtime input"
+  }
+]

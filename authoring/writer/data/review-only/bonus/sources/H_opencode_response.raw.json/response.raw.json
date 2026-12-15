@@ -1,0 +1,33 @@
+{
+  "id": "f594b404-352c-4ed8-91af-fdcc60a17a91",
+  "object": "chat.completion",
+  "created": 1793708851,
+  "model": "solar-pro4-260806",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "# 한국어 비교 초안 — 작성 완료 요약\n\n## 작업 완료 내용\n\n첨부된 고정 입력 번들(동일 SHA-256 번들)의 `skill/synthesis_report_skill.md` 지침과 제공된 모든 근거 파일만을 사용하여, **벤조카인(Benzocaine) 합성 예측 및 추가 분석에 대한 한국어 비교 초안**을 작성했습니다. 이 초안은 제출 최종 보고서가 아니며 DOCX/PDF 변환도 하지 않았습니다.\n\n### 초안에 포함된 주요 내용\n\n1. **물질 선정 이유**\n   - 벤조카인(C9H11NO2, neutral free base), PubChem CID 2337, 최종 코스 타깃\n\n2. **모델/설정**\n   - 역합성: aizynthfinder (ONNX 정책·템플릿·stock 사용, 12개 route 반환, 모두 solved)\n   - 조건: Parrot (15개 후보, 온도·시간·당량 미제공, sequence_score 기반 순위)\n   - 수율: rxn_yields (standardized_fraction 정규화, 예측·미검증 상태)\n   - synthex/askcos는 현재 adapter/인증 준비 미완료로 not_implemented 상태\n\n3. **대표 경로·단계별 예측 (선택 3개: route-01, route-02, route-05)**\n   - route-01: ethyl 4-nitrobenzoate → benzocaine (1단계, state score 0.99763, 수율 예측 82.95%, 미검증)\n   - route-02: ethyl 4-acetamidobenzoate → benzocaine (1단계, state score 0.99763, 수율 예측 77.70%, 미검증)\n   - route-05: 2단계 (acetic acid → ethanol; ethanol + 4-aminobenzoic acid → benzocaine), state score 0.99404, 각 단계 수율 예측 77.59%/79.80%, 미검증\n   - 조건 표는 reaction_smiles 일치 기준으로 연결, 온도·시간·당량 미제공 명시\n\n4. **추가 분석 (실제 결과/미실행 사유)**\n   - MOPAC PM7: 5종 중성 분자 25/25 job 수렴, best-of-five 최적화, 분자 내 기하·부분전하만 제공. 반응 성공·속도·수율 증명 아님. 진동수 검증 없음.\n   - EPI Suite Web: MPBPWIN 추정값과 EpiUnified DB 기록 구분, benzocaine/ethyl 4-nitrobenzoate는 DB 매칭 없음, 혼합물 상/반응 가능성 미확정. 서비스 degraded 상태 기록.\n   - Discovery Studio Visualizer: ethyl 4-nitrobenzoate PM7 배좌 1·2의 N10–H21 거리(2.684/2.682 Å), C8–C9–N10 각(119.102°/119.062°)만 실제 측정 완료. 배좌 3–5 및 route-05 측정은 미완료. 반응 복합체·전이상태·수율 입증 아님.\n   - 하네스 비교: 현재 준비 전용 단계, 도구 설치·유료 실행 미승인 → not_implemented\n\n5. **각 모델의 한계**\n   - Parrot 조건은 수율 모델 입력이 아님, 예측 수율은 실험 미검증\n   - 타깃 정확도·적용 범위 미평가, 정규화는 정확도 검증 아님\n   - 온도·시간·당량 미제공, stock/템플릿 점수는 실제 실행 가능성 증명 아님\n   - MOPAC은 분자식·전하·기준이 다른 에너지 단순 비교 금지, 구조·전하·형성열은 활성화장벽·속도·수율 증명 아님\n   - EPI Suite는 순물질 MP/BP로 혼합물 상·반응 가능성 확정 불가\n   - Visualizer는 단일 정지 화면이 수율 입증하지 않음, 수동 배치 구조는 전이상태 아님\n\n6. **증거·출처**\n   - 제공된 프로젝트 파일 및 그 파일에 기록된 URL만 사용 (PubChem, aizynthfinder, synthex, askcos, Parrot, rxn_yields, drfp, EPI Suite, MOPAC 문서 등)\n   - 불확실/미제공 값은 단정 대신 미제공/미검증/미완료로 표시\n\n7. **최종 보고서 조건 명시**\n   - 후속 최종 제출 보고서는 Solar Pro 4가 skill 및 검증된 전체 결과를 읽어 작성하며, 가산점 분석을 포함해 참고문헌까지 총 20쪽 이내여야 함을 마지막에 짧게 명시\n\n## 미완료/남은 작업\n\n- 이 초안은 **비교용 초안**이며, 최종 제출 보고서(DOCX/PDF 포함)는 아직 생성되지 않았습니다.\n- 하네스별 별도 결과 경로 저장은 이 응답 범위 밖입니다(도구 사용 금지).\n- 실제 추가 분석 중 MOPAC·EPI Suite·Visualizer의 일부 측정은 \"준비/미완료\" 상태로 남아 있으며, 이는 초안에 그대로 반영했습니다.\n\n## 다음 권장 사항\n\n- 최종 보고서는 Solar Pro 4가 skill과 검증된 전체 결과를 다시 읽어 작성하고, 선택된 경로의 모든 단계 구조·목표 구조, 확보된 추가 분석 그림, 선택 기준, 조건·수율 표, 출처 번호·URL, 페이지 예산(configs/report-plan.json)을 포함해 20쪽 이내로 구성해야 합니다.\n- 미완료 측정(배좌 3–5, route-05 등)과 하네스 비교 실실행은 별도 승인·환경에서 수행 후 최종 보고서에 반영해야 합니다.\n- 본 초안은 현재 증거만 보존했으므로, 새 결과나 검증된 실험값이 생기면 그에 맞춰 갱신해야 합니다."
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 65764,
+    "completion_tokens": 1128,
+    "total_tokens": 66892,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "system_fingerprint": null
+}

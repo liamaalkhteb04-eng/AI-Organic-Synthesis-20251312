@@ -1,0 +1,11 @@
+{
+  "data/bonus/literature-check.md": "15eb38fb9708e335d05e8a1a54445be1129b174ce042f984f096c2f1bf00f67c",
+  "data/bonus/source-index.json": "be124b70f194679bd8d74edeecc9f191509babe12faea0adba809fcfa970b441",
+  "data/bonus/epi/conditions-and-phase.csv": "bfd4bbea3c21e466fc9e409c234941afae105f3e0bb7cf7f386b42bf1a11dd4c",
+  "data/bonus/epi/properties.csv": "aeb02d8337bdd756aa41d7785038b0a5d4ee43a6a62090c68484ea59f1a8f9f2",
+  "data/bonus/harness/counts.json": "35e5250a875cd46d810af254e78379fa9a4da19997a5a5bb2baeec20a93bbb51",
+  "data/bonus/harness/identity-and-settings.json": "405ebe6cad112975d5e3cd6e126a713d45a25ba8444acabfacf6bf1dd491d7bf",
+  "data/bonus/harness/rubric.csv": "b3a837c578cbb86982684b8927b5488994e6d316894eca0d8b60e27a6ddc4ab0",
+  "data/bonus/visualizer/measurements.csv": "6c7c199eda3c48eec9d2de8c511dddf1878803fa82a0b2c0713b3bed4d476fd1",
+  "data/bonus/visualizer/observations.csv": "74c76c7f9ebffbc949131d8728d0fac9c1acd8c1dcbedd2fea0278564591263b"
+}

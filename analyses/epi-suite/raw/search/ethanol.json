@@ -1,0 +1,102 @@
+[
+  {
+    "name": "ETHANOL",
+    "smiles": "CCO",
+    "cas": "000064-17-5"
+  },
+  {
+    "name": "2-Aminoethanol hydrochloride",
+    "smiles": "C(CO)N([H])([H])([H])Cl",
+    "cas": "002002-24-6"
+  },
+  {
+    "name": "Ethanol mustard",
+    "smiles": "C(CN(CCCl)CCO)Cl",
+    "cas": "063978-53-0"
+  },
+  {
+    "name": "Ethanol, ((alpha-methylbenzyl)amino)-",
+    "smiles": "CC(C1=CC=CC=C1)NCCO",
+    "cas": "001331-41-5"
+  },
+  {
+    "name": "ETHANOL, 1,1'-OXYBIS-, DIACETATE",
+    "smiles": "CC(=O)OC(C)OC(C)OC(=O)C",
+    "cas": "010526-21-3"
+  },
+  {
+    "name": "Ethanol, 1,2-dibromo-, acetate",
+    "smiles": "CC(=O)OC(CBr)Br",
+    "cas": "024442-57-7"
+  },
+  {
+    "name": "Ethanol, 1-(1-ethynylcyclohexyloxy)-2,2,2-tribro",
+    "smiles": "C#CC1(CCCCC1)OC(C(Br)(Br)Br)O",
+    "cas": "073927-29-4"
+  },
+  {
+    "name": "PYRIFENOX",
+    "smiles": "CON=C(CC1=CC=CN=C1)C2=CC=C(C=C2Cl)Cl",
+    "cas": "088283-41-4"
+  },
+  {
+    "name": "1-(2-BUTOXYETHOXY)ETHANOL",
+    "smiles": "CCCCOCCOC(C)O",
+    "cas": "054446-78-5"
+  },
+  {
+    "name": "Ethanol, 1-(3,4-dihydroxyphenyl)-2-ethylamino-,",
+    "smiles": "CCNCC(C1=CC=C(C(=C1)O)O)O",
+    "cas": "006422-43-1"
+  },
+  {
+    "name": "Ethanol, 1-(dibenzofuran-2''-yl)-2-dimethylamino",
+    "smiles": "CN(C)CC(C1=CC=C2C3=C(C=CC=C3)OC2=C1)O",
+    "cas": "063980-55-2"
+  },
+  {
+    "name": "Ethanol, 1-(dibenzofuran-2'-yl)-2-piperidino-, h",
+    "smiles": "C1CCN(CC1)C2=CC=C3C4=C(C=CC=C4)OC3=C2CCO",
+    "cas": "063980-56-3"
+  },
+  {
+    "name": "Ethanol, 1-(phenanthr-3'-yl)-2-piperidino-, hydr",
+    "smiles": "C1CCN(CC1)CC(C2=CC3=C(C=C2)C4=C(C=CC=C4)C=C3)O",
+    "cas": "063918-86-5"
+  },
+  {
+    "name": "Ethanol, 1-(tert-pentyloxy)-2,2,2-trichloro-",
+    "smiles": "CCC(C)(C)OC(C(Cl)(Cl)Cl)O",
+    "cas": "000541-63-9"
+  },
+  {
+    "name": "ETHANOL, 1-[(2,6,6-TRIMETHYL-1-CYCLOHEXEN-1-YL)OXY]-, ACETATE",
+    "smiles": "CC1=C(C(C)(C)CCC1)OC(C)OC(=O)C",
+    "cas": "054345-63-0"
+  },
+  {
+    "name": "Ethanol, 1-ethoxy-2,2,2-trifluoro-",
+    "smiles": "CCOC(C(F)(F)F)O",
+    "cas": "000433-27-2"
+  },
+  {
+    "name": "ETHANOL, 1-METHOXY-, ACETATE",
+    "smiles": "CC(=O)OC(C)OC",
+    "cas": "004382-77-8"
+  },
+  {
+    "name": "ETHANOL, 1-METHOXY-, BENZOATE",
+    "smiles": "CC(OC)OC(=O)C1=CC=CC=C1",
+    "cas": "051835-44-0"
+  },
+  {
+    "name": "Ethanol, 2,2 ,2  ,2   -(1,2-ethanediyldinitrilo)tetrakis-",
+    "smiles": "C(CN(CCO)CCO)N(CCO)CCO",
+    "cas": "000140-07-8"
+  },
+  {
+    "name": "Ethanol, 2,2 ,2  -[(butylstannylidyne)tris(thio)]tris-",
+    "smiles": "CCCC[Sn](SCCO)(SCCO)SCCO",
+    "cas": "070729-71-4"
+  }
+]

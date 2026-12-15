@@ -1,0 +1,268 @@
+{
+  "upstream_unchanged": true,
+  "changes": [
+    {
+      "path": "authoring/benzocaine.json",
+      "copied_sha256": "71ee5a5a194c89ed402b66f54f0812a0f71838bdc6366d7ebeb3028a74f3998b",
+      "public_sha256": "4e2d26bbbc7966a460851c1f70df72114e5451a5f891852363f462c534dc64e6",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "configs/citation-source-map.json",
+      "copied_sha256": "b8ad56c1e8db58e27fb27cc5f5751f77a6202c6cd5ddb252457bc86dec227660",
+      "public_sha256": "84c6f625d308a01c0da32f06b3b581b15aff1bcbdf25200a415d7f5eebc06f9d",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "configs/report-plan.json",
+      "copied_sha256": "fa007720441c22a010d3b3e8c2ab11faec76a0c883e9c6965b90204fae4a2469",
+      "public_sha256": "3c3cf970cb40029e2125100f187e50a208b87d91a13dd7f87dae8a97ec64db72",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "inputs/benzocaine.json",
+      "copied_sha256": "71ee5a5a194c89ed402b66f54f0812a0f71838bdc6366d7ebeb3028a74f3998b",
+      "public_sha256": "4e2d26bbbc7966a460851c1f70df72114e5451a5f891852363f462c534dc64e6",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "report/figure-manifest.json",
+      "copied_sha256": "d9171ab9b820f8a0a61e6fd6ed0466d40cb7f286a7f4a5c015bc7a6cd4a03b54",
+      "public_sha256": "ac7c96c9d99eba01746bcf92b14d1860d23fb68b851f586a1ebe05b6929e5b2c",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "scripts/prepare_report_figures.py",
+      "copied_sha256": "7d4ee9980d75b80a8d270d388d357e7cb6a2fd1c0e214a42c5aa08d013ede80f",
+      "public_sha256": "3ab23ae7b0874e196f9648995f6eb99223b8e4bc1a88f2b9262c5291375a1a6c",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "references/evidence/current/reconciled-primary-facts.json",
+      "copied_sha256": "c7282d5c6205215ce4a1de888310a0ff39e90f58f757ec8ce9bebef5b8dd1218",
+      "public_sha256": "ef7095a2e573fdd1fc9a1c012bacb34ab2a64d767ce1549d2de01bffaa1cc2c1",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "references/evidence/current/report-citation-registry.json",
+      "copied_sha256": "a8a62824dc3a95d907283479ac9c8f65f59d169270de3d6d724f3409ded90035",
+      "public_sha256": "84da5f75c6e61474b31cdd75522d7a9385f9862c443832a64d25f61664d68381",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "references/evidence/current/source-projections.json",
+      "copied_sha256": "2f2a3408d305d65990654b68aa390763c9ba4480cb0432e0fbd3c90ee044f564",
+      "public_sha256": "99ffba7a6e93e552300c9afe1bd7ad73a7f907bbebeda6bbec8caedbea246629",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "authoring/writer/data/figure-manifest.json",
+      "copied_sha256": "6b67045b7506467b0a394c731788696a2a3db67abfad4a8871a85612a6f985cd",
+      "public_sha256": "148a93b649506f13a50502c4e3caa1bad780118fe6bce79e5128e09e9adf4c62",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "authoring/writer/data/input-provenance.json",
+      "copied_sha256": "aa33302f4a386757e13dcc8a6c94af89c8c899547cd4a8a2cbb2830d57ed1a7c",
+      "public_sha256": "d78381eb47b5f8643b96290f622522412a9cacc52314966a46f8720b9d00efc5",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "authoring/writer/data/ledger-baseline.json",
+      "copied_sha256": "c06feb8e606447336ee0a8ca02228b3fb8ae9578c7661e4b2c5ae8c6591bf228",
+      "public_sha256": "b64702f446952e0a3d4ffffb467d6f7685652a249b9a11d205c15d3dab44d204",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "authoring/writer/data/bonus/source-index.json",
+      "copied_sha256": "f9fcdc8a321a2409fa70eb0763f506c5caad89344088ac24933698bcb96ade3a",
+      "public_sha256": "c2aa82af2df253b9a15ece9802c057659af05328e30a169df26628906b63d45f",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "authoring/writer/data/model-run/conditions-parrot.json",
+      "copied_sha256": "daf7e2cfb1cac0f33b9884ba3995cdc093c6f6bae0b426fc3ee993b2cb3c4fd8",
+      "public_sha256": "134f4c9e3a79d270d654203672b4ecc29fe949f4ad1f36e4eeaeefad294d37a4",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "authoring/writer/data/model-run/conditions-parrot.raw.json",
+      "copied_sha256": "6ad0fbf86b3e9dbbd71700e8e3e8ab2785c9494c1d49177a78f01e760c5397a6",
+      "public_sha256": "a3ce595d787695da6eeaf2baace4b5c65b41d393c551e22b12002d8cbf9d9b52",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "authoring/writer/data/model-run/input.json",
+      "copied_sha256": "71ee5a5a194c89ed402b66f54f0812a0f71838bdc6366d7ebeb3028a74f3998b",
+      "public_sha256": "4e2d26bbbc7966a460851c1f70df72114e5451a5f891852363f462c534dc64e6",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "authoring/writer/data/model-run/routes.json",
+      "copied_sha256": "49d6a5b9a3a4a17ca6292c73aadd32ad004c5275e78b520d0dd73b37f14c0a6a",
+      "public_sha256": "c88a2ac1e85e70a63d0efc80fcc44193f673233f52bcfbf9a36ebccfd8d8784a",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "authoring/writer/data/model-run/yields-rxn_yields.json",
+      "copied_sha256": "c60daf507378a0528320e3123656896bded2a8ee0a22911f0f0c0bd873a357b2",
+      "public_sha256": "bc115337644690cb6f0b33256bf894305f759e31b3374874609cac74b900d06d",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "authoring/writer/data/review-only/bonus/source-index.json",
+      "copied_sha256": "f9fcdc8a321a2409fa70eb0763f506c5caad89344088ac24933698bcb96ade3a",
+      "public_sha256": "c2aa82af2df253b9a15ece9802c057659af05328e30a169df26628906b63d45f",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "authoring/writer/data/review-only/bonus/sources/H_opencode_metadata.json/metadata.json",
+      "copied_sha256": "3029ce1dcec14690280cd812cade0b4faeb8ee2850611a800c5734fbd4c148fc",
+      "public_sha256": "6d352cd658bf316e6cf3d3581256d8381fbf52c2913e29073c89ac941048bd6c",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "authoring/writer/data/review-only/bonus/sources/H_opencode_request.redacted.json/request.redacted.json",
+      "copied_sha256": "281f6830e58d9815d0e51cb05e2e9726c9431a28a68db19aebe208517c89301c",
+      "public_sha256": "7a67cd60eb70e5e92762ff64813f37882b1f3fa08bf10f0b7a93da1e00800958",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "authoring/writer/data/review-only/bonus/sources/H_opencode_response.raw.json/response.raw.json",
+      "copied_sha256": "7b41da1319cf9d124f5116a90b38d71b72947161f8262746430af625bff90afe",
+      "public_sha256": "40b569630ae0073f477d53cb050bd438f564398505e26c3f3692a352b907ebd0",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "authoring/writer/data/review-only/bonus/sources/H_PAYLOAD/comparison-input-payload.md",
+      "copied_sha256": "636be4f7ee73a4bd08682629b95f906ec246a986e07c17348bb4ea93f72a973e",
+      "public_sha256": "b768c2b143deca30c2b5ba084fc4d8cd69edfa4734671977bd673f5d6ccaa8c0",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "authoring/writer/data/review-only/bonus/sources/H_pi_metadata.json/metadata.json",
+      "copied_sha256": "11c815c9ac972774ad7ffa5282434778f3efa4743d5860b74fccfcd4044620d0",
+      "public_sha256": "822d4c458f0958a88e66ecbaf52235b64cdf2b79f7f9ccc34249745b23eb2ff1",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "authoring/writer/data/review-only/bonus/sources/H_pi_request.redacted.json/request.redacted.json",
+      "copied_sha256": "0240e3bea043e1cc03176c1e8a1cd614cdd2b19c7af40c6e2f1f4b11d79da8dd",
+      "public_sha256": "9dbfe535234bdeef75b12f61516be1d67515c45137e4f8aa01fe0c9b7ed62434",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "authoring/writer/data/review-only/bonus/sources/H_pi_response.raw.json/response.raw.json",
+      "copied_sha256": "58e800f42ddeeda36e3505f260c58cdc641153a8fddda8b1abdc0791d84c6622",
+      "public_sha256": "05477f3d9431b7709258c837ad26a1f1c7ba6367f51ef6e48b405e928fd83efa",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "authoring/writer/data/model-run/figures/manifest.json",
+      "copied_sha256": "177b649c57b2d6742668c8fa45182b419e96b58204af23f756f16bccfdb80880",
+      "public_sha256": "63c1003193eec6d62c8539697b868a5442afd008f6f8bf7e4cd78b9288f4d0b0",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "analyses/epi-suite/response.raw.json",
+      "copied_sha256": "934566fc17bc76e91ec016956f69c010551cb8a2de5171503ae2cd35e947aa0d",
+      "public_sha256": "300998a80aab75715c1d1998680bd38a8d0014215e7a680334f3fcb308c21186",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "analyses/visualizer/actual-visualizer-measurements.json",
+      "copied_sha256": "7b85d1e230972c9b379123859d7dbc0762c55df29e22681da96c005eca8632a9",
+      "public_sha256": "52c6da0809c256ecc4ab62a5d954bfa6020eb83b86ad8f9c65e326d9450664fe",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "analyses/epi-suite/cas-confirmed-run-02/response.raw.json",
+      "copied_sha256": "51ef6b0e722c53d753960074012d09fa07d0c2f0cd2b19c52652c05c4994e771",
+      "public_sha256": "9c5c88b6c53b3958877258351b4d25337a1891bb4e42dfe85de41818f2d2b27f",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "analyses/epi-suite/raw/api-openapi.json",
+      "copied_sha256": "860c944bdb96a7f6831850c2e739f07701e9d48402fcaacc0f0da195713677eb",
+      "public_sha256": "1b195740575bd0ba32f706c5030d738b449a618cafc448674efc0e7fce05de26",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "analyses/epi-suite/raw/probe-ethanol-response.json",
+      "copied_sha256": "96516e6d902b3a5c1052660412be0d9e47442a5f11b7b3a87f30e52028d6ca71",
+      "public_sha256": "043572dedbf27a96c5f4d13b1e005840ba150e162e64e8d865425aff08b36c96",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "analyses/epi-suite/raw/request-body.json",
+      "copied_sha256": "65e92b37ace188016657c76ecfd52b597291b42c984fde96cdd11ae4d1832054",
+      "public_sha256": "41da871fce35f0a22558cc7b62f1b86837be28a1b65cae49f7fa325da9063a20",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "analyses/epi-suite/raw/search-benzocaine.json",
+      "copied_sha256": "1b7a6afb58ce9d1ab0dd41e566d637dbc98647399002c198af5943c6f362a794",
+      "public_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "analyses/epi-suite/raw/search/acetic-acid.json",
+      "copied_sha256": "3727b256ac125e4328a535d19d8c201288659e99c8e517fdc80fccb8a238bb61",
+      "public_sha256": "98c8bab26fbcad0bacdbd38e079ec332234f561244e3e0dfeb5b387bcf25990d",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "analyses/epi-suite/raw/search/benzocaine.json",
+      "copied_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "public_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "analyses/epi-suite/raw/search/diethyl-ether-condition-slot.json",
+      "copied_sha256": "537de60aed05538d09bdde927f4d25be125e3e0e8270fd53c9e47a365bd2c1dd",
+      "public_sha256": "e15dd6b0f37c7ed7642ae3aae66d030c61bf3107f1902a14a09d8db486fdb1a4",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "analyses/epi-suite/raw/search/ethanol.json",
+      "copied_sha256": "e429f6837d525e19d12802d91bd73b554944c862bb24fcafe7dab3f61b44b325",
+      "public_sha256": "2236de112bd7646db20710784125a427f894eec24bc879322587a6721b6b24a6",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "analyses/epi-suite/raw/search/ethyl-4-nitrobenzoate.json",
+      "copied_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "public_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "analyses/epi-suite/raw/search/p-aminobenzoic-acid.json",
+      "copied_sha256": "e33fae692dd1a448b7d23f1777200221af81a15f2ecd51e4c59013b0389465ee",
+      "public_sha256": "89155f56001e06edd7a42339eb652666f57142a88a49eecba4a2532e342dcbfb",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "analyses/epi-suite/raw/search/tetrahydrofuran-condition-slot.json",
+      "copied_sha256": "cb6b8055722f2c457231f7f0acc6790d4780a2fed54372019b840dbdb175d188",
+      "public_sha256": "c801e7cd1022df789ccce8a484d0d9acf4b87f4947313f29e7834fee2de841c7",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    },
+    {
+      "path": "analyses/epi-suite/cas-confirmed-run-02/raw/request-body.json",
+      "copied_sha256": "9220e5431de933114aedc8fe89a0a5baddbfa304c9b99e484469a09ab4361218",
+      "public_sha256": "c1c5287e403e6ffbff2b23ea0c6ca8a49b65ef125705d3c7e2885b939ecb3f06",
+      "reason": "public path redaction/JSON serialization; scientific values retained"
+    }
+  ],
+  "removed_review_ids": [
+    "E_ANALYSIS",
+    "E_LATER",
+    "H_PREVIOUS",
+    "H_TASK",
+    "SKILL_CURRENT_ENTRY",
+    "SKILL_CURRENT_OLD_TREE",
+    "V_INTERPRET",
+    "V_LATER"
+  ],
+  "note": "Package copies only. Raw numerical predictions/coordinates retained; path and provenance hashes are public derivatives."
+}

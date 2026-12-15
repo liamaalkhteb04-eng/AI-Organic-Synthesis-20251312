@@ -1,0 +1,205 @@
+[
+  {
+    "id": "H_MANIFEST",
+    "copy": "sources/H_MANIFEST/comparison-input-payload-manifest.json",
+    "sha256": "e6bdd209517ffa4ef1ac6da906252084cc677b3146af215ea1bb245d5b3e86d4",
+    "upstream_sha256": "e6bdd209517ffa4ef1ac6da906252084cc677b3146af215ea1bb245d5b3e86d4",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "H_PAYLOAD",
+    "copy": "sources/H_PAYLOAD/comparison-input-payload.source.txt",
+    "sha256": "b768c2b143deca30c2b5ba084fc4d8cd69edfa4734671977bd673f5d6ccaa8c0",
+    "upstream_sha256": "636be4f7ee73a4bd08682629b95f906ec246a986e07c17348bb4ea93f72a973e",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "H_opencode_request.redacted.json",
+    "copy": "sources/H_opencode_request.redacted.json/request.redacted.json",
+    "sha256": "7a67cd60eb70e5e92762ff64813f37882b1f3fa08bf10f0b7a93da1e00800958",
+    "upstream_sha256": "281f6830e58d9815d0e51cb05e2e9726c9431a28a68db19aebe208517c89301c",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "H_opencode_response.raw.json",
+    "copy": "sources/H_opencode_response.raw.json/response.raw.json",
+    "sha256": "40b569630ae0073f477d53cb050bd438f564398505e26c3f3692a352b907ebd0",
+    "upstream_sha256": "7b41da1319cf9d124f5116a90b38d71b72947161f8262746430af625bff90afe",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "H_opencode_metadata.json",
+    "copy": "sources/H_opencode_metadata.json/metadata.json",
+    "sha256": "6d352cd658bf316e6cf3d3581256d8381fbf52c2913e29073c89ac941048bd6c",
+    "upstream_sha256": "3029ce1dcec14690280cd812cade0b4faeb8ee2850611a800c5734fbd4c148fc",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "H_pi_request.redacted.json",
+    "copy": "sources/H_pi_request.redacted.json/request.redacted.json",
+    "sha256": "9dbfe535234bdeef75b12f61516be1d67515c45137e4f8aa01fe0c9b7ed62434",
+    "upstream_sha256": "0240e3bea043e1cc03176c1e8a1cd614cdd2b19c7af40c6e2f1f4b11d79da8dd",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "H_pi_response.raw.json",
+    "copy": "sources/H_pi_response.raw.json/response.raw.json",
+    "sha256": "05477f3d9431b7709258c837ad26a1f1c7ba6367f51ef6e48b405e928fd83efa",
+    "upstream_sha256": "58e800f42ddeeda36e3505f260c58cdc641153a8fddda8b1abdc0791d84c6622",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "H_pi_metadata.json",
+    "copy": "sources/H_pi_metadata.json/metadata.json",
+    "sha256": "822d4c458f0958a88e66ecbaf52235b64cdf2b79f7f9ccc34249745b23eb2ff1",
+    "upstream_sha256": "11c815c9ac972774ad7ffa5282434778f3efa4743d5860b74fccfcd4044620d0",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "E_CLASS",
+    "copy": "sources/E_CLASS/classified-results.json",
+    "sha256": "971e7bb445d6bbe21fa14135bdd96ce245f9f8057d4b2c96488509cbf017d3c0",
+    "upstream_sha256": "971e7bb445d6bbe21fa14135bdd96ce245f9f8057d4b2c96488509cbf017d3c0",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "L_ROUTE01",
+    "copy": "sources/L_ROUTE01/literature-comparison.source.txt",
+    "sha256": "fb7c972f966f8c1b453a69502cd8bb8371ba3bd1c05244f01db301236c3d07b0",
+    "upstream_sha256": "fb7c972f966f8c1b453a69502cd8bb8371ba3bd1c05244f01db301236c3d07b0",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "V_MAP",
+    "copy": "sources/V_MAP/atom-serial-crosswalk.csv",
+    "sha256": "51300f48d3ed750fb6c22bcdf0058c2726d4e7d16960a9ad3f9b56f54b4a18ce",
+    "upstream_sha256": "51300f48d3ed750fb6c22bcdf0058c2726d4e7d16960a9ad3f9b56f54b4a18ce",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "V_MEASURE",
+    "copy": "sources/V_MEASURE/visualizer-measurements.csv",
+    "sha256": "10070f8701dce692d695ed08e3b7184c6a52a4978f44c6c8ab2b1721c1bb7ce0",
+    "upstream_sha256": "10070f8701dce692d695ed08e3b7184c6a52a4978f44c6c8ab2b1721c1bb7ce0",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "V_INDEX",
+    "copy": "sources/V_INDEX/observation-index.csv",
+    "sha256": "cefc87b2b96fcb0c2e412d54d884feee26b00d65a8dce32036d616a9ed693186",
+    "upstream_sha256": "cefc87b2b96fcb0c2e412d54d884feee26b00d65a8dce32036d616a9ed693186",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "V_MANIFEST",
+    "copy": "sources/V_MANIFEST/single-conformer-input-manifest.json",
+    "sha256": "43046fbcb127bb98b6fef66af3ebc9c8beffe3d5a36af9b6259884104b71c89a",
+    "upstream_sha256": "43046fbcb127bb98b6fef66af3ebc9c8beffe3d5a36af9b6259884104b71c89a",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "V_HOME_19_paba_ball_and_stick.png",
+    "copy": "sources/V_HOME_19_paba_ball_and_stick.png/19_paba_ball_and_stick.png",
+    "sha256": "ff8a95b2ef5a08595b8752ea630367c75b85fec48cb3e2be7b737ca822a5f6ab",
+    "upstream_sha256": "ff8a95b2ef5a08595b8752ea630367c75b85fec48cb3e2be7b737ca822a5f6ab",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "V_HOME_13_ethanol_ball_and_stick.png",
+    "copy": "sources/V_HOME_13_ethanol_ball_and_stick.png/13_ethanol_ball_and_stick.png",
+    "sha256": "e2257ba9989699f1c79182934e8fd5375fb24cf197b421cfd4ce2c7e7725fd3f",
+    "upstream_sha256": "e2257ba9989699f1c79182934e8fd5375fb24cf197b421cfd4ce2c7e7725fd3f",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "V_HOME_24_paba_rotated_stopped.png",
+    "copy": "sources/V_HOME_24_paba_rotated_stopped.png/24_paba_rotated_stopped.png",
+    "sha256": "29c24f99631d48ad8d2c9c57c866c0d1f8d0d22038cc770dc8ece1dbbe67b18f",
+    "upstream_sha256": "29c24f99631d48ad8d2c9c57c866c0d1f8d0d22038cc770dc8ece1dbbe67b18f",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "V_HOME_16_ethanol_rotated_stopped.png",
+    "copy": "sources/V_HOME_16_ethanol_rotated_stopped.png/16_ethanol_rotated_stopped.png",
+    "sha256": "bf4ff43ed10861ea5c5dbf7e651be94878f996fea6a31d442cc929bf5ca62923",
+    "upstream_sha256": "bf4ff43ed10861ea5c5dbf7e651be94878f996fea6a31d442cc929bf5ca62923",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "V_HOME_GUI_identity_trace.csv",
+    "copy": "sources/V_HOME_GUI_identity_trace.csv/GUI_identity_trace.csv",
+    "sha256": "6f124acdd7eb0840821fac45282f8a33264ea0dc1a61c0a163e1fa43f62f9549",
+    "upstream_sha256": "6f124acdd7eb0840821fac45282f8a33264ea0dc1a61c0a163e1fa43f62f9549",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "V_HOME_new_observations.csv",
+    "copy": "sources/V_HOME_new_observations.csv/new_observations.csv",
+    "sha256": "fe7e39c133122906452642ae7344b32b6eded05134fa4c09c0767872d686323b",
+    "upstream_sha256": "fe7e39c133122906452642ae7344b32b6eded05134fa4c09c0767872d686323b",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "V_SDF_route05-ethanol-conf2.sdf",
+    "copy": "sources/V_SDF_route05-ethanol-conf2.sdf/route05-ethanol-conf2.sdf",
+    "sha256": "5c0b776996d130696cccb083623051516bb279d82d80ef7b17a8247709e2081d",
+    "upstream_sha256": "5c0b776996d130696cccb083623051516bb279d82d80ef7b17a8247709e2081d",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "V_SDF_route05-p-aminobenzoic-acid-conf4.sdf",
+    "copy": "sources/V_SDF_route05-p-aminobenzoic-acid-conf4.sdf/route05-p-aminobenzoic-acid-conf4.sdf",
+    "sha256": "4f4643cbe0d3450dd77ca6ef204651e159f1de6b854bbff025524312ca785f48",
+    "upstream_sha256": "4f4643cbe0d3450dd77ca6ef204651e159f1de6b854bbff025524312ca785f48",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "V_SDF_route01-ethyl-4-nitrobenzoate-conf1.sdf",
+    "copy": "sources/V_SDF_route01-ethyl-4-nitrobenzoate-conf1.sdf/route01-ethyl-4-nitrobenzoate-conf1.sdf",
+    "sha256": "60e537da8ab7a6d75bd938e581161e4471391986cab301226fd5860dfa7354b1",
+    "upstream_sha256": "60e537da8ab7a6d75bd938e581161e4471391986cab301226fd5860dfa7354b1",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "V_SDF_route01-ethyl-4-nitrobenzoate-conf2.sdf",
+    "copy": "sources/V_SDF_route01-ethyl-4-nitrobenzoate-conf2.sdf/route01-ethyl-4-nitrobenzoate-conf2.sdf",
+    "sha256": "2ee406d775d4c24445dc480fb277be753a115c19edfb8bf7c5d0533674ff0604",
+    "upstream_sha256": "2ee406d775d4c24445dc480fb277be753a115c19edfb8bf7c5d0533674ff0604",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "V_NITRO_IMAGE",
+    "copy": "sources/V_NITRO_IMAGE/route01-conf1-visualizer-open.png",
+    "sha256": "35c514c1106df4e5c684e7d13e506ba176112624747168a685c733f37d112a83",
+    "upstream_sha256": "35c514c1106df4e5c684e7d13e506ba176112624747168a685c733f37d112a83",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "V_MONITOR_route01-distance-monitor-table.png",
+    "copy": "sources/V_MONITOR_route01-distance-monitor-table.png/route01-distance-monitor-table.png",
+    "sha256": "08cc8d0fd4606dd2bcda49862e11fa43d18a85e0a43ca93d051f849e11eb7ab1",
+    "upstream_sha256": "08cc8d0fd4606dd2bcda49862e11fa43d18a85e0a43ca93d051f849e11eb7ab1",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "V_MONITOR_route01-angle-monitor-table.png",
+    "copy": "sources/V_MONITOR_route01-angle-monitor-table.png/route01-angle-monitor-table.png",
+    "sha256": "61bec9038a65f881eadcfab944f21f8d38e312297225d5f90c30421c96db92bc",
+    "upstream_sha256": "61bec9038a65f881eadcfab944f21f8d38e312297225d5f90c30421c96db92bc",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "V_MONITOR_route01-conf2-distance-monitor.png",
+    "copy": "sources/V_MONITOR_route01-conf2-distance-monitor.png/route01-conf2-distance-monitor.png",
+    "sha256": "0d68a29165ecd90e778897242cdafce8d964403a4cb8ec2ace94a95c0fc9ff3e",
+    "upstream_sha256": "0d68a29165ecd90e778897242cdafce8d964403a4cb8ec2ace94a95c0fc9ff3e",
+    "scope": "public derivative; original immutable hash retained"
+  },
+  {
+    "id": "V_MONITOR_route01-conf2-angle-monitor.png",
+    "copy": "sources/V_MONITOR_route01-conf2-angle-monitor.png/route01-conf2-angle-monitor.png",
+    "sha256": "0221359b067ae0787cbf6b8ff8db02092fcbbe11be4c426f0059128035ca775c",
+    "upstream_sha256": "0221359b067ae0787cbf6b8ff8db02092fcbbe11be4c426f0059128035ca775c",
+    "scope": "public derivative; original immutable hash retained"
+  }
+]

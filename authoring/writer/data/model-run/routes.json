@@ -1,0 +1,1071 @@
+{
+  "schema_version": "0.2",
+  "task": "routes",
+  "model": "aizynthfinder",
+  "created_at": "2026-10-31T06:10:40.850394+00:00",
+  "status": "success",
+  "inference_executed": true,
+  "input_path": ".\\results\\benzocaine-live-20261031-03\\input.json",
+  "input_sha256": "71ee5a5a194c89ed402b66f54f0812a0f71838bdc6366d7ebeb3028a74f3998b",
+  "adapter_sha256": "3e0472c874d2a637fc9487ac98c80ea7ea550b8b8c251af1f1ae63a7a91f1109",
+  "predictions": [
+    {
+      "route_id": "route-01",
+      "steps": [
+        {
+          "step_id": "step-01",
+          "depends_on": [],
+          "precursor_stock_flags": [
+            true
+          ],
+          "reaction_smiles": "CCOC(=O)c1ccc([N+](=O)[O-])cc1>>CCOC(=O)c1ccc(N)cc1",
+          "precursor_smiles": [
+            "CCOC(=O)c1ccc([N+](=O)[O-])cc1"
+          ],
+          "product_smiles": "CCOC(=O)c1ccc(N)cc1",
+          "metadata": {
+            "template_hash": "664f7756f7526ad6c07e82dd3b3c15f7aabccbc99837dd22105068a2cfc385b5",
+            "classification": "0.0 Unrecognized",
+            "library_occurence": 33350,
+            "policy_probability": 0.42239999771118164,
+            "policy_probability_rank": 0,
+            "policy_name": "uspto",
+            "template_code": 17064,
+            "template": "[NH2;D1;+0:1]-[c:2]>>O=[N+;H0;D3:1](-[O-])-[c:2]",
+            "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([N+:10](=[O:13])[O-:14])[cH:11][cH:12]1"
+          },
+          "caveat": "Template-derived disconnection; omitted agents were not reconstructed."
+        }
+      ],
+      "metadata": {
+        "created_at_iteration": 1,
+        "is_solved": true
+      },
+      "is_solved": true,
+      "scores": {
+        "state score": 0.9976287063411217,
+        "number of reactions": 1,
+        "number of pre-cursors": 1,
+        "number of pre-cursors in stock": 1
+      }
+    },
+    {
+      "route_id": "route-02",
+      "steps": [
+        {
+          "step_id": "step-01",
+          "depends_on": [],
+          "precursor_stock_flags": [
+            true
+          ],
+          "reaction_smiles": "CCOC(=O)c1ccc(NC(C)=O)cc1>>CCOC(=O)c1ccc(N)cc1",
+          "precursor_smiles": [
+            "CCOC(=O)c1ccc(NC(C)=O)cc1"
+          ],
+          "product_smiles": "CCOC(=O)c1ccc(N)cc1",
+          "metadata": {
+            "template_hash": "8063032398e59c77d82569a4231c9d8f1dc9cd333085943b3f9ae7b5eafd5071",
+            "classification": "0.0 Unrecognized",
+            "library_occurence": 1668,
+            "policy_probability": 0.011800000444054604,
+            "policy_probability_rank": 5,
+            "policy_name": "uspto",
+            "template_code": 21399,
+            "template": "[NH2;D1;+0:1]-[c:2]>>C-C(=O)-[NH;D2;+0:1]-[c:2]",
+            "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH:10][C:13]([CH3:14])=[O:15])[cH:11][cH:12]1"
+          },
+          "caveat": "Template-derived disconnection; omitted agents were not reconstructed."
+        }
+      ],
+      "metadata": {
+        "created_at_iteration": 4,
+        "is_solved": true
+      },
+      "is_solved": true,
+      "scores": {
+        "state score": 0.9976287063411217,
+        "number of reactions": 1,
+        "number of pre-cursors": 1,
+        "number of pre-cursors in stock": 1
+      }
+    },
+    {
+      "route_id": "route-03",
+      "steps": [
+        {
+          "step_id": "step-01",
+          "depends_on": [],
+          "precursor_stock_flags": [
+            true,
+            true
+          ],
+          "reaction_smiles": "C[Si](C)(C)N[Si](C)(C)C.CCOC(=O)c1ccc(Br)cc1>>CCOC(=O)c1ccc(N)cc1",
+          "precursor_smiles": [
+            "C[Si](C)(C)N[Si](C)(C)C",
+            "CCOC(=O)c1ccc(Br)cc1"
+          ],
+          "product_smiles": "CCOC(=O)c1ccc(N)cc1",
+          "metadata": {
+            "template_hash": "da486c14b949364bbad0a80d030bfb42636d243c23ed7c3a39e69b37c1cd5b78",
+            "classification": "0.0 Unrecognized",
+            "library_occurence": 61,
+            "policy_probability": 0.0013000000035390258,
+            "policy_probability_rank": 19,
+            "policy_name": "uspto",
+            "template_code": 36294,
+            "template": "[NH2;D1;+0:4]-[c;H0;D3;+0:1](:[c:2]):[c:3]>>Br-[c;H0;D3;+0:1](:[c:2]):[c:3].C-[Si](-C)(-C)-[NH;D2;+0:4]-[Si](-C)(-C)-C",
+            "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([Br:13])[cH:11][cH:12]1.[NH:10]([Si:14]([CH3:15])([CH3:16])[CH3:17])[Si:18]([CH3:19])([CH3:20])[CH3:21]"
+          },
+          "caveat": "Template-derived disconnection; omitted agents were not reconstructed."
+        }
+      ],
+      "metadata": {
+        "created_at_iteration": 10,
+        "is_solved": true
+      },
+      "is_solved": true,
+      "scores": {
+        "state score": 0.9976287063411217,
+        "number of reactions": 1,
+        "number of pre-cursors": 2,
+        "number of pre-cursors in stock": 2
+      }
+    },
+    {
+      "route_id": "route-04",
+      "steps": [
+        {
+          "step_id": "step-01",
+          "depends_on": [],
+          "precursor_stock_flags": [
+            true,
+            true
+          ],
+          "reaction_smiles": "CCOC(=O)c1ccc(C(=O)O)cc1.[N-]=[N+]=NP(=O)(c1ccccc1)c1ccccc1>>CCOC(=O)c1ccc(N)cc1",
+          "precursor_smiles": [
+            "CCOC(=O)c1ccc(C(=O)O)cc1",
+            "[N-]=[N+]=NP(=O)(c1ccccc1)c1ccccc1"
+          ],
+          "product_smiles": "CCOC(=O)c1ccc(N)cc1",
+          "metadata": {
+            "template_hash": "ce6d7f4d8f151411474dd8b20aa72a759717b847f7a70371bc1f8953b7a24100",
+            "classification": "0.0 Unrecognized",
+            "library_occurence": 70,
+            "policy_probability": 0.00019999999494757503,
+            "policy_probability_rank": 49,
+            "policy_name": "uspto",
+            "template_code": 34347,
+            "template": "[NH2;D1;+0:4]-[c;H0;D3;+0:1](:[c:2]):[c:3]>>O-C(=O)-[c;H0;D3;+0:1](:[c:2]):[c:3].O=P(-[N;H0;D2;+0:4]=[N+]=[N-])(-c1:c:c:c:c:c:1)-c1:c:c:c:c:c:1",
+            "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([C:13]([OH:14])=[O:15])[cH:11][cH:12]1.[N:10]([P:16](=[O:17])([c:18]1[cH:19][cH:20][cH:21][cH:22][cH:23]1)[c:24]1[cH:25][cH:26][cH:27][cH:28][cH:29]1)=[N+:30]=[N-:31]"
+          },
+          "caveat": "Template-derived disconnection; omitted agents were not reconstructed."
+        }
+      ],
+      "metadata": {
+        "created_at_iteration": 20,
+        "is_solved": true
+      },
+      "is_solved": true,
+      "scores": {
+        "state score": 0.9976287063411217,
+        "number of reactions": 1,
+        "number of pre-cursors": 2,
+        "number of pre-cursors in stock": 2
+      }
+    },
+    {
+      "route_id": "route-05",
+      "steps": [
+        {
+          "step_id": "step-01",
+          "depends_on": [],
+          "precursor_stock_flags": [
+            true
+          ],
+          "reaction_smiles": "CC(=O)O>>CCO",
+          "precursor_smiles": [
+            "CC(=O)O"
+          ],
+          "product_smiles": "CCO",
+          "metadata": {
+            "template_hash": "c42f96a0658c03bc12dc20efce06e66daaeccc675d73631eea24ea610a7227b8",
+            "classification": "0.0 Unrecognized",
+            "library_occurence": 3921,
+            "policy_probability": 0.09149999916553497,
+            "policy_probability_rank": 0,
+            "policy_name": "uspto",
+            "template_code": 32658,
+            "template": "[C:2]-[CH2;D2;+0:1]-[O;D1;H1:3]>>O=[C;H0;D3;+0:1](-[C:2])-[O;D1;H1:3]",
+            "mapped_reaction_smiles": "[CH3:1][CH2:2][OH:3]>>[CH3:1][C:2]([OH:3])=[O:4]"
+          },
+          "caveat": "Template-derived disconnection; omitted agents were not reconstructed."
+        },
+        {
+          "step_id": "step-02",
+          "depends_on": [
+            "step-01"
+          ],
+          "precursor_stock_flags": [
+            false,
+            true
+          ],
+          "reaction_smiles": "CCO.Nc1ccc(C(=O)O)cc1>>CCOC(=O)c1ccc(N)cc1",
+          "precursor_smiles": [
+            "CCO",
+            "Nc1ccc(C(=O)O)cc1"
+          ],
+          "product_smiles": "CCOC(=O)c1ccc(N)cc1",
+          "metadata": {
+            "template_hash": "bf6bd9047791f3252d0082f87523bda9bf230f930fe417ac7de9fa8c502cbf89",
+            "classification": "0.0 Unrecognized",
+            "library_occurence": 6214,
+            "policy_probability": 0.1680999994277954,
+            "policy_probability_rank": 2,
+            "policy_name": "uspto",
+            "template_code": 31869,
+            "template": "[C:4]-[O;H0;D2;+0:5]-[C;H0;D3;+0:1](=[O;D1;H0:2])-[c:3]>>O-[C;H0;D3;+0:1](=[O;D1;H0:2])-[c:3].[C:4]-[OH;D1;+0:5]",
+            "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[C:4](=[O:5])([c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1)[OH:13].[CH3:1][CH2:2][OH:3]"
+          },
+          "caveat": "Template-derived disconnection; omitted agents were not reconstructed."
+        }
+      ],
+      "metadata": {
+        "created_at_iteration": 3,
+        "is_solved": true
+      },
+      "is_solved": true,
+      "scores": {
+        "state score": 0.994039853898894,
+        "number of reactions": 2,
+        "number of pre-cursors": 2,
+        "number of pre-cursors in stock": 2
+      }
+    },
+    {
+      "route_id": "route-06",
+      "steps": [
+        {
+          "step_id": "step-01",
+          "depends_on": [],
+          "precursor_stock_flags": [
+            true
+          ],
+          "reaction_smiles": "CCOC(C)=O>>CCO",
+          "precursor_smiles": [
+            "CCOC(C)=O"
+          ],
+          "product_smiles": "CCO",
+          "metadata": {
+            "template_hash": "13a53dfded53d8e3e9188e0a246098e61687a926572896c49176fbd03c843f33",
+            "classification": "0.0 Unrecognized",
+            "library_occurence": 5091,
+            "policy_probability": 0.07039999961853027,
+            "policy_probability_rank": 1,
+            "policy_name": "uspto",
+            "template_code": 3300,
+            "template": "[C:3]-[C:2]-[OH;D1;+0:1]>>C-C(=O)-[O;H0;D2;+0:1]-[C:2]-[C:3]",
+            "mapped_reaction_smiles": "[CH3:1][CH2:2][OH:3]>>[CH3:1][CH2:2][O:3][C:4]([CH3:5])=[O:6]"
+          },
+          "caveat": "Template-derived disconnection; omitted agents were not reconstructed."
+        },
+        {
+          "step_id": "step-02",
+          "depends_on": [
+            "step-01"
+          ],
+          "precursor_stock_flags": [
+            false,
+            true
+          ],
+          "reaction_smiles": "CCO.Nc1ccc(C(=O)O)cc1>>CCOC(=O)c1ccc(N)cc1",
+          "precursor_smiles": [
+            "CCO",
+            "Nc1ccc(C(=O)O)cc1"
+          ],
+          "product_smiles": "CCOC(=O)c1ccc(N)cc1",
+          "metadata": {
+            "template_hash": "bf6bd9047791f3252d0082f87523bda9bf230f930fe417ac7de9fa8c502cbf89",
+            "classification": "0.0 Unrecognized",
+            "library_occurence": 6214,
+            "policy_probability": 0.1680999994277954,
+            "policy_probability_rank": 2,
+            "policy_name": "uspto",
+            "template_code": 31869,
+            "template": "[C:4]-[O;H0;D2;+0:5]-[C;H0;D3;+0:1](=[O;D1;H0:2])-[c:3]>>O-[C;H0;D3;+0:1](=[O;D1;H0:2])-[c:3].[C:4]-[OH;D1;+0:5]",
+            "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[C:4](=[O:5])([c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1)[OH:13].[CH3:1][CH2:2][OH:3]"
+          },
+          "caveat": "Template-derived disconnection; omitted agents were not reconstructed."
+        }
+      ],
+      "metadata": {
+        "created_at_iteration": 23,
+        "is_solved": true
+      },
+      "is_solved": true,
+      "scores": {
+        "state score": 0.994039853898894,
+        "number of reactions": 2,
+        "number of pre-cursors": 2,
+        "number of pre-cursors in stock": 2
+      }
+    },
+    {
+      "route_id": "route-07",
+      "steps": [
+        {
+          "step_id": "step-01",
+          "depends_on": [],
+          "precursor_stock_flags": [
+            true
+          ],
+          "reaction_smiles": "CCOCc1ccccc1>>CCO",
+          "precursor_smiles": [
+            "CCOCc1ccccc1"
+          ],
+          "product_smiles": "CCO",
+          "metadata": {
+            "template_hash": "81e5d479b07120952b3f1fc090d28c2998576f7437fc81cc6464bff14c12c10a",
+            "classification": "0.0 Unrecognized",
+            "library_occurence": 1954,
+            "policy_probability": 0.027899999171495438,
+            "policy_probability_rank": 3,
+            "policy_name": "uspto",
+            "template_code": 21642,
+            "template": "[C:1]-[OH;D1;+0:2]>>[C:1]-[O;H0;D2;+0:2]-C-c1:c:c:c:c:c:1",
+            "mapped_reaction_smiles": "[CH3:1][CH2:2][OH:3]>>[CH3:1][CH2:2][O:3][CH2:4][c:5]1[cH:6][cH:7][cH:8][cH:9][cH:10]1"
+          },
+          "caveat": "Template-derived disconnection; omitted agents were not reconstructed."
+        },
+        {
+          "step_id": "step-02",
+          "depends_on": [
+            "step-01"
+          ],
+          "precursor_stock_flags": [
+            false,
+            true
+          ],
+          "reaction_smiles": "CCO.Nc1ccc(C(=O)O)cc1>>CCOC(=O)c1ccc(N)cc1",
+          "precursor_smiles": [
+            "CCO",
+            "Nc1ccc(C(=O)O)cc1"
+          ],
+          "product_smiles": "CCOC(=O)c1ccc(N)cc1",
+          "metadata": {
+            "template_hash": "bf6bd9047791f3252d0082f87523bda9bf230f930fe417ac7de9fa8c502cbf89",
+            "classification": "0.0 Unrecognized",
+            "library_occurence": 6214,
+            "policy_probability": 0.1680999994277954,
+            "policy_probability_rank": 2,
+            "policy_name": "uspto",
+            "template_code": 31869,
+            "template": "[C:4]-[O;H0;D2;+0:5]-[C;H0;D3;+0:1](=[O;D1;H0:2])-[c:3]>>O-[C;H0;D3;+0:1](=[O;D1;H0:2])-[c:3].[C:4]-[OH;D1;+0:5]",
+            "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[C:4](=[O:5])([c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1)[OH:13].[CH3:1][CH2:2][OH:3]"
+          },
+          "caveat": "Template-derived disconnection; omitted agents were not reconstructed."
+        }
+      ],
+      "metadata": {
+        "created_at_iteration": 43,
+        "is_solved": true
+      },
+      "is_solved": true,
+      "scores": {
+        "state score": 0.994039853898894,
+        "number of reactions": 2,
+        "number of pre-cursors": 2,
+        "number of pre-cursors in stock": 2
+      }
+    },
+    {
+      "route_id": "route-08",
+      "steps": [
+        {
+          "step_id": "step-01",
+          "depends_on": [],
+          "precursor_stock_flags": [
+            true
+          ],
+          "reaction_smiles": "COC(C)=O>>CCO",
+          "precursor_smiles": [
+            "COC(C)=O"
+          ],
+          "product_smiles": "CCO",
+          "metadata": {
+            "template_hash": "fa0d851e142c3b477b32521aea18d9f060fb648ef723206a28e37b25b71593bd",
+            "classification": "0.0 Unrecognized",
+            "library_occurence": 2881,
+            "policy_probability": 0.020099999383091927,
+            "policy_probability_rank": 5,
+            "policy_name": "uspto",
+            "template_code": 41576,
+            "template": "[C:3]-[CH2;D2;+0:2]-[OH;D1;+0:1]>>C-[O;H0;D2;+0:1]-[C;H0;D3;+0:2](=O)-[C:3]",
+            "mapped_reaction_smiles": "[CH3:1][CH2:2][OH:3]>>[CH3:1][C:2]([O:3][CH3:4])=[O:5]"
+          },
+          "caveat": "Template-derived disconnection; omitted agents were not reconstructed."
+        },
+        {
+          "step_id": "step-02",
+          "depends_on": [
+            "step-01"
+          ],
+          "precursor_stock_flags": [
+            false,
+            true
+          ],
+          "reaction_smiles": "CCO.Nc1ccc(C(=O)O)cc1>>CCOC(=O)c1ccc(N)cc1",
+          "precursor_smiles": [
+            "CCO",
+            "Nc1ccc(C(=O)O)cc1"
+          ],
+          "product_smiles": "CCOC(=O)c1ccc(N)cc1",
+          "metadata": {
+            "template_hash": "bf6bd9047791f3252d0082f87523bda9bf230f930fe417ac7de9fa8c502cbf89",
+            "classification": "0.0 Unrecognized",
+            "library_occurence": 6214,
+            "policy_probability": 0.1680999994277954,
+            "policy_probability_rank": 2,
+            "policy_name": "uspto",
+            "template_code": 31869,
+            "template": "[C:4]-[O;H0;D2;+0:5]-[C;H0;D3;+0:1](=[O;D1;H0:2])-[c:3]>>O-[C;H0;D3;+0:1](=[O;D1;H0:2])-[c:3].[C:4]-[OH;D1;+0:5]",
+            "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[C:4](=[O:5])([c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1)[OH:13].[CH3:1][CH2:2][OH:3]"
+          },
+          "caveat": "Template-derived disconnection; omitted agents were not reconstructed."
+        }
+      ],
+      "metadata": {
+        "created_at_iteration": 61,
+        "is_solved": true
+      },
+      "is_solved": true,
+      "scores": {
+        "state score": 0.994039853898894,
+        "number of reactions": 2,
+        "number of pre-cursors": 2,
+        "number of pre-cursors in stock": 2
+      }
+    },
+    {
+      "route_id": "route-09",
+      "steps": [
+        {
+          "step_id": "step-01",
+          "depends_on": [],
+          "precursor_stock_flags": [
+            true
+          ],
+          "reaction_smiles": "CCO[Si](C)(C)C(C)(C)C>>CCO",
+          "precursor_smiles": [
+            "CCO[Si](C)(C)C(C)(C)C"
+          ],
+          "product_smiles": "CCO",
+          "metadata": {
+            "template_hash": "5a6df5201d3deedc0c8a2e95760ac64e7b20bed15455d053a10230fddcd650d2",
+            "classification": "0.0 Unrecognized",
+            "library_occurence": 5956,
+            "policy_probability": 0.008799999952316284,
+            "policy_probability_rank": 7,
+            "policy_name": "uspto",
+            "template_code": 15128,
+            "template": "[C:2]-[OH;D1;+0:1]>>C-C(-C)(-C)-[Si](-C)(-C)-[O;H0;D2;+0:1]-[C:2]",
+            "mapped_reaction_smiles": "[CH3:1][CH2:2][OH:3]>>[CH3:1][CH2:2][O:3][Si:4]([C:5]([CH3:6])([CH3:7])[CH3:8])([CH3:9])[CH3:10]"
+          },
+          "caveat": "Template-derived disconnection; omitted agents were not reconstructed."
+        },
+        {
+          "step_id": "step-02",
+          "depends_on": [
+            "step-01"
+          ],
+          "precursor_stock_flags": [
+            false,
+            true
+          ],
+          "reaction_smiles": "CCO.Nc1ccc(C(=O)O)cc1>>CCOC(=O)c1ccc(N)cc1",
+          "precursor_smiles": [
+            "CCO",
+            "Nc1ccc(C(=O)O)cc1"
+          ],
+          "product_smiles": "CCOC(=O)c1ccc(N)cc1",
+          "metadata": {
+            "template_hash": "bf6bd9047791f3252d0082f87523bda9bf230f930fe417ac7de9fa8c502cbf89",
+            "classification": "0.0 Unrecognized",
+            "library_occurence": 6214,
+            "policy_probability": 0.1680999994277954,
+            "policy_probability_rank": 2,
+            "policy_name": "uspto",
+            "template_code": 31869,
+            "template": "[C:4]-[O;H0;D2;+0:5]-[C;H0;D3;+0:1](=[O;D1;H0:2])-[c:3]>>O-[C;H0;D3;+0:1](=[O;D1;H0:2])-[c:3].[C:4]-[OH;D1;+0:5]",
+            "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[C:4](=[O:5])([c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1)[OH:13].[CH3:1][CH2:2][OH:3]"
+          },
+          "caveat": "Template-derived disconnection; omitted agents were not reconstructed."
+        }
+      ],
+      "metadata": {
+        "created_at_iteration": 97,
+        "is_solved": true
+      },
+      "is_solved": true,
+      "scores": {
+        "state score": 0.994039853898894,
+        "number of reactions": 2,
+        "number of pre-cursors": 2,
+        "number of pre-cursors in stock": 2
+      }
+    },
+    {
+      "route_id": "route-10",
+      "steps": [
+        {
+          "step_id": "step-01",
+          "depends_on": [],
+          "precursor_stock_flags": [
+            true,
+            true
+          ],
+          "reaction_smiles": "CCOC(=O)c1ccc([N+](=O)[O-])cc1.CC(C)(C)OC(=O)OC(=O)OC(C)(C)C>>CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1",
+          "precursor_smiles": [
+            "CCOC(=O)c1ccc([N+](=O)[O-])cc1",
+            "CC(C)(C)OC(=O)OC(=O)OC(C)(C)C"
+          ],
+          "product_smiles": "CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1",
+          "metadata": {
+            "template_hash": "6c1f0998f5a1204d803a7d26455d4b60ade442865bd5ae920a2684c3975f067c",
+            "classification": "0.0 Unrecognized",
+            "library_occurence": 47,
+            "policy_probability": 0.008200000040233135,
+            "policy_probability_rank": 16,
+            "policy_name": "uspto",
+            "template_code": 18019,
+            "template": "[C;D1;H3:5]-[C:4](-[C;D1;H3:6])(-[C;D1;H3:7])-[#8:3]-[C;H0;D3;+0:1](=[O;D1;H0:2])-[NH;D2;+0:8]-[c:9]>>C-C(-C)(-C)-O-C(=O)-O-[C;H0;D3;+0:1](=[O;D1;H0:2])-[#8:3]-[C:4](-[C;D1;H3:5])(-[C;D1;H3:6])-[C;D1;H3:7].O=[N+;H0;D3:8](-[O-])-[c:9]",
+            "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH:10][C:13]([O:14][C:15]([CH3:16])([CH3:17])[CH3:18])=[O:19])[cH:11][cH:12]1>>[C:13]([O:14][C:15]([CH3:16])([CH3:17])[CH3:18])(=[O:19])[O:20][C:21]([O:22][C:23]([CH3:24])([CH3:25])[CH3:26])=[O:27].[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([N+:10](=[O:28])[O-:29])[cH:11][cH:12]1"
+          },
+          "caveat": "Template-derived disconnection; omitted agents were not reconstructed."
+        },
+        {
+          "step_id": "step-02",
+          "depends_on": [
+            "step-01"
+          ],
+          "precursor_stock_flags": [
+            false
+          ],
+          "reaction_smiles": "CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1>>CCOC(=O)c1ccc(N)cc1",
+          "precursor_smiles": [
+            "CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1"
+          ],
+          "product_smiles": "CCOC(=O)c1ccc(N)cc1",
+          "metadata": {
+            "template_hash": "303ca079c60ed19d48241eab345c45a0301370b759b04d5bf70d770b04fd164b",
+            "classification": "0.0 Unrecognized",
+            "library_occurence": 1947,
+            "policy_probability": 0.0052999998442828655,
+            "policy_probability_rank": 7,
+            "policy_name": "uspto",
+            "template_code": 8083,
+            "template": "[NH2;D1;+0:1]-[c:2]>>C-C(-C)(-C)-O-C(=O)-[NH;D2;+0:1]-[c:2]",
+            "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH:10][C:13]([O:14][C:15]([CH3:16])([CH3:17])[CH3:18])=[O:19])[cH:11][cH:12]1"
+          },
+          "caveat": "Template-derived disconnection; omitted agents were not reconstructed."
+        }
+      ],
+      "metadata": {
+        "created_at_iteration": 57,
+        "is_solved": true
+      },
+      "is_solved": true,
+      "scores": {
+        "state score": 0.994039853898894,
+        "number of reactions": 2,
+        "number of pre-cursors": 2,
+        "number of pre-cursors in stock": 2
+      }
+    },
+    {
+      "route_id": "route-11",
+      "steps": [
+        {
+          "step_id": "step-01",
+          "depends_on": [],
+          "precursor_stock_flags": [
+            true,
+            true
+          ],
+          "reaction_smiles": "CC(C)(C)OC(N)=O.CCOC(=O)c1ccc(Br)cc1>>CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1",
+          "precursor_smiles": [
+            "CC(C)(C)OC(N)=O",
+            "CCOC(=O)c1ccc(Br)cc1"
+          ],
+          "product_smiles": "CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1",
+          "metadata": {
+            "template_hash": "75721415d53dcdeab06befe74ff673721c6b194c12e47ced2154269ce281cede",
+            "classification": "0.0 Unrecognized",
+            "library_occurence": 59,
+            "policy_probability": 0.0032999999821186066,
+            "policy_probability_rank": 23,
+            "policy_name": "uspto",
+            "template_code": 19596,
+            "template": "[C;D1;H3:4]-[C:5](-[C;D1;H3:6])(-[C;D1;H3:7])-[#8:8]-[C:9](=[O;D1;H0:11])-[NH;D2;+0:10]-[c;H0;D3;+0:1](:[c:2]):[c:3]>>Br-[c;H0;D3;+0:1](:[c:2]):[c:3].[C;D1;H3:4]-[C:5](-[C;D1;H3:6])(-[C;D1;H3:7])-[#8:8]-[C:9](-[NH2;D1;+0:10])=[O;D1;H0:11]",
+            "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH:10][C:13]([O:14][C:15]([CH3:16])([CH3:17])[CH3:18])=[O:19])[cH:11][cH:12]1>>[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([Br:20])[cH:11][cH:12]1.[NH2:10][C:13]([O:14][C:15]([CH3:16])([CH3:17])[CH3:18])=[O:19]"
+          },
+          "caveat": "Template-derived disconnection; omitted agents were not reconstructed."
+        },
+        {
+          "step_id": "step-02",
+          "depends_on": [
+            "step-01"
+          ],
+          "precursor_stock_flags": [
+            false
+          ],
+          "reaction_smiles": "CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1>>CCOC(=O)c1ccc(N)cc1",
+          "precursor_smiles": [
+            "CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1"
+          ],
+          "product_smiles": "CCOC(=O)c1ccc(N)cc1",
+          "metadata": {
+            "template_hash": "303ca079c60ed19d48241eab345c45a0301370b759b04d5bf70d770b04fd164b",
+            "classification": "0.0 Unrecognized",
+            "library_occurence": 1947,
+            "policy_probability": 0.0052999998442828655,
+            "policy_probability_rank": 7,
+            "policy_name": "uspto",
+            "template_code": 8083,
+            "template": "[NH2;D1;+0:1]-[c:2]>>C-C(-C)(-C)-O-C(=O)-[NH;D2;+0:1]-[c:2]",
+            "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH:10][C:13]([O:14][C:15]([CH3:16])([CH3:17])[CH3:18])=[O:19])[cH:11][cH:12]1"
+          },
+          "caveat": "Template-derived disconnection; omitted agents were not reconstructed."
+        }
+      ],
+      "metadata": {
+        "created_at_iteration": 75,
+        "is_solved": true
+      },
+      "is_solved": true,
+      "scores": {
+        "state score": 0.994039853898894,
+        "number of reactions": 2,
+        "number of pre-cursors": 2,
+        "number of pre-cursors in stock": 2
+      }
+    },
+    {
+      "route_id": "route-12",
+      "steps": [
+        {
+          "step_id": "step-01",
+          "depends_on": [],
+          "precursor_stock_flags": [
+            true,
+            true
+          ],
+          "reaction_smiles": "CC(C)(C)O.CCOC(=O)c1ccc(N=C=O)cc1>>CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1",
+          "precursor_smiles": [
+            "CC(C)(C)O",
+            "CCOC(=O)c1ccc(N=C=O)cc1"
+          ],
+          "product_smiles": "CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1",
+          "metadata": {
+            "template_hash": "8b76950ffe2d69e2b5c3a150443a9d193a187a5fe22642a78f99bf6e6890e3b9",
+            "classification": "0.0 Unrecognized",
+            "library_occurence": 436,
+            "policy_probability": 0.003100000089034438,
+            "policy_probability_rank": 27,
+            "policy_name": "uspto",
+            "template_code": 23231,
+            "template": "[C:1]-[O;H0;D2;+0:2]-[C;H0;D3;+0:4](=[O;D1;H0:3])-[NH;D2;+0:5]-[c:6]>>[C:1]-[OH;D1;+0:2].[O;D1;H0:3]=[C;H0;D2;+0:4]=[N;H0;D2;+0:5]-[c:6]",
+            "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH:10][C:13]([O:14][C:15]([CH3:16])([CH3:17])[CH3:18])=[O:19])[cH:11][cH:12]1>>[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([N:10]=[C:13]=[O:19])[cH:11][cH:12]1.[OH:14][C:15]([CH3:16])([CH3:17])[CH3:18]"
+          },
+          "caveat": "Template-derived disconnection; omitted agents were not reconstructed."
+        },
+        {
+          "step_id": "step-02",
+          "depends_on": [
+            "step-01"
+          ],
+          "precursor_stock_flags": [
+            false
+          ],
+          "reaction_smiles": "CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1>>CCOC(=O)c1ccc(N)cc1",
+          "precursor_smiles": [
+            "CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1"
+          ],
+          "product_smiles": "CCOC(=O)c1ccc(N)cc1",
+          "metadata": {
+            "template_hash": "303ca079c60ed19d48241eab345c45a0301370b759b04d5bf70d770b04fd164b",
+            "classification": "0.0 Unrecognized",
+            "library_occurence": 1947,
+            "policy_probability": 0.0052999998442828655,
+            "policy_probability_rank": 7,
+            "policy_name": "uspto",
+            "template_code": 8083,
+            "template": "[NH2;D1;+0:1]-[c:2]>>C-C(-C)(-C)-O-C(=O)-[NH;D2;+0:1]-[c:2]",
+            "mapped_reaction_smiles": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH:10][C:13]([O:14][C:15]([CH3:16])([CH3:17])[CH3:18])=[O:19])[cH:11][cH:12]1"
+          },
+          "caveat": "Template-derived disconnection; omitted agents were not reconstructed."
+        }
+      ],
+      "metadata": {
+        "created_at_iteration": 94,
+        "is_solved": true
+      },
+      "is_solved": true,
+      "scores": {
+        "state score": 0.994039853898894,
+        "number of reactions": 2,
+        "number of pre-cursors": 2,
+        "number of pre-cursors in stock": 2
+      }
+    }
+  ],
+  "reason": "search_completed",
+  "command": [
+    "<historical external model/runtime root; not included>\\.venv-aizynth\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    ".\\scripts\\predict_routes.py",
+    "--worker",
+    ".\\results\\benzocaine-live-20261031-03\\input.json",
+    ".\\configs\\aizynthfinder.json",
+    ".\\results\\benzocaine-live-20261031-03\\routes.raw.json",
+    ".\\results\\benzocaine-live-20261031-03\\routes.metadata.json"
+  ],
+  "configuration": {
+    "expansion": {
+      "uspto": [
+        "<historical external model/runtime root; not included>/models/aizynthfinder/uspto_model.onnx",
+        "<historical external model/runtime root; not included>/models/aizynthfinder/uspto_templates.csv.gz"
+      ]
+    },
+    "stock": {
+      "zinc": {
+        "type": "disk_stock.DiskInchiStock",
+        "path": ".\\assets\\stock-buckets"
+      }
+    },
+    "search": {
+      "time_limit": 120,
+      "iteration_limit": 100,
+      "max_transforms": 4,
+      "exclude_target_from_stock": true
+    },
+    "post_processing": {
+      "all_routes": true
+    }
+  },
+  "configuration_sha256": "ef98c6f2fa1540fb59b41837afc33b550d7c5800fa16e71e50ebc3ec7edfc6bd",
+  "asset_sha256": {
+    "<historical external model/runtime root; not included>/models/aizynthfinder/uspto_model.onnx": "bd0a3cb74cd7068de474c8fb789a00a66bc42c75636d66510ccac585ebe928f8",
+    "<historical external model/runtime root; not included>/models/aizynthfinder/uspto_templates.csv.gz": "a4f1945e90cfa195538320833d68aed38f14e2fcc2f8afb5d958bc920edcafbe"
+  },
+  "derived_stock_provenance": {
+    "status": "validated",
+    "source_path": "<historical external model/runtime root; not included>\\models\\aizynthfinder\\zinc_stock.hdf5",
+    "source_sha256": "99d39a6f807c3e815487500bafc2b4a9dc66a31af189e3b1776874fb0d4a188d",
+    "source_rows": 17422831,
+    "extracted_rows": 17422831,
+    "record_bytes": 28,
+    "literal_pattern": "(?:X\\x1b\\x00\\x00\\x00|\\x8c\\x1b|C\\x1b|U\\x1b|T\\x1b\\x00\\x00\\x00)([A-Z]{14}-[A-Z]{10}-[A-Z])",
+    "samples": [
+      "RYYVLZVUVIJVGH-UHFFFAOYSA-N",
+      "HZZVJAQRINQKSD-RQJHMYQMSA-N",
+      "RRTKVYSLIGQWCO-UHFFFAOYSA-N",
+      "YAPQBXQYLJRXSA-UHFFFAOYSA-N",
+      "SZPBAPFUXAADQV-UHFFFAOYSA-N"
+    ],
+    "files": {
+      "A.keys": {
+        "bytes": 19730844,
+        "sha256": "f50b6521d8e9bc07069049d9e1be1fe02eb8053437202665c1767d0dc176fe9d"
+      },
+      "B.keys": {
+        "bytes": 19786844,
+        "sha256": "943a0dbf930e6127211a0555ba7ac00dd1de0c1f5f78ada5fa501719b20664df"
+      },
+      "C.keys": {
+        "bytes": 19726476,
+        "sha256": "378d594b4a176308cd2bf96c66038b33d25f876e24faa2b0c337dad0ee28af7f"
+      },
+      "D.keys": {
+        "bytes": 19647600,
+        "sha256": "f7ff85975bb6679276dab8a586aacf7f9d878d0b4207403db4ec1827778eab69"
+      },
+      "E.keys": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "F.keys": {
+        "bytes": 19731852,
+        "sha256": "77bc6860764b88ce01b1b1d185476e9cb0bc75fb7de0054744207f827da5dc13"
+      },
+      "G.keys": {
+        "bytes": 19736164,
+        "sha256": "7bbb691bac66be27404e2f63e54fec3146e588a68246bf478f7b64f1bafeaa98"
+      },
+      "H.keys": {
+        "bytes": 19717992,
+        "sha256": "818edddb0943c1569b48e14bcc81932c37f642cb3778aaa60b6d49996189ab5f"
+      },
+      "I.keys": {
+        "bytes": 20163052,
+        "sha256": "4d0c72a7b457d849200968fab637e428978e8b3eb1954344a5a66cbaa1a35aa6"
+      },
+      "J.keys": {
+        "bytes": 20265840,
+        "sha256": "84a350eb22b8afbd82c6c7461a1d387db7478eab64ce3fae6cfda87001a088ce"
+      },
+      "K.keys": {
+        "bytes": 20304732,
+        "sha256": "1fd4f9e279aab98dfd463bbbc263cb12b1ce85325d51d63bd230a0f0a28d217a"
+      },
+      "L.keys": {
+        "bytes": 20352948,
+        "sha256": "72d92da38b28549bbbdaff92ad7b27536c7d50148c6d6acb12c5b322b81d6b47"
+      },
+      "M.keys": {
+        "bytes": 20334076,
+        "sha256": "f89058aeaa413bd9aae27022568fc8faa161c79019df90b9992b90fe3429e86f"
+      },
+      "N.keys": {
+        "bytes": 20318312,
+        "sha256": "a0a2e06d94c6cdf14cd07f45d7f4fcc081685849fc512a66ab6c4e01a2aa4803"
+      },
+      "O.keys": {
+        "bytes": 20332480,
+        "sha256": "63d7d3372bb59fff158c7fb483ab6f0d23f61d082acecf9eda4416390edb23c7"
+      },
+      "P.keys": {
+        "bytes": 20221460,
+        "sha256": "6af0e8aa4365e51a4a0838eda94a3992f719a96618bbad71c9c25d05b0cf96ef"
+      },
+      "Q.keys": {
+        "bytes": 20312208,
+        "sha256": "966868c61215672b5c5e7b9a18285ba1839af9d0ea8d8a58439a1b36b0063c72"
+      },
+      "R.keys": {
+        "bytes": 20279952,
+        "sha256": "7e6399d81600196ee164ce6a3c58ddf2bf71a7979c57e952a7fb8a1cec44a698"
+      },
+      "S.keys": {
+        "bytes": 20239268,
+        "sha256": "c8d042940177da9d8afdb06bd9a036a96ad9e4c80cef827a3bab4f3debe2d24e"
+      },
+      "T.keys": {
+        "bytes": 4795560,
+        "sha256": "07bd8eb725d30cc1a3adc8f8abf8ab2d0bc2bd68e972c2f869727867502803e9"
+      },
+      "U.keys": {
+        "bytes": 20318760,
+        "sha256": "7cf14696a7778b5ace9d471f5fc17d9a77b617e89f2bc94702ebdb298faabc30"
+      },
+      "V.keys": {
+        "bytes": 20259960,
+        "sha256": "f4fcb2c56a09f490ec26e05904f128e4e32be924f18a875def713b40217de06f"
+      },
+      "W.keys": {
+        "bytes": 20291572,
+        "sha256": "8cbc5f4a8ae7b6e98196a48c3b3d758063a9db430bf8cd2d0c6562e919a12684"
+      },
+      "X.keys": {
+        "bytes": 20278944,
+        "sha256": "2f435a5d48bb1fc0640ded255fc225cf89c85bf759f4c162ee7a5b3246525fc2"
+      },
+      "Y.keys": {
+        "bytes": 20377756,
+        "sha256": "e814501e33d443b5357c81bb36edce94ee269665d5ccb54bcf9ace48b771883a"
+      },
+      "Z.keys": {
+        "bytes": 20314616,
+        "sha256": "beea9835f948870982cfcfd3fe1156625511db7fefc9abef84e34d62bf652dfc"
+      }
+    },
+    "semantics": "Exact original InChIKey literals partitioned by first letter; no stock subset or Bloom approximation",
+    "tables_version": "3.11.1"
+  },
+  "execution_attempted": true,
+  "package_version": "4.4.1",
+  "package_versions": {
+    "rdkit": "2023.9.6",
+    "onnxruntime": "1.23.2",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "reaction-utils": "1.9.3"
+  },
+  "finder_source_sha256": "90b4d2ef6d53e9261d9727c55332f8d5ee31e97d7a292d83642cd99ad2711f9a",
+  "source_repository": "https://github.com/MolecularAI/aizynthfinder",
+  "random_seed": 42,
+  "numpy_seed": 42,
+  "filter_policy": "disabled; expansion-policy-only baseline",
+  "statistics": {
+    "target": "CCOC(=O)c1ccc(N)cc1",
+    "search_time": 8.4323410987854,
+    "first_solution_time": 0.06901144981384277,
+    "first_solution_iteration": 1,
+    "number_of_nodes": 129,
+    "max_transforms": 4,
+    "max_children": 20,
+    "number_of_routes": 70,
+    "number_of_solved_routes": 54,
+    "top_score": 0.9976287063411217,
+    "is_solved": true,
+    "number_of_steps": 1,
+    "number_of_precursors": 1,
+    "number_of_precursors_in_stock": 1,
+    "precursors_in_stock": "CCOC(=O)c1ccc([N+](=O)[O-])cc1",
+    "precursors_not_in_stock": "",
+    "precursors_availability": "zinc",
+    "policy_used_counts": {
+      "uspto": 128
+    },
+    "profiling": {
+      "expansion_calls": 70,
+      "reactants_generations": 839,
+      "iterations": 100
+    }
+  },
+  "stock_info": {
+    "CCOC(=O)c1ccc([N+](=O)[O-])cc1": [
+      "zinc"
+    ],
+    "CCOC(=O)c1ccc(NC(C)=O)cc1": [
+      "zinc"
+    ],
+    "CCOC(=O)c1ccc(Br)cc1": [
+      "zinc"
+    ],
+    "C[Si](C)(C)N[Si](C)(C)C": [
+      "zinc"
+    ],
+    "CCOC(=O)c1ccc(C(=O)O)cc1": [
+      "zinc"
+    ],
+    "[N-]=[N+]=NP(=O)(c1ccccc1)c1ccccc1": [
+      "zinc"
+    ],
+    "Nc1ccc(C(=O)O)cc1": [
+      "zinc"
+    ],
+    "CC(=O)O": [
+      "zinc"
+    ],
+    "CCOC(C)=O": [
+      "zinc"
+    ],
+    "CCOCc1ccccc1": [
+      "zinc"
+    ],
+    "COC(C)=O": [
+      "zinc"
+    ],
+    "CCO[Si](C)(C)C(C)(C)C": [
+      "zinc"
+    ],
+    "CC(C)(C)OC(=O)OC(=O)OC(C)(C)C": [
+      "zinc"
+    ],
+    "CC(C)(C)OC(N)=O": [
+      "zinc"
+    ],
+    "CCOC(=O)c1ccc(N=C=O)cc1": [
+      "zinc"
+    ],
+    "CC(C)(C)O": [
+      "zinc"
+    ],
+    "COC(=O)c1ccc(N)cc1": [
+      "zinc"
+    ],
+    "N=C(c1ccccc1)c1ccccc1": [
+      "zinc"
+    ],
+    "OCc1ccccc1": [
+      "zinc"
+    ],
+    "BrCc1ccccc1": [
+      "zinc"
+    ],
+    "CCOC(=O)c1ccc(NC(=O)O)cc1": [
+      "zinc"
+    ],
+    "CCOC(=O)c1ccc(Cl)cc1": [
+      "zinc"
+    ],
+    "NCc1ccccc1": [
+      "zinc"
+    ],
+    "NC(=O)c1ccc(N)cc1": [
+      "zinc"
+    ],
+    "CC(=O)Cl": [
+      "zinc"
+    ],
+    "CC(C)(C)OC(=O)Nc1ccc(C(=O)O)cc1": [
+      "zinc"
+    ],
+    "[N-]=[N+]=Nc1ccc(C(=O)O)cc1": [
+      "zinc"
+    ],
+    "O=C(O)c1ccc(Br)cc1": [
+      "zinc"
+    ],
+    "O=C(O)c1ccc(NC(=O)C(F)(F)F)cc1": [
+      "zinc"
+    ],
+    "CCOC(=O)Cl": [
+      "zinc"
+    ],
+    "O=C(OC(=O)C(F)(F)F)C(F)(F)F": [
+      "zinc"
+    ],
+    "Nc1ccc(Br)cc1": [
+      "zinc"
+    ],
+    "O=C(Cl)OCc1ccccc1": [
+      "zinc"
+    ],
+    "O=C1CCC(=O)N1Br": [
+      "zinc"
+    ],
+    "O=C(O)c1ccc(NCc2ccccc2)cc1": [
+      "zinc"
+    ],
+    "O=C(O)C(F)(F)F": [
+      "zinc"
+    ],
+    "O=C(O)c1ccc(I)cc1": [
+      "zinc"
+    ],
+    "O=C(O)c1ccc(N=Cc2ccccc2)cc1": [
+      "zinc"
+    ],
+    "O=S(=O)(O)O": [],
+    "N#Cc1ccc(Br)cc1": [
+      "zinc"
+    ],
+    "C=O": [],
+    "I": [],
+    "O=S(Cl)Cl": [
+      "zinc"
+    ],
+    "II": [],
+    "CCO": [],
+    "CCOC(=O)c1ccc(O)cc1": [
+      "zinc"
+    ],
+    "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F": [],
+    "CCI": [],
+    "Br": [],
+    "BrC(Br)(Br)Br": [],
+    "BrP(Br)Br": []
+  },
+  "exclude_target_from_stock": true,
+  "raw_path": ".\\results\\benzocaine-live-20261031-03\\routes.raw.json",
+  "total_raw_routes": 54,
+  "selection_policy": {
+    "limit": 12,
+    "multistep_reserve": 4,
+    "note": "Computational budget: initial score-order candidates plus multi-step diversity. Raw routes retained in full; no claim of feasibility."
+  },
+  "completed_at": "2026-10-31T06:11:02.061745+00:00",
+  "log_path": ".\\results\\benzocaine-live-20261031-03\\routes.log"
+}

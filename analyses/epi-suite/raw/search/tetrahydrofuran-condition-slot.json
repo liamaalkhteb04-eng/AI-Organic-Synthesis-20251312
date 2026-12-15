@@ -1,0 +1,12 @@
+[
+  {
+    "name": "TETRAHYDROFURAN",
+    "smiles": "C1CCOC1",
+    "cas": "000109-99-9"
+  },
+  {
+    "name": "TETRAHYDROFURAN-2,3,4,5-TETRACARBOXYLIC ACID",
+    "smiles": "C1(C(C(C(=O)O)OC1C(=O)O)C(=O)O)C(=O)O",
+    "cas": "026106-63-8"
+  }
+]

@@ -1,0 +1,4 @@
+﻿대상,배좌·매핑,실제 관찰,가능한 해석,해석 한계,출처ID/위치
+route-01 전구체,"배좌1/2; N10/O11/O12, C9; 주변C8/C13 및 H serial21/22",니트로기가 고리 끝에 보이고 ortho 위치에 H가 있음; 측면 투영에서 원자 겹침,현재 구조에 큰 ortho 치환기가 보이지 않는다는 정성 관찰. 고리/수소가 투영에 겹칠 수 있음,겹침=물리적 차폐 아님. Pd/H2 접근·흡착면·장벽 미확인,V_INDEX V01–V04; V_NITRO_IMAGE; V_MAP
+route-05 PABA,"배좌4; C6/O7/O8, ipsoC5, 주변C4/C9,H serial14/16; paraN1",카르복실기가 고리 바깥 끝에 보임; 시점 변경으로 고리와 주변 H 겹침 변화,반응 중심 C6 부근이 표시 시점들에서 식별됨. para아미노기는 반대쪽 끝,카메라에서 보임이 ethanol의 접근 가능성을 증명하지 않음. 산성 매질 protonation 미반영,V_HOME_19/24 이미지; GUI trace; V_INDEX V05–V07
+route-05 ethanol,"배좌2; O3, C2, OH H serial9",OH가 에틸 골격 말단 가장자리에 보임; H/C 투영 겹침 있음,고립분자 말단 OH의 정성적 노출,PABA와 별도 탭. O3–C6 분자간 거리/각도0건; 친핵성·반응배향 미검증,V_HOME_13/16 이미지; GUI trace; V_INDEX V08

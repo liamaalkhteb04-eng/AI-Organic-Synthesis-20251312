@@ -1,0 +1,167 @@
+{
+  "rdkit_version": "2026.03.2",
+  "source_routes_sha256": "a5256cab92771f695bff3b594e7a29ff0193f343923a51090e9df6da7dab6e63",
+  "note": "Forward depictions of actual retrosynthetic edges; no missing agents added.",
+  "figures": [
+    {
+      "route_id": "route-01",
+      "step_id": "step-01",
+      "reaction_smiles": "CCOC(=O)c1ccc([N+](=O)[O-])cc1>>CCOC(=O)c1ccc(N)cc1",
+      "status": "success",
+      "image_path": ".\\results\\benzocaine-live-20261031-04\\figures\\route-01-step-01.png",
+      "sha256": "42f47032880a4b4e5936e5cf8572e3ec44232953f592b7132bb230ef21dda3d7"
+    },
+    {
+      "route_id": "route-02",
+      "step_id": "step-01",
+      "reaction_smiles": "CCOC(=O)c1ccc(NC(C)=O)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "status": "success",
+      "image_path": ".\\results\\benzocaine-live-20261031-04\\figures\\route-02-step-01.png",
+      "sha256": "cf09de3b47f8354e1bb9bcff219bb8ded618309f2ae77477fbbe052d5b8075c2"
+    },
+    {
+      "route_id": "route-03",
+      "step_id": "step-01",
+      "reaction_smiles": "C[Si](C)(C)N[Si](C)(C)C.CCOC(=O)c1ccc(Br)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "status": "success",
+      "image_path": ".\\results\\benzocaine-live-20261031-04\\figures\\route-03-step-01.png",
+      "sha256": "f193169f2a8a1e862d136b21e3699268f25f5220d37cf198053a886739404ea2"
+    },
+    {
+      "route_id": "route-04",
+      "step_id": "step-01",
+      "reaction_smiles": "CCOC(=O)c1ccc(C(=O)O)cc1.[N-]=[N+]=NP(=O)(c1ccccc1)c1ccccc1>>CCOC(=O)c1ccc(N)cc1",
+      "status": "success",
+      "image_path": ".\\results\\benzocaine-live-20261031-04\\figures\\route-04-step-01.png",
+      "sha256": "06c5119d46b63c104def9f0ef5a1dcc5219b7b71d0c2e1f096bdb7152b1aae0a"
+    },
+    {
+      "route_id": "route-05",
+      "step_id": "step-01",
+      "reaction_smiles": "CC(=O)O>>CCO",
+      "status": "success",
+      "image_path": ".\\results\\benzocaine-live-20261031-04\\figures\\route-05-step-01.png",
+      "sha256": "eb2995a7f1ff8bdd381efa7d5485033b7bab9d1938a44439ff5d00e094ce6c1d"
+    },
+    {
+      "route_id": "route-05",
+      "step_id": "step-02",
+      "reaction_smiles": "CCO.Nc1ccc(C(=O)O)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "status": "success",
+      "image_path": ".\\results\\benzocaine-live-20261031-04\\figures\\route-05-step-02.png",
+      "sha256": "ecc5a2b821d81e10b71cebceeb8e57a3d697e0c45e611da51622ebb99cb0fadb"
+    },
+    {
+      "route_id": "route-06",
+      "step_id": "step-01",
+      "reaction_smiles": "CCOC(C)=O>>CCO",
+      "status": "success",
+      "image_path": ".\\results\\benzocaine-live-20261031-04\\figures\\route-06-step-01.png",
+      "sha256": "ca5a6136f22b0e5e9ef6b2c43fc22401dc7dd0c964e7035898ea36a67209a6ce"
+    },
+    {
+      "route_id": "route-06",
+      "step_id": "step-02",
+      "reaction_smiles": "CCO.Nc1ccc(C(=O)O)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "status": "success",
+      "image_path": ".\\results\\benzocaine-live-20261031-04\\figures\\route-06-step-02.png",
+      "sha256": "ecc5a2b821d81e10b71cebceeb8e57a3d697e0c45e611da51622ebb99cb0fadb"
+    },
+    {
+      "route_id": "route-07",
+      "step_id": "step-01",
+      "reaction_smiles": "CCOCc1ccccc1>>CCO",
+      "status": "success",
+      "image_path": ".\\results\\benzocaine-live-20261031-04\\figures\\route-07-step-01.png",
+      "sha256": "1cbd1a4f5493c1c00e9e9801fbe79e78694dac2f457c1ad1144a2cf3021d1320"
+    },
+    {
+      "route_id": "route-07",
+      "step_id": "step-02",
+      "reaction_smiles": "CCO.Nc1ccc(C(=O)O)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "status": "success",
+      "image_path": ".\\results\\benzocaine-live-20261031-04\\figures\\route-07-step-02.png",
+      "sha256": "ecc5a2b821d81e10b71cebceeb8e57a3d697e0c45e611da51622ebb99cb0fadb"
+    },
+    {
+      "route_id": "route-08",
+      "step_id": "step-01",
+      "reaction_smiles": "COC(C)=O>>CCO",
+      "status": "success",
+      "image_path": ".\\results\\benzocaine-live-20261031-04\\figures\\route-08-step-01.png",
+      "sha256": "ab1800eb2201e0543dfa47013d89bded036ad2270e88c39c233ff69c52ad5ee5"
+    },
+    {
+      "route_id": "route-08",
+      "step_id": "step-02",
+      "reaction_smiles": "CCO.Nc1ccc(C(=O)O)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "status": "success",
+      "image_path": ".\\results\\benzocaine-live-20261031-04\\figures\\route-08-step-02.png",
+      "sha256": "ecc5a2b821d81e10b71cebceeb8e57a3d697e0c45e611da51622ebb99cb0fadb"
+    },
+    {
+      "route_id": "route-09",
+      "step_id": "step-01",
+      "reaction_smiles": "CCO[Si](C)(C)C(C)(C)C>>CCO",
+      "status": "success",
+      "image_path": ".\\results\\benzocaine-live-20261031-04\\figures\\route-09-step-01.png",
+      "sha256": "9a8c5784a44cb0cf61bf168e4aabb036081fcfb4e7c43ac10f10d6dc68d8845e"
+    },
+    {
+      "route_id": "route-09",
+      "step_id": "step-02",
+      "reaction_smiles": "CCO.Nc1ccc(C(=O)O)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "status": "success",
+      "image_path": ".\\results\\benzocaine-live-20261031-04\\figures\\route-09-step-02.png",
+      "sha256": "ecc5a2b821d81e10b71cebceeb8e57a3d697e0c45e611da51622ebb99cb0fadb"
+    },
+    {
+      "route_id": "route-10",
+      "step_id": "step-01",
+      "reaction_smiles": "CCOC(=O)c1ccc([N+](=O)[O-])cc1.CC(C)(C)OC(=O)OC(=O)OC(C)(C)C>>CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1",
+      "status": "success",
+      "image_path": ".\\results\\benzocaine-live-20261031-04\\figures\\route-10-step-01.png",
+      "sha256": "b61acfef7387040786a8a1b3be31e6d7b1d6accbf3c78c16d17933e548b10b2e"
+    },
+    {
+      "route_id": "route-10",
+      "step_id": "step-02",
+      "reaction_smiles": "CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "status": "success",
+      "image_path": ".\\results\\benzocaine-live-20261031-04\\figures\\route-10-step-02.png",
+      "sha256": "4927eb8fd94296e3f2d4a426136db18938a5700ac6ebd47c0e836602c90d3c9c"
+    },
+    {
+      "route_id": "route-11",
+      "step_id": "step-01",
+      "reaction_smiles": "CC(C)(C)OC(N)=O.CCOC(=O)c1ccc(Br)cc1>>CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1",
+      "status": "success",
+      "image_path": ".\\results\\benzocaine-live-20261031-04\\figures\\route-11-step-01.png",
+      "sha256": "fb259fdc8cb990da8f1982858642cdef9e37850ec66de65b741e265ab49770b6"
+    },
+    {
+      "route_id": "route-11",
+      "step_id": "step-02",
+      "reaction_smiles": "CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "status": "success",
+      "image_path": ".\\results\\benzocaine-live-20261031-04\\figures\\route-11-step-02.png",
+      "sha256": "4927eb8fd94296e3f2d4a426136db18938a5700ac6ebd47c0e836602c90d3c9c"
+    },
+    {
+      "route_id": "route-12",
+      "step_id": "step-01",
+      "reaction_smiles": "CC(C)(C)O.CCOC(=O)c1ccc(N=C=O)cc1>>CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1",
+      "status": "success",
+      "image_path": ".\\results\\benzocaine-live-20261031-04\\figures\\route-12-step-01.png",
+      "sha256": "933717ad8a80d6eb0c262f582714bb0b9f97f21f7d8368d5dda9a711a6bbd961"
+    },
+    {
+      "route_id": "route-12",
+      "step_id": "step-02",
+      "reaction_smiles": "CCOC(=O)c1ccc(NC(=O)OC(C)(C)C)cc1>>CCOC(=O)c1ccc(N)cc1",
+      "status": "success",
+      "image_path": ".\\results\\benzocaine-live-20261031-04\\figures\\route-12-step-02.png",
+      "sha256": "4927eb8fd94296e3f2d4a426136db18938a5700ac6ebd47c0e836602c90d3c9c"
+    }
+  ]
+}

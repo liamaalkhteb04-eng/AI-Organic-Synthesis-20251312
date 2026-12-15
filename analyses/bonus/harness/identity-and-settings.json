@@ -1,0 +1,138 @@
+{
+  "historical_version": "2026-11-03 trial-02 공통 번들 수록본; 공식 버전 태그 미확인, SHA256으로 식별",
+  "historical_skill_sha256": "7da4b5b48ebc4e2d954fe9331ae0b27c89fcd2aa6c25617513d72e2cbe8e4714",
+  "historical_skill_bytes": 7381,
+  "bundle_sha256": "636be4f7ee73a4bd08682629b95f906ec246a986e07c17348bb4ea93f72a973e",
+  "current_historical_path_sha256": "cc78e000280a5dc968772226650c2d5a6888a767ef9731dbe72e9542e5ee46d8",
+  "current_entry_skill_sha256": "da7a967df2d77fddb924460e3d778689a954866ed0ac30eb8c7cf0d8212fa418",
+  "runs": {
+    "opencode": {
+      "bundle_present_after_newline_normalization": true,
+      "historical_skill_present": true,
+      "roles": [
+        "system",
+        "user",
+        "assistant"
+      ],
+      "settings": {
+        "model": "solar-pro4-260806",
+        "temperature": 0,
+        "reasoning_effort": "none",
+        "max_tokens": 10000,
+        "n": 1,
+        "stream": false
+      },
+      "response_characters": 2717,
+      "metadata": {
+        "harness": "opencode",
+        "run_id": "opencode-trial-02",
+        "timestamp_utc": "2026-11-03T12:27:31Z",
+        "upstream_model": "solar-pro4-260806",
+        "upstream_status": 200,
+        "latency_ms": 14796.2,
+        "usage": {
+          "prompt_tokens": 65764,
+          "completion_tokens": 1128,
+          "total_tokens": 66892,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "estimated_api_cost_usd_ex_vat": 0.0210828,
+        "estimated_api_cost_usd_including_vat": 0.02319108,
+        "cached_input_tokens": 0,
+        "input_utf8_bytes": 201862,
+        "serialized_request_bytes": 225248,
+        "request_controls": {
+          "upstream_posts_total_max": 4,
+          "upstream_posts_this_harness_max": 2,
+          "cumulative_budget_usd": 1.0,
+          "max_input_tokens_estimate": 360000,
+          "max_output_tokens": 10000,
+          "temperature": 0,
+          "reasoning_effort": "none",
+          "tools": "disabled",
+          "retries_to_upstream": 0,
+          "removed_unsupported_request_fields": [
+            "max_completion_tokens",
+            "stream_options",
+            "tool_choice",
+            "tools"
+          ]
+        },
+        "reserved_max_cost_usd_including_vat": 0.132,
+        "transport_error_type": null,
+        "api_key_logged": false,
+        "auto_retry": false
+      }
+    },
+    "pi": {
+      "bundle_present_after_newline_normalization": true,
+      "historical_skill_present": true,
+      "roles": [
+        "system",
+        "user"
+      ],
+      "settings": {
+        "model": "solar-pro4-260806",
+        "temperature": 0,
+        "reasoning_effort": "none",
+        "max_tokens": 10000,
+        "n": 1,
+        "stream": false
+      },
+      "response_characters": 8881,
+      "metadata": {
+        "harness": "pi",
+        "run_id": "pi-trial-02",
+        "timestamp_utc": "2026-11-03T12:28:20Z",
+        "upstream_model": "solar-pro4-260806",
+        "upstream_status": 200,
+        "latency_ms": 31586.7,
+        "usage": {
+          "prompt_tokens": 65425,
+          "completion_tokens": 3458,
+          "total_tokens": 68883,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        },
+        "estimated_api_cost_usd_ex_vat": 0.0237771,
+        "estimated_api_cost_usd_including_vat": 0.02615481,
+        "cached_input_tokens": 0,
+        "input_utf8_bytes": 200417,
+        "serialized_request_bytes": 223707,
+        "request_controls": {
+          "upstream_posts_total_max": 4,
+          "upstream_posts_this_harness_max": 2,
+          "cumulative_budget_usd": 1.0,
+          "max_input_tokens_estimate": 360000,
+          "max_output_tokens": 10000,
+          "temperature": 0,
+          "reasoning_effort": "none",
+          "tools": "disabled",
+          "retries_to_upstream": 0,
+          "removed_unsupported_request_fields": []
+        },
+        "reserved_max_cost_usd_including_vat": 0.132,
+        "transport_error_type": null,
+        "api_key_logged": false,
+        "auto_retry": false
+      }
+    }
+  }
+}

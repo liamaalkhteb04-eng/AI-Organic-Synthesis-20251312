@@ -1,0 +1,12 @@
+[
+  {
+    "name": "4-AMINOBENZOIC ACID",
+    "smiles": "C1=C(C=CC(=C1)N)C(=O)O",
+    "cas": "000150-13-0"
+  },
+  {
+    "name": "4-Aminobenzoic acid",
+    "smiles": "C1=C(C=CC(=C1)N)C(=O)O",
+    "cas": "002906-28-7"
+  }
+]
