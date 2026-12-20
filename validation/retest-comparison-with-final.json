@@ -1,0 +1,130 @@
+[
+  {
+    "criterion": "target_identity",
+    "baseline": "existing 22-page verified report; unchanged",
+    "new_run_A": "NO_DEFINITE_CONFLICT_IDENTIFIED_IN_REVIEW",
+    "findings": "",
+    "new_run_B": "NOT_EXECUTED_MAJOR_A_ERRORS",
+    "scope_limit": "No new assembled report; code facts/tables available, not exported"
+  },
+  {
+    "criterion": "three_routes_four_steps",
+    "baseline": "existing 22-page verified report; unchanged",
+    "new_run_A": "SOURCE_CONFLICT",
+    "findings": "M01,M02,M04,M05",
+    "new_run_B": "NOT_EXECUTED_MAJOR_A_ERRORS",
+    "scope_limit": "No new assembled report; code facts/tables available, not exported"
+  },
+  {
+    "criterion": "predicted_yields",
+    "baseline": "existing 22-page verified report; unchanged",
+    "new_run_A": "SOURCE_CONFLICT",
+    "findings": "M03,C04",
+    "new_run_B": "NOT_EXECUTED_MAJOR_A_ERRORS",
+    "scope_limit": "No new assembled report; code facts/tables available, not exported"
+  },
+  {
+    "criterion": "literature_condition_boundaries",
+    "baseline": "existing 22-page verified report; unchanged",
+    "new_run_A": "NO_DEFINITE_CONFLICT_IDENTIFIED_IN_REVIEW",
+    "findings": "",
+    "new_run_B": "NOT_EXECUTED_MAJOR_A_ERRORS",
+    "scope_limit": "No new assembled report; code facts/tables available, not exported"
+  },
+  {
+    "criterion": "route05_final_step_and_supply",
+    "baseline": "existing 22-page verified report; unchanged",
+    "new_run_A": "SOURCE_CONFLICT",
+    "findings": "M01,M02,M04,M05",
+    "new_run_B": "NOT_EXECUTED_MAJOR_A_ERRORS",
+    "scope_limit": "No new assembled report; code facts/tables available, not exported"
+  },
+  {
+    "criterion": "model_roles",
+    "baseline": "existing 22-page verified report; unchanged",
+    "new_run_A": "NO_DEFINITE_CONFLICT_IDENTIFIED_IN_REVIEW",
+    "findings": "",
+    "new_run_B": "NOT_EXECUTED_MAJOR_A_ERRORS",
+    "scope_limit": "No new assembled report; code facts/tables available, not exported"
+  },
+  {
+    "criterion": "evaluation_scope",
+    "baseline": "existing 22-page verified report; unchanged",
+    "new_run_A": "NO_DEFINITE_CONFLICT_IDENTIFIED_IN_REVIEW",
+    "findings": "",
+    "new_run_B": "NOT_EXECUTED_MAJOR_A_ERRORS",
+    "scope_limit": "No new assembled report; code facts/tables available, not exported"
+  },
+  {
+    "criterion": "four_analyses_existing_scope",
+    "baseline": "existing 22-page verified report; unchanged",
+    "new_run_A": "NO_DEFINITE_CONFLICT_IDENTIFIED_IN_REVIEW",
+    "findings": "",
+    "new_run_B": "NOT_EXECUTED_MAJOR_A_ERRORS",
+    "scope_limit": "No new assembled report; code facts/tables available, not exported"
+  },
+  {
+    "criterion": "figures_and_captions",
+    "baseline": "existing 22-page verified report; unchanged",
+    "new_run_A": "NO_DEFINITE_CONFLICT_IDENTIFIED_IN_REVIEW",
+    "findings": "",
+    "new_run_B": "NOT_EXECUTED_MAJOR_A_ERRORS",
+    "scope_limit": "No new assembled report; code facts/tables available, not exported"
+  },
+  {
+    "criterion": "citations_and_references",
+    "baseline": "existing 22-page verified report; unchanged",
+    "new_run_A": "NO_DEFINITE_CONFLICT_IDENTIFIED_IN_REVIEW",
+    "findings": "",
+    "new_run_B": "NOT_EXECUTED_MAJOR_A_ERRORS",
+    "scope_limit": "No new assembled report; code facts/tables available, not exported"
+  },
+  {
+    "criterion": "conclusion_direction",
+    "baseline": "existing 22-page verified report; unchanged",
+    "new_run_A": "NO_DEFINITE_CONFLICT_IDENTIFIED_IN_REVIEW",
+    "findings": "",
+    "new_run_B": "NOT_EXECUTED_MAJOR_A_ERRORS",
+    "scope_limit": "No new assembled report; code facts/tables available, not exported"
+  },
+  {
+    "criterion": "required_content_and_readability",
+    "baseline": "existing 22-page verified report; unchanged",
+    "new_run_A": "NO_DEFINITE_CONFLICT_IDENTIFIED_IN_REVIEW",
+    "findings": "",
+    "new_run_B": "NOT_EXECUTED_MAJOR_A_ERRORS",
+    "scope_limit": "No new assembled report; code facts/tables available, not exported"
+  },
+  {
+    "criterion": "13_figures",
+    "baseline": "13 images",
+    "new_run_A": "13 original image hashes verified and 13 caption IDs returned; not assembled/exported",
+    "findings": "",
+    "new_run_B": "NOT_EXECUTED",
+    "scope_limit": "Do not count as 13 images in a new PDF"
+  },
+  {
+    "criterion": "29_references",
+    "baseline": "29 existing references",
+    "new_run_A": "Canonical registry preserved; individual source/claim conflicts remain",
+    "findings": "M04,M05,C01,C03",
+    "new_run_B": "NOT_EXECUTED",
+    "scope_limit": "No approved new bibliography/report"
+  },
+  {
+    "criterion": "conclusion_priority",
+    "baseline": "route-01 conditionally preferred",
+    "new_run_A": "S06 CONCLUSION same conditional route-01 direction",
+    "findings": "",
+    "new_run_B": "NOT_EXECUTED",
+    "scope_limit": "Direction agrees, but other sections contradict route identity"
+  },
+  {
+    "criterion": "DOCX_PDF_and_readability",
+    "baseline": "22 pages, existing verified files",
+    "new_run_A": "NOT_GENERATED_SCIENTIFIC_GATE_FAILED",
+    "findings": "M01-M07",
+    "new_run_B": "NOT_EXECUTED",
+    "scope_limit": "No new pagination or full-page visual verification claim"
+  }
+]

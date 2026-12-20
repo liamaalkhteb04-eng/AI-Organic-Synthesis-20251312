@@ -1,0 +1,11 @@
+{
+  "prior_tests": 17,
+  "current_core_tests": 15,
+  "all_retained_tests_AST_identical": true,
+  "removed_tests": [
+    "test_optional_charge_request_is_scoped_and_not_approved",
+    "test_optional_charge_structure_pass_never_approves_science"
+  ],
+  "removed_feature": "User explicitly omitted additional MOPAC interpretation. Optional feature source/request/tests archived outside public candidate.",
+  "science_correctness_checks_weakened": false
+}

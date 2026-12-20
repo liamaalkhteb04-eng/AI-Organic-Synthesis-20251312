@@ -1,0 +1,17 @@
+{
+  "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7fbce9a5-00dc-4a4a-8709-ab752bdf2f59&version=4",
+  "version": 4,
+  "checked": "2026-12-19",
+  "facts": {
+    "ingredient": "benzocaine",
+    "purpose": "Oral Anesthetic",
+    "route": "TOPICAL",
+    "scope": "Official product label supports local/oral anesthetic use; no novel efficacy or dose claim."
+  },
+  "verified_sections": [
+    "Active ingredient",
+    "Purpose",
+    "Uses",
+    "Route of administration"
+  ]
+}

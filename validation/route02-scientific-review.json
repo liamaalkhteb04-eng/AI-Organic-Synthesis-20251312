@@ -1,0 +1,59 @@
+{
+  "status": "REPAIRED_BY_EXISTING_SOLAR_SENTENCE",
+  "reaction_smiles": "CCOC(=O)c1ccc(NC(C)=O)cc1>>CCOC(=O)c1ccc(N)cc1",
+  "raw_mapped_direction": "metadata is retrosynthetic target>>precursor; forward reaction is precursor>>target",
+  "mapped_smiles_raw": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH2:10])[cH:11][cH:12]1>>[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH:10][C:13]([CH3:14])=[O:15])[cH:11][cH:12]1",
+  "unchanged_mapped_ethyl_ester_subgraph": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]",
+  "recorded_bond_differences": [
+    {
+      "route_id": "route-02",
+      "step_id": "step-01",
+      "comparison_class": "absent_boundary_attachment",
+      "atom_map_a": "10",
+      "atom_map_b": "13",
+      "bond_order_before": "1.0",
+      "bond_order_after": "",
+      "inference_scope": "recorded graph difference, not an observed elementary bond-breaking event",
+      "source_pointer": "/report_steps/1/metadata/mapped_reaction_smiles"
+    },
+    {
+      "route_id": "route-02",
+      "step_id": "step-01",
+      "comparison_class": "absent_internal_fragment",
+      "atom_map_a": "13",
+      "atom_map_b": "14",
+      "bond_order_before": "1.0",
+      "bond_order_after": "",
+      "inference_scope": "recorded graph difference, not an observed elementary bond-breaking event",
+      "source_pointer": "/report_steps/1/metadata/mapped_reaction_smiles"
+    },
+    {
+      "route_id": "route-02",
+      "step_id": "step-01",
+      "comparison_class": "absent_internal_fragment",
+      "atom_map_a": "13",
+      "atom_map_b": "15",
+      "bond_order_before": "2.0",
+      "bond_order_after": "",
+      "inference_scope": "recorded graph difference, not an observed elementary bond-breaking event",
+      "source_pointer": "/report_steps/1/metadata/mapped_reaction_smiles"
+    }
+  ],
+  "graph_interpretation": "N10-C13 boundary attachment absent in product; ethyl ester subgraph remains. Graph difference is not experimental selectivity or mechanism validation.",
+  "problem_occurrences": 2,
+  "locations": [
+    "page20 comparison limitations cell",
+    "pages20–21 conclusion route02 sentence"
+  ],
+  "other_reviewed_locations": [
+    "route overview",
+    "mapping paragraph",
+    "route02 structure/caption",
+    "yield applicability prose/table",
+    "model limitations paragraph"
+  ],
+  "other_same_error_found": false,
+  "scientific_rewrite_by_Codex": false,
+  "repair_provenance": "provenance/authoring/route02-reuse.json",
+  "new_Solar_calls": 0
+}

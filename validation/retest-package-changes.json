@@ -1,0 +1,14 @@
+{
+  "actual_writer_skill_SHA256": "7c5db835e3b5c81ef1dc159b27243d98bf306c6f17424b21fffd4b81f42aab6a",
+  "package_writer_skill_SHA256": "7c5db835e3b5c81ef1dc159b27243d98bf306c6f17424b21fffd4b81f42aab6a",
+  "actual_writer_code_SHA256": "42d305c2789e9be4372489f7eeeec54e16eb415e5fca963c22faab5d3afd68ea",
+  "package_writer_code_SHA256": "42d305c2789e9be4372489f7eeeec54e16eb415e5fca963c22faab5d3afd68ea",
+  "post_trial_differences": [
+    "README and root SKILL: honest failed-trial status",
+    "ledger baseline: charged retest included",
+    "tests: budget math and hidden checkpoint path expectation updated"
+  ],
+  "science_prose_changes": false,
+  "final_report_replaced": false,
+  "GitHub_push": false
+}

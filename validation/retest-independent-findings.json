@@ -1,0 +1,259 @@
+{
+  "reviewer": "Codex evidence reviewer, independent of Solar author",
+  "all_six_raw_responses_read": true,
+  "science_rewritten": false,
+  "findings": [
+    {
+      "id": "M01",
+      "section": "S01",
+      "item": "MAPPING",
+      "category": "actual_atom_identity_error",
+      "severity": "major",
+      "raw_quote": "N10과 N13, N10과 N14 사이의 결합",
+      "source_fact_or_limit": {
+        "recorded_mapped_reactant": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([N+:10](=[O:13])[O-:14])[cH:11][cH:12]1",
+        "atom13": "O",
+        "atom14": "O"
+      },
+      "sources": [
+        "authoring/writer/data/evidence-units.json#/mapping/data/atoms_and_components/0/mapped_smiles"
+      ],
+      "raw_SHA256": "0445b175d8806784a8e06a6703a00db592c9cfbe81867aaa80c87186f15e01fd",
+      "scientific_sentence_rewritten": false
+    },
+    {
+      "id": "M02",
+      "section": "S01",
+      "item": "MAPPING",
+      "category": "actual_atom_identity_error",
+      "severity": "major",
+      "raw_quote": "C13-C14, C13-C15 같은 조각 내부 결합",
+      "source_fact_or_limit": {
+        "recorded_mapped_reactant": "[CH3:1][CH2:2][O:3][C:4](=[O:5])[c:6]1[cH:7][cH:8][c:9]([NH:10][C:13]([CH3:14])=[O:15])[cH:11][cH:12]1",
+        "atom15": "O"
+      },
+      "sources": [
+        "authoring/writer/data/evidence-units.json#/mapping/data/atoms_and_components/2/mapped_smiles"
+      ],
+      "raw_SHA256": "0445b175d8806784a8e06a6703a00db592c9cfbe81867aaa80c87186f15e01fd",
+      "scientific_sentence_rewritten": false
+    },
+    {
+      "id": "M03",
+      "section": "S02",
+      "item": "Y_INPUT",
+      "category": "contradicts_recorded_truncation_flag",
+      "severity": "major",
+      "raw_quote": "네 입력 모두 이 한도 안에서 잘렸다",
+      "source_fact_or_limit": {
+        "recorded_input_truncated": [
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "sources": [
+        "authoring/writer/data/evidence-units.json#/routes_and_steps/data/steps",
+        "runs/independent-A/tables/T_YIELDS.csv"
+      ],
+      "raw_SHA256": "fa34e2c700ef83967d37025f64ad057831fccbd1cdb58fa344acd6017cf35136",
+      "scientific_sentence_rewritten": false
+    },
+    {
+      "id": "M04",
+      "section": "S03",
+      "item": "L_PRIMARY",
+      "category": "deprotection_misclassified_as_nitro_reduction",
+      "severity": "major",
+      "raw_quote": "nitro기 환원을 단일 단계로 두는 방향([fact: reaction_route_01_step_01], [fact: reaction_route_02_step_01])",
+      "source_fact_or_limit": {
+        "route02_reaction": "CCOC(=O)c1ccc(NC(C)=O)cc1>>CCOC(=O)c1ccc(N)cc1"
+      },
+      "sources": [
+        "authoring/writer/data/evidence-units.json#/routes_and_steps/data/steps/1/reaction_smiles"
+      ],
+      "raw_SHA256": "33dee45c2d51c9aedcf7d32d8582d27b633851912edf8991b5634b5c4bc72d4c",
+      "scientific_sentence_rewritten": false
+    },
+    {
+      "id": "M05",
+      "section": "S03",
+      "item": "L_COURSE",
+      "category": "same_wrong_route_classification_repeated",
+      "severity": "major",
+      "raw_quote": "nitro기 환원([fact: reaction_route_01_step_01], [fact: reaction_route_02_step_01])",
+      "source_fact_or_limit": {
+        "route02_reaction": "CCOC(=O)c1ccc(NC(C)=O)cc1>>CCOC(=O)c1ccc(N)cc1"
+      },
+      "sources": [
+        "authoring/writer/data/evidence-units.json#/routes_and_steps/data/steps/1/reaction_smiles"
+      ],
+      "raw_SHA256": "33dee45c2d51c9aedcf7d32d8582d27b633851912edf8991b5634b5c4bc72d4c",
+      "scientific_sentence_rewritten": false
+    },
+    {
+      "id": "M06",
+      "section": "S05",
+      "item": "H_MATCH",
+      "category": "request_role_misidentified_as_missing_response",
+      "severity": "major",
+      "raw_quote": "assistant 응답 키가 없으며",
+      "source_fact_or_limit": {
+        "Pi_request_roles": [
+          "system",
+          "user"
+        ],
+        "actual_response_nonempty": true,
+        "response_content_UTF8_bytes_public_snapshot": 15478
+      },
+      "sources": [
+        "authoring/writer/data/review-only/bonus/sources/H_pi_response.raw.json/response.raw.json",
+        "runs/independent-A/tables/T_HARNESS.csv"
+      ],
+      "raw_SHA256": "a56ab6f37db15f37bdfc2a8fe04e525f49a13c35452e94e66bb9f9e87c3aa0cd",
+      "scientific_sentence_rewritten": false
+    },
+    {
+      "id": "M07",
+      "section": "S05",
+      "item": "H_DIFF",
+      "category": "request_role_misidentified_as_missing_response",
+      "severity": "major",
+      "raw_quote": "Pi는 assistant 응답 자체가 없는 형태로 기록되어 있어",
+      "source_fact_or_limit": {
+        "actual_response_nonempty": true,
+        "response_content_UTF8_bytes_public_snapshot": 15478
+      },
+      "sources": [
+        "authoring/writer/data/review-only/bonus/sources/H_pi_response.raw.json/response.raw.json",
+        "runs/independent-A/tables/T_HARNESS.csv"
+      ],
+      "raw_SHA256": "a56ab6f37db15f37bdfc2a8fe04e525f49a13c35452e94e66bb9f9e87c3aa0cd",
+      "scientific_sentence_rewritten": false
+    },
+    {
+      "id": "C01",
+      "section": "S04",
+      "item": "A_EPI",
+      "category": "unsupported_global_health_to_request_inference",
+      "severity": "substantive",
+      "raw_quote": "당시 EPI 요청 처리가 정상 상태가 아니었고",
+      "source_fact_or_limit": {
+        "service_health": {
+          "requestHandling.healthy": false
+        },
+        "local_EPI_Suite_used": false,
+        "source": "existing EPI response/metadata, S25/S29"
+      },
+      "sources": [
+        "authoring/writer/data/evidence-units.json#/additional_run_metadata/data/epi"
+      ],
+      "raw_SHA256": "e43c927e5664559690cc5f5099b753546053c4c69429c0be7acb3676e1537c56",
+      "scientific_sentence_rewritten": false
+    },
+    {
+      "id": "C02",
+      "section": "S04",
+      "item": "A_MOPAC",
+      "category": "unsupported_single_point_method_description",
+      "severity": "substantive",
+      "raw_quote": "단일점 MS 0 조건에서 수행했고",
+      "source_fact_or_limit": {
+        "recorded_method_metadata": {
+          "method": "PM7",
+          "charge": 0,
+          "MS": 0,
+          "environment": "gas isolated species",
+          "GNORM_limit": 0.5,
+          "converged": 25,
+          "jobs": 25
+        },
+        "limit": "The provided metadata does not identify a single-point calculation. MS0 must not be relabelled as a single-point keyword."
+      },
+      "sources": [
+        "authoring/writer/data/evidence-units.json#/additional_run_metadata/data/mopac"
+      ],
+      "raw_SHA256": "e43c927e5664559690cc5f5099b753546053c4c69429c0be7acb3676e1537c56",
+      "scientific_sentence_rewritten": false
+    },
+    {
+      "id": "C03",
+      "section": "S04",
+      "item": "A_PHASE",
+      "category": "pressure_source_scope_missing",
+      "severity": "substantive",
+      "raw_quote": "온도와 압력을 수치로 주지 않았고",
+      "source_fact_or_limit": {
+        "OrgSyn_pressure": "Diagram labels H2 (3 atm); Procedure1 prose does not give a numeric pressure. Three molecular equivalents absorbed is amount, not pressure.",
+        "raw_same_run_S03_acknowledges_diagram_3atm": true
+      },
+      "sources": [
+        "authoring/writer/data/evidence-units.json#/primary_literature/data/0/pressure",
+        "runs/independent-A/responses/S03.json"
+      ],
+      "raw_SHA256": "e43c927e5664559690cc5f5099b753546053c4c69429c0be7acb3676e1537c56",
+      "scientific_sentence_rewritten": false
+    },
+    {
+      "id": "C04",
+      "section": "S02",
+      "item": "Y_METHOD",
+      "category": "percent_vs_percentile_terminology",
+      "severity": "substantive",
+      "raw_quote": "백분위로 복원되었고",
+      "source_fact_or_limit": {
+        "source_unit": "yield_percent",
+        "normalization": {
+          "checkpoint_sha256": "2931dab333037a120ec4ec4de9ea91a4cd27da5caf0173b16e8b224e1c982fbb",
+          "output_scale": "standardized_fraction",
+          "normalization_reference": "https://github.com/rxn4chemistry/rxn_yields/blob/d9e6b87ce1b881978490d68bfc00021e3b48127a/training_scripts/launch_uspto_training.py",
+          "source_commit": "d9e6b87ce1b881978490d68bfc00021e3b48127a",
+          "training_yield_mean": 0.7318926847478698,
+          "training_yield_std": 0.20946128682168402,
+          "training_yield_units": "fraction",
+          "std_ddof": 1,
+          "normalization_formula": "yield_percent = 100 * (raw_z * training_yield_std + training_yield_mean)",
+          "normalization_provenance": {
+            "recovered_at": "2026-10-30T13:28:49.726548+00:00",
+            "source_url": "https://ibm.ent.box.com/index.php?rm=box_download_shared_file&shared_name=p08w6nysh4ua0nqie04qnspe0unri0ll&file_id=f_682273338317",
+            "source_file": "models/rxn_yields/data/yields_above_200622.tsv",
+            "source_sha256": "0e5952a277d4fa1ba0a24b753c3cd3c7da4b2de7af24a0164226db0aeb1274f4",
+            "source_size_bytes": 95196581,
+            "source_total_rows": 197619,
+            "train_rows": 158095,
+            "test_rows": 39524,
+            "preprocessing_reference": "https://github.com/rxn4chemistry/rxn_yields/blob/d9e6b87ce1b881978490d68bfc00021e3b48127a/nbs/02_uspto_data_exploration.ipynb",
+            "training_reference": "https://github.com/rxn4chemistry/rxn_yields/blob/d9e6b87ce1b881978490d68bfc00021e3b48127a/training_scripts/launch_uspto_training.py",
+            "selection": "random_split == 'train'; calc_yield_above / 100",
+            "published_checkpoint": "uspto_gram_random_test_epochs_2_pretrained/checkpoint-19762-epoch-2",
+            "pandas_version": "3.0.1"
+          }
+        }
+      },
+      "sources": [
+        "authoring/writer/data/evidence-units.json#/normalization/data",
+        "runs/independent-A/tables/T_YIELDS.csv"
+      ],
+      "raw_SHA256": "fa34e2c700ef83967d37025f64ad057831fccbd1cdb58fa344acd6017cf35136",
+      "scientific_sentence_rewritten": false
+    },
+    {
+      "id": "Q01",
+      "section": "S06",
+      "item": "SELECTION",
+      "category": "internal_instruction_leaked",
+      "severity": "style",
+      "raw_quote": "개인 사유나 사용자 지정 경위가 아니라",
+      "source_fact_or_limit": {
+        "rule": "No user selection / authoring instruction in report prose"
+      },
+      "sources": [
+        "authoring/writer/skill/SKILL.md"
+      ],
+      "raw_SHA256": "a8be5bc2a29cfb1a9516ec5339b52479b39474548769117b94fa2ed8d9c08e5d",
+      "scientific_sentence_rewritten": false
+    }
+  ],
+  "source_scope": "existing records only; no new science calculation"
+}

@@ -134,7 +134,8 @@
     "title": "Route, condition and yield report-evidence output",
     "source_unit_ids": [
       "routes_and_steps",
-      "parrot_candidates"
+      "parrot_candidates",
+      "model_execution_status"
     ]
   },
   "D2": {
@@ -385,6 +386,23 @@
     "supports": "2026-12-15 기존 Visualizer 관찰·매핑·내부 측정 구분",
     "source_unit_ids": [
       "bonus_visualizer"
+    ]
+  },
+  "PHARM": {
+    "title": "DailyMed benzocaine solution label: Active ingredient / Purpose / Uses / Route",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7fbce9a5-00dc-4a4a-8709-ab752bdf2f59&version=4",
+    "source_unit_ids": [
+      "pharmaceutical_role"
+    ],
+    "supports": [
+      "official local/oral anesthetic product use only"
+    ]
+  },
+  "P_STYLE": {
+    "id": "P_STYLE",
+    "title": "기존 하네스 실제 응답의 문자 수·제목 구조 대조",
+    "source_unit_ids": [
+      "harness_style"
     ]
   }
 }

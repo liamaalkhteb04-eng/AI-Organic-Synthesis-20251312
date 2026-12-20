@@ -1,0 +1,332 @@
+{
+  "target": "https://github.com/liamaalkhteb04-eng/AI-Organic-Synthesis-20251312",
+  "base_commit": "a6b14acd1f2df39704860aeb70efed39e46cbd8e",
+  "branch": "main",
+  "state": "LOCAL_UNCOMMITTED_CANDIDATE_ONLY",
+  "planned_changes": [
+    {
+      "status": "M",
+      "file": ".gitattributes"
+    },
+    {
+      "status": "M",
+      "file": ".gitignore"
+    },
+    {
+      "status": "M",
+      "file": "PACKAGE-MANIFEST.json"
+    },
+    {
+      "status": "M",
+      "file": "README.md"
+    },
+    {
+      "status": "M",
+      "file": "SKILL.md"
+    },
+    {
+      "status": "A",
+      "file": "THIRD_PARTY_NOTICES.md"
+    },
+    {
+      "status": "A",
+      "file": "analyses/visualizer/structure-index.json"
+    },
+    {
+      "status": "A",
+      "file": "analyses/visualizer/structures/route01-ethyl-4-nitrobenzoate-conf1.sdf"
+    },
+    {
+      "status": "A",
+      "file": "analyses/visualizer/structures/route01-ethyl-4-nitrobenzoate-conf2.sdf"
+    },
+    {
+      "status": "A",
+      "file": "analyses/visualizer/structures/route05-ethanol-conf2.sdf"
+    },
+    {
+      "status": "A",
+      "file": "analyses/visualizer/structures/route05-p-aminobenzoic-acid-conf4.sdf"
+    },
+    {
+      "status": "A",
+      "file": "authoring/assemble_saved.py"
+    },
+    {
+      "status": "A",
+      "file": "authoring/design/design-spec.json"
+    },
+    {
+      "status": "A",
+      "file": "authoring/design/image-layout.json"
+    },
+    {
+      "status": "A",
+      "file": "authoring/figure_layout.py"
+    },
+    {
+      "status": "M",
+      "file": "authoring/pipeline.py"
+    },
+    {
+      "status": "M",
+      "file": "authoring/render_fresh.py"
+    },
+    {
+      "status": "M",
+      "file": "authoring/word_export.ps1"
+    },
+    {
+      "status": "M",
+      "file": "authoring/writer/config.json"
+    },
+    {
+      "status": "M",
+      "file": "authoring/writer/data/citation-registry.json"
+    },
+    {
+      "status": "M",
+      "file": "authoring/writer/data/evidence-units.json"
+    },
+    {
+      "status": "M",
+      "file": "authoring/writer/data/ledger-baseline.json"
+    },
+    {
+      "status": "A",
+      "file": "authoring/writer/fact_contract.py"
+    },
+    {
+      "status": "M",
+      "file": "authoring/writer/report_pipeline.py"
+    },
+    {
+      "status": "M",
+      "file": "authoring/writer/skill/SKILL.md"
+    },
+    {
+      "status": "M",
+      "file": "provenance/README.md"
+    },
+    {
+      "status": "A",
+      "file": "provenance/authoring/README.md"
+    },
+    {
+      "status": "A",
+      "file": "provenance/authoring/cumulative-ledger-after.json"
+    },
+    {
+      "status": "A",
+      "file": "provenance/authoring/previous-accepted-units.json"
+    },
+    {
+      "status": "A",
+      "file": "provenance/authoring/route02-reuse.json"
+    },
+    {
+      "status": "A",
+      "file": "provenance/authoring/solar-three-call-skill.used.md"
+    },
+    {
+      "status": "M",
+      "file": "provenance/final-report-preservation.json"
+    },
+    {
+      "status": "A",
+      "file": "references/harness-style.json"
+    },
+    {
+      "status": "A",
+      "file": "references/model-execution-status.json"
+    },
+    {
+      "status": "A",
+      "file": "references/pharmaceutical-role.json"
+    },
+    {
+      "status": "A",
+      "file": "references/reference-number-map.json"
+    },
+    {
+      "status": "M",
+      "file": "report/20251312_리야마_벤조카인_최종보고서.docx"
+    },
+    {
+      "status": "M",
+      "file": "report/20251312_리야마_벤조카인_최종보고서.pdf"
+    },
+    {
+      "status": "M",
+      "file": "report/figure-manifest.json"
+    },
+    {
+      "status": "A",
+      "file": "report/manuscript.Solar-reviewed.md"
+    },
+    {
+      "status": "A",
+      "file": "report/records/detailed-harness.UNCHANGED.md"
+    },
+    {
+      "status": "A",
+      "file": "report/records/execution-timeline.UNCHANGED.md"
+    },
+    {
+      "status": "A",
+      "file": "report/records/historical-skill-and-style.json"
+    },
+    {
+      "status": "D",
+      "file": "report/records/numeric-formatting.json"
+    },
+    {
+      "status": "D",
+      "file": "report/records/original-content.md"
+    },
+    {
+      "status": "A",
+      "file": "report/records/render-figures.json"
+    },
+    {
+      "status": "M",
+      "file": "report/records/source-index.md"
+    },
+    {
+      "status": "A",
+      "file": "scripts/check_repeatability.py"
+    },
+    {
+      "status": "A",
+      "file": "scripts/offline_validation.py"
+    },
+    {
+      "status": "M",
+      "file": "scripts/validate_submission.py"
+    },
+    {
+      "status": "A",
+      "file": "tests/test_final_pipeline.py"
+    },
+    {
+      "status": "D",
+      "file": "tests/test_integration.py"
+    },
+    {
+      "status": "A",
+      "file": "validation/FINAL-STATUS.md"
+    },
+    {
+      "status": "A",
+      "file": "validation/Git-byte-preservation.json"
+    },
+    {
+      "status": "M",
+      "file": "validation/RESULTS.md"
+    },
+    {
+      "status": "A",
+      "file": "validation/additional-cost-plan.json"
+    },
+    {
+      "status": "A",
+      "file": "validation/evidence-counts.json"
+    },
+    {
+      "status": "A",
+      "file": "validation/evidence-inventory.json"
+    },
+    {
+      "status": "A",
+      "file": "validation/evidence-inventory.md"
+    },
+    {
+      "status": "A",
+      "file": "validation/failure-categories.md"
+    },
+    {
+      "status": "A",
+      "file": "validation/focused-final-check.json"
+    },
+    {
+      "status": "A",
+      "file": "validation/focused-offline-check.json"
+    },
+    {
+      "status": "A",
+      "file": "validation/github-change-plan.json"
+    },
+    {
+      "status": "A",
+      "file": "validation/github-change-plan.md"
+    },
+    {
+      "status": "D",
+      "file": "validation/harness-public-audit.json"
+    },
+    {
+      "status": "A",
+      "file": "validation/history-eligibility.json"
+    },
+    {
+      "status": "A",
+      "file": "validation/originals-preserved.json"
+    },
+    {
+      "status": "M",
+      "file": "validation/relocation-result.json"
+    },
+    {
+      "status": "A",
+      "file": "validation/repeatability-preparation.json"
+    },
+    {
+      "status": "A",
+      "file": "validation/repeatability.md"
+    },
+    {
+      "status": "A",
+      "file": "validation/report-content-freeze.json"
+    },
+    {
+      "status": "A",
+      "file": "validation/report-docx.json"
+    },
+    {
+      "status": "A",
+      "file": "validation/report-review.json"
+    },
+    {
+      "status": "A",
+      "file": "validation/reproduction-consistency.json"
+    },
+    {
+      "status": "A",
+      "file": "validation/reproduction-plan.md"
+    },
+    {
+      "status": "A",
+      "file": "validation/route02-scientific-review.json"
+    },
+    {
+      "status": "A",
+      "file": "validation/rubric-review.md"
+    },
+    {
+      "status": "A",
+      "file": "validation/test-scope-preservation.json"
+    }
+  ],
+  "new_repository": false,
+  "report_content_changed_in_this_step": false,
+  "additional_analyses": false,
+  "push_authorized": false,
+  "commit_created": false,
+  "note": "Against current local main base; refresh against remote immediately before any approved push. Cancelled feature requests/method plans archived outside package.",
+  "counts": {
+    "M": 23,
+    "D": 4,
+    "A": 51
+  },
+  "remote_main_checked_commit": "a6b14acd1f2df39704860aeb70efed39e46cbd8e"
+}

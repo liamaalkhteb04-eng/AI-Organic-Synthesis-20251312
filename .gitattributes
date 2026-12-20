@@ -1,18 +1,6 @@
-* text=auto eol=lf
-*.json text eol=lf
-*.py text eol=lf
-*.md text eol=lf
-*.csv text eol=lf
-*.ps1 text eol=lf
+# Preserve audited file bytes across commit/clone; Python accepts CRLF and LF.
+# Input, source and bundle hashes must not change through Git EOL normalization.
+* -text
 *.pdf binary
 *.docx binary
 *.png binary
-*.sdf -text
-*.mop -text
-*.out -text
-*.arc -text
-*.source.txt -text
-authoring/writer/data/** -text
-analyses/** -text
-references/evidence/** -text
-report/** -text

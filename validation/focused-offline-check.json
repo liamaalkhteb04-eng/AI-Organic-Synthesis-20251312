@@ -1,0 +1,27 @@
+{
+  "scope": "Latest two-task request only; prior report/analysis tests reused where unchanged",
+  "pass": true,
+  "protected_files_checked": 375,
+  "protected_files_changed": [],
+  "frozen22_report_preserved": true,
+  "actual_writer_skill_unchanged": true,
+  "existing_prepared_A_B_request_hashes_unchanged": true,
+  "prepared_request_hashes": {
+    "S01": "1a077dfbea8c4405dd977d1b17d1301381449bc2481a9787b603ee52a54327ab",
+    "S02": "ded37eceb7b75f115d02d7261125e086d5e200dee6bfbd30c586f35f07624c82",
+    "S03": "d00613dd6de5b70dacaffea1c4a825b037c9d31f260c9d9ab88f307cd838a528",
+    "S04": "0e4be1e0f95ff85a09e21af90978277bac97a2a887d2476ea54fbe2d855ed303",
+    "S05": "86c266264d26932499eb25a36c26fb3d9ae5baad07e602b24a48ebc9ca725724",
+    "S06": "6d874fb94288f25e160732f6240a5ba22e33f2078ee06d49a9feb9eae0cf5d5a"
+  },
+  "source_model_hashes_verified": true,
+  "baseline_full_pages_and_science_review_reused": true,
+  "new_Solar_calls": 0,
+  "new_report_writing_or_layout": 0,
+  "new_scientific_calculations": 0,
+  "additional_analysis_features_cancelled": true,
+  "minimum_full_reproduction_calls": 12,
+  "full_pair_conservative_upper_USD_VAT": 0.47832642,
+  "cumulative_cost_USD": 1.471412,
+  "fits_current_cap": false
+}

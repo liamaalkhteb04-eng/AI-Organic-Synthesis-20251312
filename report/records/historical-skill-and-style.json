@@ -1,0 +1,292 @@
+{
+  "historical": {
+    "historical_version": "2026-11-03 trial-02 공통 번들 수록본; 공식 버전 태그 미확인, SHA256으로 식별",
+    "historical_skill_sha256": "7da4b5b48ebc4e2d954fe9331ae0b27c89fcd2aa6c25617513d72e2cbe8e4714",
+    "historical_skill_bytes": 7381,
+    "bundle_sha256": "636be4f7ee73a4bd08682629b95f906ec246a986e07c17348bb4ea93f72a973e"
+  },
+  "style": [
+    {
+      "name": "OpenCode",
+      "characters": 2717,
+      "h2_count": 3,
+      "h3_count": 1,
+      "method": "완료 요약·포함 내용·미완료·다음 권장 사항 중심",
+      "source_SHA256": "40b569630ae0073f477d53cb050bd438f564398505e26c3f3692a352b907ebd0"
+    },
+    {
+      "name": "Pi",
+      "characters": 8881,
+      "h2_count": 9,
+      "h3_count": 6,
+      "method": "번호를 붙인 주제 절·경로 단계·추가분석 하위 절 중심",
+      "source_SHA256": "05477f3d9431b7709258c837ad26a1f1c7ba6367f51ef6e48b405e928fd83efa"
+    }
+  ],
+  "original28": {
+    "1": {
+      "id": "1",
+      "type": "external",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2337",
+      "supports": "Benzocaine identity, formula and structure identifier",
+      "title": "Benzocaine identity, formula and structure identifier"
+    },
+    "18": {
+      "id": "18",
+      "type": "external",
+      "url": "https://doi.org/10.15227/orgsyn.008.0066",
+      "supports": "Direct ethyl p-nitrobenzoate to benzocaine experiment, procedure, and reported isolated yield",
+      "title": "Direct ethyl p-nitrobenzoate to benzocaine experiment, procedure, and reported isolated yield",
+      "source_unit_ids": [
+        "primary_literature"
+      ]
+    },
+    "19": {
+      "id": "19",
+      "type": "external",
+      "url": "https://patents.google.com/patent/US3037046A/en",
+      "supports": "Direct hydrogenation experiment, patent Example IV conditions and reported yield",
+      "title": "Direct hydrogenation experiment, patent Example IV conditions and reported yield",
+      "source_unit_ids": [
+        "primary_literature"
+      ]
+    },
+    "2": {
+      "id": "2",
+      "type": "external",
+      "url": "https://github.com/MolecularAI/aizynthfinder",
+      "supports": "AiZynthFinder retrospective route-planning method",
+      "title": "AiZynthFinder retrospective route-planning method"
+    },
+    "D1": {
+      "id": "D1",
+      "type": "project",
+      "supports": "Route, condition and yield report-evidence output",
+      "title": "Route, condition and yield report-evidence output",
+      "source_unit_ids": [
+        "routes_and_steps",
+        "parrot_candidates"
+      ]
+    },
+    "3": {
+      "id": "3",
+      "type": "external",
+      "url": "https://github.com/schwallergroup/synthex",
+      "supports": "SynthEx project identity and release-status statements only",
+      "title": "SynthEx project identity and release-status statements only"
+    },
+    "4": {
+      "id": "4",
+      "type": "external",
+      "url": "https://gitlab.com/mlpds_mit/askcosv2/context_recommender",
+      "supports": "ASKCOS v2 context recommender identity and service guidance",
+      "title": "ASKCOS v2 context recommender identity and service guidance"
+    },
+    "5": {
+      "id": "5",
+      "type": "external",
+      "url": "https://github.com/wangxr0526/Parrot",
+      "supports": "Parrot reaction-condition prediction method and output fields",
+      "title": "Parrot reaction-condition prediction method and output fields"
+    },
+    "6": {
+      "id": "6",
+      "type": "external",
+      "url": "https://github.com/rxn4chemistry/rxn_yields",
+      "supports": "rxn_yields reaction-SMILES yield-prediction model",
+      "title": "rxn_yields reaction-SMILES yield-prediction model"
+    },
+    "7": {
+      "id": "7",
+      "type": "external",
+      "url": "https://github.com/reymond-group/drfp",
+      "supports": "DRFP reaction fingerprint library identity",
+      "title": "DRFP reaction fingerprint library identity"
+    },
+    "16": {
+      "id": "16",
+      "type": "project",
+      "supports": "Project execution manifests, commands, version and reuse records",
+      "title": "Project execution manifests, commands, version and reuse records"
+    },
+    "D11": {
+      "id": "D11",
+      "type": "project",
+      "supports": "User-provided target selection provenance for this report run; not a model inference.",
+      "title": "User-provided target selection provenance for this report run; not a model inference.",
+      "source_unit_ids": [
+        "target"
+      ]
+    },
+    "D16": {
+      "id": "D16",
+      "title": "수율 모델 적용성 검토와 원시 실행 대조",
+      "evidence": [
+        "Y-ASSESS",
+        "Y-STEPS",
+        "Y-METHOD",
+        "Y-VALUES"
+      ],
+      "source_unit_ids": [
+        "checkpoint_eval",
+        "normalization",
+        "public_table_lookup",
+        "training_input_sample",
+        "yield_review_method",
+        "yield_review_steps",
+        "yield_review_catalog"
+      ]
+    },
+    "D13": {
+      "id": "D13",
+      "title": "반응 매핑과 경계·조각 연결 대조",
+      "evidence": [
+        "MAP-BONDS",
+        "MAP-STEPS"
+      ],
+      "source_unit_ids": [
+        "mapping"
+      ]
+    },
+    "D12": {
+      "id": "D12",
+      "type": "project",
+      "supports": "Verified molecular identities for condition-structure tokens; does not assign experimental roles.",
+      "title": "Verified molecular identities for condition-structure tokens; does not assign experimental roles.",
+      "source_unit_ids": [
+        "token_identity"
+      ]
+    },
+    "D14": {
+      "id": "D14",
+      "title": "공급 가지의 원시 경로와 단계 연결 검토",
+      "evidence": [
+        "R-TREE",
+        "R-JOIN",
+        "R-REVIEW"
+      ],
+      "source_unit_ids": [
+        "route_tree"
+      ]
+    },
+    "8": {
+      "id": "8",
+      "type": "external",
+      "url": "https://github.com/rxn4chemistry/rxn_yields/blob/d9e6b87ce1b881978490d68bfc00021e3b48127a/training_scripts/launch_uspto_training.py",
+      "supports": "rxn_yields normalization implementation and training-statistic procedure",
+      "title": "rxn_yields normalization implementation and training-statistic procedure",
+      "source_unit_ids": [
+        "official_training_code",
+        "normalization"
+      ]
+    },
+    "21": {
+      "id": "21",
+      "url": "https://github.com/rxn4chemistry/rxn_yields/blob/d9e6b87ce1b881978490d68bfc00021e3b48127a/trained_models/uspto/uspto_gram_random_test_epochs_2_pretrained/checkpoint-19762-epoch-2/eval_results.txt",
+      "title": "배포 수율 체크포인트의 공식 평가 기록",
+      "evidence": [
+        "Y-EVAL",
+        "Y-ARGS"
+      ],
+      "source_unit_ids": [
+        "checkpoint_eval"
+      ]
+    },
+    "B_H": {
+      "id": "B_H",
+      "type": "project",
+      "title": "2026-12-15 하네스 동일 기준 재검토: 과거 스킬·16항목·각1회",
+      "supports": "2026-12-15 하네스 동일 기준 재검토: 과거 스킬·16항목·각1회",
+      "source_unit_ids": [
+        "bonus_harness"
+      ]
+    },
+    "22": {
+      "id": "22",
+      "url": "https://www.chemistry.mcmaster.ca/~chem2ob3/2004labmanual/2004_exp4.pdf",
+      "title": "McMaster Chem2OB3 벤조카인 실험 절차",
+      "evidence": [
+        "L-SCHOOL"
+      ],
+      "source_unit_ids": [
+        "mcmaster_procedure"
+      ]
+    },
+    "17": {
+      "id": "17",
+      "type": "course",
+      "url": "User obtains the course file from the course LMS.",
+      "supports": "Course-only claims summarized from the specified original lecture pages; original PDF excluded from redistribution.",
+      "title": "Course-only claims summarized from the specified original lecture pages; original PDF excluded from redistribution.",
+      "source_unit_ids": [
+        "course_reference"
+      ]
+    },
+    "D6": {
+      "id": "D6",
+      "type": "project",
+      "supports": "Actual EPI Web responses, values and provenance classifications",
+      "title": "Actual EPI Web responses, values and provenance classifications",
+      "source_unit_ids": [
+        "epi_data",
+        "additional_run_metadata"
+      ]
+    },
+    "B_E": {
+      "id": "B_E",
+      "type": "project",
+      "title": "2026-12-15 EPI 순물질·문헌별 반응/후처리 비교",
+      "supports": "2026-12-15 EPI 순물질·문헌별 반응/후처리 비교",
+      "source_unit_ids": [
+        "bonus_epi"
+      ]
+    },
+    "D5": {
+      "id": "D5",
+      "type": "project",
+      "supports": "Actual MOPAC inputs, convergence and computed values",
+      "title": "Actual MOPAC inputs, convergence and computed values",
+      "source_unit_ids": [
+        "mopac_all_conformers",
+        "mopac_selected",
+        "mopac_bonds",
+        "mopac_charges"
+      ]
+    },
+    "D7": {
+      "id": "D7",
+      "type": "project",
+      "supports": "Actual Visualizer observations, screenshots and measurements",
+      "title": "Actual Visualizer observations, screenshots and measurements",
+      "source_unit_ids": [
+        "visualizer_measurements",
+        "visualizer_home"
+      ]
+    },
+    "B_V": {
+      "id": "B_V",
+      "type": "project",
+      "title": "2026-12-15 기존 Visualizer 관찰·매핑·내부 측정 구분",
+      "supports": "2026-12-15 기존 Visualizer 관찰·매핑·내부 측정 구분",
+      "source_unit_ids": [
+        "bonus_visualizer"
+      ]
+    },
+    "D8": {
+      "id": "D8",
+      "type": "project",
+      "supports": "Actual OpenCode/Pi requests, responses and case comparison",
+      "title": "Actual OpenCode/Pi requests, responses and case comparison",
+      "source_unit_ids": [
+        "additional_run_metadata"
+      ]
+    },
+    "P_STYLE": {
+      "id": "P_STYLE",
+      "title": "기존 하네스 실제 응답의 문자 수·제목 구조 대조",
+      "source_unit_ids": [
+        "repair_metadata"
+      ]
+    }
+  }
+}

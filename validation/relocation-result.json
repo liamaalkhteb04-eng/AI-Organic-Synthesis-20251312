@@ -1,9 +1,9 @@
 {
-  "unit_tests": 12,
+  "unit_tests": 15,
   "unit_failures": 0,
   "unit_errors": 0,
-  "unit_log": "test_all_13_render_from_synthetic_contract_not_report (test_integration.Integration.test_all_13_render_from_synthetic_contract_not_report) ... ok\ntest_bonus_sources_and_13_assets (test_integration.Integration.test_bonus_sources_and_13_assets) ... ok\ntest_changed_candidate_invalidates_review_binding (test_integration.Integration.test_changed_candidate_invalidates_review_binding) ... ok\ntest_contracts_require_added_items_figures_and_citations (test_integration.Integration.test_contracts_require_added_items_figures_and_citations) ... ok\ntest_model_source_exact_hashes_and_step_links (test_integration.Integration.test_model_source_exact_hashes_and_step_links) ... ok\ntest_offline_prepare_no_network_and_prompt_scope (test_integration.Integration.test_offline_prepare_no_network_and_prompt_scope) ... ok\ntest_other_target_rejected_before_preparation (test_integration.Integration.test_other_target_rejected_before_preparation) ... ok\ntest_raw_numeric_tables_remain_lossless (test_integration.Integration.test_raw_numeric_tables_remain_lossless) ... ok\ntest_real_historical_responses_cannot_become_new_sections (test_integration.Integration.test_real_historical_responses_cannot_become_new_sections) ... ok\ntest_relative_provenance_link_keeps_fragment (test_integration.Integration.test_relative_provenance_link_keeps_fragment) ... ok\ntest_review_source_changes_and_missing_approval_do_not_export (test_integration.Integration.test_review_source_changes_and_missing_approval_do_not_export) ... ok\ntest_unreviewed_or_unbound_review_blocked (test_integration.Integration.test_unreviewed_or_unbound_review_blocked) ... ok\n\n----------------------------------------------------------------------\nRan 12 tests in 9.700s\n\nOK\n",
-  "docx": {
+  "unit_log": "test_actual_model_sources_and_four_yields (test_final_pipeline.FinalPipelineTests.test_actual_model_sources_and_four_yields) ... ok\ntest_benzocaine_only (test_final_pipeline.FinalPipelineTests.test_benzocaine_only) ... ok\ntest_charge_units_come_from_recorded_field (test_final_pipeline.FinalPipelineTests.test_charge_units_come_from_recorded_field) ... ok\ntest_complete_synthetic_assembly_renders_losslessly (test_final_pipeline.FinalPipelineTests.test_complete_synthetic_assembly_renders_losslessly) ... ok\ntest_correct_literal_is_format_failure_wrong_structure_not_repaired (test_final_pipeline.FinalPipelineTests.test_correct_literal_is_format_failure_wrong_structure_not_repaired) ... ok\ntest_current_harness_and_internal_metadata_display (test_final_pipeline.FinalPipelineTests.test_current_harness_and_internal_metadata_display) ... ok\ntest_fact_protocol_and_auto_table_placement_all_sections (test_final_pipeline.FinalPipelineTests.test_fact_protocol_and_auto_table_placement_all_sections) ... ok\ntest_missing_caption_blocks_assembly (test_final_pipeline.FinalPipelineTests.test_missing_caption_blocks_assembly) ... ok\ntest_mp_pairing_and_derived_difference (test_final_pipeline.FinalPipelineTests.test_mp_pairing_and_derived_difference) ... ok\ntest_no_approval_no_export (test_final_pipeline.FinalPipelineTests.test_no_approval_no_export) ... ok\ntest_original13_images_and_29_reference_preservation (test_final_pipeline.FinalPipelineTests.test_original13_images_and_29_reference_preservation) ... ok\ntest_route02_is_deprotection_graph_and_saved_repair (test_final_pipeline.FinalPipelineTests.test_route02_is_deprotection_graph_and_saved_repair) ... ok\ntest_s05_registry_only_typed_harness_fields (test_final_pipeline.FinalPipelineTests.test_s05_registry_only_typed_harness_fields) ... ok\ntest_saved_report_not_new_generation_input_and_requests_immutable (test_final_pipeline.FinalPipelineTests.test_saved_report_not_new_generation_input_and_requests_immutable) ... ok\ntest_unknown_fact_and_citation_rejected (test_final_pipeline.FinalPipelineTests.test_unknown_fact_and_citation_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 12.445s\n\nOK\n",
+  "DOCX": {
     "pass": true,
     "missing_text_events": [],
     "figure_count": 13,
@@ -11,21 +11,522 @@
     "dangling_internal_citations": [],
     "pages": "requires Word"
   },
-  "word_exit_code": 0,
-  "pdf": {
+  "PDF": {
     "pass": true,
-    "pages": 14,
+    "pages": 22,
     "figure_instances": 13,
     "missing_text_events": [],
     "out_of_page_bounds": [],
     "visual_review": "PENDING",
-    "page_limit": 20
+    "page_limit": null,
+    "within_assignment20": false,
+    "running_blocks_separated_for_cross_page_matching": [
+      {
+        "page": 1,
+        "kind": "header",
+        "text": "벤조카인 합성 경로 예측 및 근거 분석",
+        "bbox": [
+          56.63999938964844,
+          18.18621063232422,
+          223.34503173828125,
+          33.02397155761719
+        ]
+      },
+      {
+        "page": 1,
+        "kind": "page_number",
+        "text": "1",
+        "bbox": [
+          294.4100036621094,
+          805.9862060546875,
+          304.8250427246094,
+          820.823974609375
+        ]
+      },
+      {
+        "page": 2,
+        "kind": "header",
+        "text": "벤조카인 합성 경로 예측 및 근거 분석",
+        "bbox": [
+          56.63999938964844,
+          18.18621063232422,
+          223.34503173828125,
+          33.02397155761719
+        ]
+      },
+      {
+        "page": 2,
+        "kind": "page_number",
+        "text": "2",
+        "bbox": [
+          294.4100036621094,
+          805.9862060546875,
+          304.8250427246094,
+          820.823974609375
+        ]
+      },
+      {
+        "page": 3,
+        "kind": "header",
+        "text": "벤조카인 합성 경로 예측 및 근거 분석",
+        "bbox": [
+          56.63999938964844,
+          18.18621063232422,
+          223.34503173828125,
+          33.02397155761719
+        ]
+      },
+      {
+        "page": 3,
+        "kind": "page_number",
+        "text": "3",
+        "bbox": [
+          294.4100036621094,
+          805.9862060546875,
+          304.8250427246094,
+          820.823974609375
+        ]
+      },
+      {
+        "page": 4,
+        "kind": "header",
+        "text": "벤조카인 합성 경로 예측 및 근거 분석",
+        "bbox": [
+          56.63999938964844,
+          18.18621063232422,
+          223.34503173828125,
+          33.02397155761719
+        ]
+      },
+      {
+        "page": 4,
+        "kind": "page_number",
+        "text": "4",
+        "bbox": [
+          294.4100036621094,
+          805.9862060546875,
+          304.8250427246094,
+          820.823974609375
+        ]
+      },
+      {
+        "page": 5,
+        "kind": "header",
+        "text": "벤조카인 합성 경로 예측 및 근거 분석",
+        "bbox": [
+          56.63999938964844,
+          18.18621063232422,
+          223.34503173828125,
+          33.02397155761719
+        ]
+      },
+      {
+        "page": 5,
+        "kind": "page_number",
+        "text": "5",
+        "bbox": [
+          294.4100036621094,
+          805.9862060546875,
+          304.8250427246094,
+          820.823974609375
+        ]
+      },
+      {
+        "page": 6,
+        "kind": "header",
+        "text": "벤조카인 합성 경로 예측 및 근거 분석",
+        "bbox": [
+          56.63999938964844,
+          18.18621063232422,
+          223.34503173828125,
+          33.02397155761719
+        ]
+      },
+      {
+        "page": 6,
+        "kind": "page_number",
+        "text": "6",
+        "bbox": [
+          294.4100036621094,
+          805.9862060546875,
+          304.8250427246094,
+          820.823974609375
+        ]
+      },
+      {
+        "page": 7,
+        "kind": "header",
+        "text": "벤조카인 합성 경로 예측 및 근거 분석",
+        "bbox": [
+          56.63999938964844,
+          18.18621063232422,
+          223.34503173828125,
+          33.02397155761719
+        ]
+      },
+      {
+        "page": 7,
+        "kind": "page_number",
+        "text": "7",
+        "bbox": [
+          294.4100036621094,
+          805.9862060546875,
+          304.8250427246094,
+          820.823974609375
+        ]
+      },
+      {
+        "page": 8,
+        "kind": "header",
+        "text": "벤조카인 합성 경로 예측 및 근거 분석",
+        "bbox": [
+          56.63999938964844,
+          18.18621063232422,
+          223.34503173828125,
+          33.02397155761719
+        ]
+      },
+      {
+        "page": 8,
+        "kind": "page_number",
+        "text": "8",
+        "bbox": [
+          294.4100036621094,
+          805.9862060546875,
+          304.8250427246094,
+          820.823974609375
+        ]
+      },
+      {
+        "page": 9,
+        "kind": "header",
+        "text": "벤조카인 합성 경로 예측 및 근거 분석",
+        "bbox": [
+          56.63999938964844,
+          18.18621063232422,
+          223.34503173828125,
+          33.02397155761719
+        ]
+      },
+      {
+        "page": 9,
+        "kind": "page_number",
+        "text": "9",
+        "bbox": [
+          294.4100036621094,
+          805.9862060546875,
+          304.8250427246094,
+          820.823974609375
+        ]
+      },
+      {
+        "page": 10,
+        "kind": "header",
+        "text": "벤조카인 합성 경로 예측 및 근거 분석",
+        "bbox": [
+          56.63999938964844,
+          18.18621063232422,
+          223.34503173828125,
+          33.02397155761719
+        ]
+      },
+      {
+        "page": 10,
+        "kind": "page_number",
+        "text": "10",
+        "bbox": [
+          291.2900085449219,
+          805.9862060546875,
+          308.0650634765625,
+          820.823974609375
+        ]
+      },
+      {
+        "page": 11,
+        "kind": "header",
+        "text": "벤조카인 합성 경로 예측 및 근거 분석",
+        "bbox": [
+          56.63999938964844,
+          18.18621063232422,
+          223.34503173828125,
+          33.02397155761719
+        ]
+      },
+      {
+        "page": 11,
+        "kind": "page_number",
+        "text": "11",
+        "bbox": [
+          291.2900085449219,
+          805.9862060546875,
+          308.0650634765625,
+          820.823974609375
+        ]
+      },
+      {
+        "page": 12,
+        "kind": "header",
+        "text": "벤조카인 합성 경로 예측 및 근거 분석",
+        "bbox": [
+          56.63999938964844,
+          18.18621063232422,
+          223.34503173828125,
+          33.02397155761719
+        ]
+      },
+      {
+        "page": 12,
+        "kind": "page_number",
+        "text": "12",
+        "bbox": [
+          291.2900085449219,
+          805.9862060546875,
+          308.0650634765625,
+          820.823974609375
+        ]
+      },
+      {
+        "page": 13,
+        "kind": "header",
+        "text": "벤조카인 합성 경로 예측 및 근거 분석",
+        "bbox": [
+          56.63999938964844,
+          18.18621063232422,
+          223.34503173828125,
+          33.02397155761719
+        ]
+      },
+      {
+        "page": 13,
+        "kind": "page_number",
+        "text": "13",
+        "bbox": [
+          291.2900085449219,
+          805.9862060546875,
+          308.0650634765625,
+          820.823974609375
+        ]
+      },
+      {
+        "page": 14,
+        "kind": "header",
+        "text": "벤조카인 합성 경로 예측 및 근거 분석",
+        "bbox": [
+          56.63999938964844,
+          18.18621063232422,
+          223.34503173828125,
+          33.02397155761719
+        ]
+      },
+      {
+        "page": 14,
+        "kind": "page_number",
+        "text": "14",
+        "bbox": [
+          291.2900085449219,
+          805.9862060546875,
+          308.0650634765625,
+          820.823974609375
+        ]
+      },
+      {
+        "page": 15,
+        "kind": "header",
+        "text": "벤조카인 합성 경로 예측 및 근거 분석",
+        "bbox": [
+          56.63999938964844,
+          18.18621063232422,
+          223.34503173828125,
+          33.02397155761719
+        ]
+      },
+      {
+        "page": 15,
+        "kind": "page_number",
+        "text": "15",
+        "bbox": [
+          291.2900085449219,
+          805.9862060546875,
+          308.0650634765625,
+          820.823974609375
+        ]
+      },
+      {
+        "page": 16,
+        "kind": "header",
+        "text": "벤조카인 합성 경로 예측 및 근거 분석",
+        "bbox": [
+          56.63999938964844,
+          18.18621063232422,
+          223.34503173828125,
+          33.02397155761719
+        ]
+      },
+      {
+        "page": 16,
+        "kind": "page_number",
+        "text": "16",
+        "bbox": [
+          291.2900085449219,
+          805.9862060546875,
+          308.0650634765625,
+          820.823974609375
+        ]
+      },
+      {
+        "page": 17,
+        "kind": "header",
+        "text": "벤조카인 합성 경로 예측 및 근거 분석",
+        "bbox": [
+          56.63999938964844,
+          18.18621063232422,
+          223.34503173828125,
+          33.02397155761719
+        ]
+      },
+      {
+        "page": 17,
+        "kind": "page_number",
+        "text": "17",
+        "bbox": [
+          291.2900085449219,
+          805.9862060546875,
+          308.0650634765625,
+          820.823974609375
+        ]
+      },
+      {
+        "page": 18,
+        "kind": "header",
+        "text": "벤조카인 합성 경로 예측 및 근거 분석",
+        "bbox": [
+          56.63999938964844,
+          18.18621063232422,
+          223.34503173828125,
+          33.02397155761719
+        ]
+      },
+      {
+        "page": 18,
+        "kind": "page_number",
+        "text": "18",
+        "bbox": [
+          291.2900085449219,
+          805.9862060546875,
+          308.0650634765625,
+          820.823974609375
+        ]
+      },
+      {
+        "page": 19,
+        "kind": "header",
+        "text": "벤조카인 합성 경로 예측 및 근거 분석",
+        "bbox": [
+          56.63999938964844,
+          18.18621063232422,
+          223.34503173828125,
+          33.02397155761719
+        ]
+      },
+      {
+        "page": 19,
+        "kind": "page_number",
+        "text": "19",
+        "bbox": [
+          291.2900085449219,
+          805.9862060546875,
+          308.0650634765625,
+          820.823974609375
+        ]
+      },
+      {
+        "page": 20,
+        "kind": "header",
+        "text": "벤조카인 합성 경로 예측 및 근거 분석",
+        "bbox": [
+          56.63999938964844,
+          18.18621063232422,
+          223.34503173828125,
+          33.02397155761719
+        ]
+      },
+      {
+        "page": 20,
+        "kind": "page_number",
+        "text": "20",
+        "bbox": [
+          291.2900085449219,
+          805.9862060546875,
+          308.0650634765625,
+          820.823974609375
+        ]
+      },
+      {
+        "page": 21,
+        "kind": "header",
+        "text": "벤조카인 합성 경로 예측 및 근거 분석",
+        "bbox": [
+          56.63999938964844,
+          18.18621063232422,
+          223.34503173828125,
+          33.02397155761719
+        ]
+      },
+      {
+        "page": 21,
+        "kind": "page_number",
+        "text": "21",
+        "bbox": [
+          291.2900085449219,
+          805.9862060546875,
+          308.0650634765625,
+          820.823974609375
+        ]
+      },
+      {
+        "page": 22,
+        "kind": "header",
+        "text": "벤조카인 합성 경로 예측 및 근거 분석",
+        "bbox": [
+          56.63999938964844,
+          18.18621063232422,
+          223.34503173828125,
+          33.02397155761719
+        ]
+      },
+      {
+        "page": 22,
+        "kind": "page_number",
+        "text": "22",
+        "bbox": [
+          291.2900085449219,
+          805.9862060546875,
+          308.0650634765625,
+          820.823974609375
+        ]
+      }
+    ]
   },
-  "over20_rejected": true,
-  "prepared_requests": 6,
-  "cost_plan_USD_VAT": 0.1000593,
+  "prepared_runs": 2,
+  "prepared_requests_per_run": 6,
+  "identical_request_bytes": true,
   "new_Solar_calls": 0,
+  "actual_independent_complete_generations": 0,
   "new_model_inferences": 0,
+  "new_scientific_calculations": 0,
+  "per_generation_upper_USD_VAT": 0.13533564,
+  "two_generation_upper_USD_VAT": 0.27067128,
+  "project_remaining_USD": 0.40588938,
+  "current_full_run_budget_allowed": true,
+  "Python_version": "3.13.7",
+  "dependencies": {
+    "python-docx": "1.2.0",
+    "markdown-it-py": "4.2.0",
+    "PyMuPDF": "1.28.2",
+    "Pillow": "13.0.0"
+  },
+  "Word_scope": "Existing final DOCX/PDF were previously exported with Word16. Relocation validates their bytes/content; does not rerun Word or claim a new document generation.",
+  "original_project_data_dependency": false,
   "pass": true,
   "outside_project_reads_blocked": [],
   "network_attempts_blocked": 0

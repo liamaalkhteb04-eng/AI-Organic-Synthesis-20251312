@@ -1,0 +1,18 @@
+[
+  {
+    "name": "OpenCode",
+    "characters": 2717,
+    "h2_count": 3,
+    "h3_count": 1,
+    "method": "완료 요약·포함 내용·미완료·다음 권장 사항 중심",
+    "source_SHA256": "40b569630ae0073f477d53cb050bd438f564398505e26c3f3692a352b907ebd0"
+  },
+  {
+    "name": "Pi",
+    "characters": 8881,
+    "h2_count": 9,
+    "h3_count": 6,
+    "method": "번호를 붙인 주제 절·경로 단계·추가분석 하위 절 중심",
+    "source_SHA256": "05477f3d9431b7709258c837ad26a1f1c7ba6367f51ef6e48b405e928fd83efa"
+  }
+]

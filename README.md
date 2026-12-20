@@ -1,27 +1,39 @@
 # AI 신약 유기합성 기말 프로젝트 — 20251312 리야마
 
-벤조카인의 AI 합성 경로·조건·수율 예측과 추가 분석을 정리한 기말 프로젝트입니다.
+> **최신 실제 재현 시험: 미통과.** 2026-12-20 수정 스킬로 전체 새 작성 1회(6개 요청)를 실행했으나 원자 매핑·경로 분류·요청/응답 구분 오류가 확인되어 두 번째 시험을 보류했습니다. 새 DOCX/PDF는 만들지 않았습니다. 아래 22쪽 보고서는 기존 검증본을 그대로 보존한 파일이며, 이번 스킬의 새 작성 성공 결과가 아닙니다. [시험 결과](validation/retest-final-summary.json) · [출처 대조](validation/retest-independent-findings.json) · [기존 제출본과 비교](validation/retest-comparison-with-final.csv)
 
-**[확정 20쪽 PDF](report/20251312_리야마_벤조카인_최종보고서.pdf)** · **[DOCX](report/20251312_리야마_벤조카인_최종보고서.docx)** · **[AI 에이전트 시작점](SKILL.md)**
+현재 누적 보수 비용은 **$1.59411062 / $2.00**입니다. 이번 시험 승인 범위는 종료했습니다. 무료 크레딧·새 예산·별도 승인 확인 없이 추가 호출하지 않습니다. 저장 원고 재조판과 오프라인 검사 통과는 실제 새 작성 성공을 의미하지 않습니다.
 
-## 보고서 새로 작성하기
 
-에이전트에게 이 저장소와 함께 **“대표 SKILL.md를 읽고, 벤조카인 입력과 저장된 실제 근거로 보고서를 새로 작성해 줘”**라고 요청합니다. 기존 완성 원고는 새 작성 프롬프트에 사용하지 않습니다. 교수님 평가는 동일 물질인 벤조카인을 대상으로 하며 새 물질 일반화는 지원하지 않습니다.
+벤조카인의 AI 합성 경로·조건·수율과 추가 분석을 정리한 기말 프로젝트입니다.
 
-### 1. 문서 환경 준비
+**[최신 22쪽 PDF](report/20251312_리야마_벤조카인_최종보고서.pdf)** · **[DOCX](report/20251312_리야마_벤조카인_최종보고서.docx)** · **[AI 에이전트 시작점](SKILL.md)**
 
-저장소 루트에서 실행합니다. Python 3.13, Windows, Microsoft Word 16, 맑은 고딕이 필요합니다. Word는 PDF 변환과 실제 쪽수 검사에 사용합니다.
+제출 전용 저장소의 최종 자료입니다. 기존 연구용 저장소와 로컬 원본은 보존했습니다. 보고서는 내용과 가독성을 우선한 **22쪽**이며 과제의 기존 20쪽 기준은 충족하지 않습니다.
+
+## 스킬 구분
+
+|구분|위치와 상태|
+|---|---|
+|제출 보고서의 실제 작성·교정 이력|[마지막 부분 보완 사용 스킬](provenance/authoring/solar-three-call-skill.used.md), [문장 재사용·작성 이력](provenance/authoring/README.md)|
+|2026-12-20 실제 전체 재현 시험 사용본|[고정 스킬](provenance/authoring/retest-20261220/SKILL.used.md), [실행 요약](provenance/authoring/retest-20261220/execution-summary.json). 6회 응답 수신 후 검증 실패, 두 번째 시험 보류|
+|최신 재현용 스킬|[실제 system 파일](authoring/writer/skill/SKILL.md). 위 시험 사용본과 같은 바이트이며 성공한 전체 재현을 의미하지 않음|
+|에이전트 진입점|최상단 [SKILL.md](SKILL.md). 입력·실행·검증·문서 생성 절차 연결|
+
+## 교수님·AI 에이전트 실행
+
+저장소와 함께 **“대표 SKILL.md를 읽고 벤조카인 입력과 저장된 실제 근거로 Solar Pro 4가 보고서를 새로 작성하도록 준비해 줘”**라고 요청합니다. 동일한 벤조카인만 지원합니다. 기본은 저장된 실제 결과 사용이며 새 화학 모델 추론이 아닙니다.
+
+### 환경·입력
+
+Windows, Python3.13, Microsoft Word16, 맑은 고딕이 필요합니다. 새 PC에서 설치할 명령이며 이번 로컬 보완 중에는 설치하지 않았습니다.
 
 ```powershell
 py -3.13 -m venv .venv-report
 & ./.venv-report/Scripts/python.exe -m pip install -r authoring/requirements-report.txt
 ```
 
-기본 작성 경로는 저장된 실제 결과를 사용하므로 모델 가중치·화학 모델 환경을 설치하거나 새로 추론할 필요가 없습니다.
-
-### 2. 벤조카인 입력과 오프라인 준비
-
-[입력 파일](inputs/benzocaine.json)의 핵심 정보입니다.
+[벤조카인 입력](inputs/benzocaine.json)의 핵심 정보입니다.
 
 ```json
 {
@@ -34,47 +46,61 @@ py -3.13 -m venv .venv-report
 }
 ```
 
+모델 재실행용 별도 환경·가중치·stock은 [환경 및 자산 안내](references/environments.md)를 따릅니다. 저장 근거로 작성할 때는 필요하지 않습니다.
+
+### 1. 오프라인 준비·검증
+
 ```powershell
 & ./.venv-report/Scripts/python.exe -B -X utf8 authoring/pipeline.py prepare --input inputs/benzocaine.json --out runs/prepare-01
+& ./.venv-report/Scripts/python.exe -B -X utf8 scripts/validate_submission.py
 ```
 
-이 명령은 **Solar를 호출하지 않습니다.** `runs/prepare-01/`에 6개 요청, 사실 표, 그림 13개, 출처 대응, 비용 계획과 미승인 양식이 생성됩니다. 다른 물질·변조된 근거·기존 출력 경로는 거부합니다.
+API를 호출하지 않습니다. prepare 결과에 요청6개·사실 참조·자동 표 배치·그림13개·출처·비용 계획·미승인 양식이 생깁니다. 다른 물질·변조된 근거·기존 출력 폴더는 거부합니다. 완성 보고서와 과거 Solar 문장은 새 작성 입력으로 읽지 않습니다.
 
-### 3. 승인 후 실제 새 작성
+### 2. 별도 승인 후 새 작성
 
-실제 호출은 별도 승인을 받고 API 키를 `UPSTAGE_API_KEY` 환경변수로 제공한 뒤 실행합니다. 준비된 `approval.example.json`에 현재 묶음 해시·무료 크레딧·만료·작업 및 누적 상한을 확인하여 `private/approval.json`으로 별도 작성합니다. 양식 자체는 승인이 아닙니다.
+**이 저장소에는 실제 재현 시험에 사용한 수정 코드와 스킬을 보존했습니다. 누적 $1.59411062, 전체 한도 $2.00, 잔여 $0.40588938입니다. 새 전체 작성은 6회 호출이며 준비된 요청의 보수적 VAT 포함 상한은 $0.13533564입니다. 이번 재실행은 종료됐으며 추가 실행 승인은 없습니다.** 첫 시험 A는 검증 실패했고 B는 실행하지 않았습니다. 실제 호출 전 단가·무료 크레딧·누적액을 다시 확인합니다. 현재 report의 22쪽 제출본은 보존된 기존 결과이며 수정 스킬의 새 실행 결과가 아닙니다.
+
+새 실행이 승인되고 예산을 충족한 경우에만 준비 결과의 approval.example.json을 현재 묶음 해시에 맞게 검토하여 private/approval.json으로 만듭니다. 양식은 승인이 아닙니다. 키는 Git에 저장하지 않고 UPSTAGE_API_KEY 환경변수로만 제공합니다.
 
 ```powershell
 & ./.venv-report/Scripts/python.exe -B -X utf8 authoring/pipeline.py run --input inputs/benzocaine.json --out runs/live-01 --execute --approval private/approval.json --reviewer authoring/review_interactive.py
 ```
 
-Solar Pro 4의 6개 절별 새 작성 → 구조·수치 검토 목록 → 독립 검토 → 표·그림 조립 → DOCX/PDF로 이어집니다. 독립 검토자는 실제 출처와 수치·인용·캡션을 확인해야 하며 자동 통과하지 않습니다. 검토자 없이 실행하면 후보 상태에서 멈추고, 검토 후 다음 명령으로 재개합니다.
+Solar 절별 새 작성 → 사실/형식 검사 → 독립 출처 검토 → 표·그림 조립 → DOCX/PDF로 이어집니다. 표·그림·물질 정보·수치는 코드가 고정 근거에서 삽입하고 과학 본문·해석·결론·캡션은 Solar가 작성합니다. 자동 재시도는 없습니다. 독립 절의 내용 실패는 보존하며 다른 절은 승인 범위에서 진행합니다. 전송·요금·모델 이상은 중단합니다.
+
+검토자 없이 실행하면 후보 상태에서 멈춥니다. 실제 독립 검토 후 재개합니다.
 
 ```powershell
-& ./.venv-report/Scripts/python.exe -B -X utf8 authoring/pipeline.py finish --out runs/live-01 --review runs/live-01/review.json
+& ./.venv-report/Scripts/python.exe -B -X utf8 authoring/pipeline.py finish --out runs/live-01 --review runs/live-01/independent-review.json
 ```
 
-결과는 `runs/live-01/document/report.docx`, `report.pdf`와 검증 기록·전체 페이지 미리보기입니다. 실제 20쪽 초과·그림/표/출처 누락·검증 실패 시 중단하며 문장 삭제나 글자 축소로 우회하지 않습니다. 생성 뒤 전체 페이지 시각검토가 필요합니다.
+결과는 runs/live-01/document/report.docx와 report.pdf, 원시 응답·검증 기록·전체 페이지 미리보기입니다. 전체 페이지 시각 검토가 필요하며 20쪽 충족 여부를 별도로 기록합니다. report 폴더의 제출 후보를 덮어쓰지 않습니다.
 
-## 포함 자료
+## 저장 원고 조립과 새 작성의 구분
+
+현재22쪽 보고서는 실제 Solar 응답의 검증된 문장·캡션을 보존하고 route-02의 부정확한 두 표현을 **기존 Solar 문장으로 재사용 교정**한 결과입니다. 해당 22쪽 교정 작업은 당시 추가 호출0회였으며, 오늘의 별도 재현 시험6회와 구분합니다. [작성 이력·스킬 구분](provenance/authoring/README.md)을 확인하세요.
+
+다음 명령은 저장 원고 재조판이며 새 작성 시험이 아닙니다.
+
+```powershell
+& ./.venv-report/Scripts/python.exe -B -X utf8 authoring/assemble_saved.py --out runs/saved-layout-01 --pdf
+```
+
+## 자료와 검증
+
+- [검증·남은 한계](validation/RESULTS.md), [근거 점검표](validation/evidence-inventory.md), [평가 기준 점검](validation/rubric-review.md)
+- [반복 재현성](validation/repeatability.md): 준비2회와 실제 생성2회를 구분합니다. 최신 스킬의 전체 생성2회는 미실행입니다.
+- Visualizer 추가 측정과 MOPAC 추가 해석은 생략합니다. 기존 결과와 한계를 유지하며 분자 간 측정은0건입니다.
+- [재현 시험 비용·승인 전 조건](validation/reproduction-plan.md), [GitHub 변경 예정 목록](validation/github-change-plan.md)을 확인하세요.
 
 |폴더|내용|
 |---|---|
-|`report/`|원본과 바이트가 같은 확정 PDF·DOCX, 그림 13개와 보고서 링크 대응 자료|
-|`authoring/`|최신 작성 스킬·자동 연결 코드·저장 모델 결과·출처 및 그림 계약|
-|`analyses/`|하네스·EPI·Visualizer 보완 분석, EPI 응답, MOPAC 25개 작업과 측정 근거|
-|`scripts/`, `configs/`|모델 실행 코드와 환경변수 기반 설정·모델 자산 체크섬|
-|`references/`|문헌 위치·인용 레지스트리·과학 근거 추출 자료|
-|`validation/`, `provenance/`|깨끗한 사본 재검증 결과·파일 무결성·공개 사본 변환 기록|
+|report|최신22쪽 PDF·DOCX, 검증된 Solar 저장 원고, 원본 그림13개·출처 대응|
+|authoring|최신 작성 스킬, 사실 삽입·자동 배치, 작성/검토/조판 코드, 실제 저장 모델 결과|
+|analyses|하네스16기준, EPI7종, MOPAC25건·전하/배좌, Visualizer 기존 구조·실측·한계|
+|scripts, configs|모델 실행·사전검사·반복 비교와 외부 자산 lock|
+|references|문헌·공식 출처와 입력 근거|
+|provenance, validation|작성 이력·해시·보존·오프라인 이동 실행 검사|
 
-모델 재실행 환경과 공식 저장소는 [환경 안내](references/environments.md), 보고서의 기존 인용 연결은 [출처 대응표](report/records/source-index.md)에 정리했습니다. 대용량 가중치·stock·가상환경은 포함하지 않았습니다. 강의/문헌 원문 중 미포함 자료는 출처와 확보 방법으로 안내합니다.
-
-## 검증과 한계
-
-```powershell
-& ./.venv-report/Scripts/python.exe -B -X utf8 scripts/validate_submission.py
-```
-
-[로컬 패키지 검증 결과](validation/RESULTS.md)를 확인하세요. 이번 제출 준비에서는 Solar 호출·새 모델 계산·설치·GitHub 생성/push를 하지 않았습니다. 저장 원고 문서화 및 시험 조판과 **새 Solar 원고의 반복 재현성**은 다르며, 새 작성은 아직 실제 호출로 검증하지 않았습니다.
-
-현재 6회 호출 계획은 VAT 포함 약 **$0.10**입니다. 실제 요금·무료 크레딧·기존 누적 상한을 실행 전에 재확인하며 과거 원장을 초기화하지 않습니다. 자세한 금액은 준비 결과의 `cost-and-limits.json`을 따릅니다.
+API 키·가상환경·대용량 모델 자산·재배포 범위가 불명확한 문헌/강의 원문·과거 실패 원고는 공개 구성에서 제외합니다. 미제공 자료를 확보했다고 표시하지 않습니다.

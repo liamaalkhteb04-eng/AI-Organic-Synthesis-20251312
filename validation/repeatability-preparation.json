@@ -1,0 +1,13 @@
+{
+  "status": "OFFLINE_PREPARATION_ONLY",
+  "same_bundle": true,
+  "same_input": true,
+  "identical_request_bytes": true,
+  "new_Solar_calls": 0,
+  "independent_complete_generations": 0,
+  "per_generation_upper_USD_VAT": 0.23916321,
+  "two_generation_upper_USD_VAT": 0.47832642,
+  "project_remaining_USD": 0.028588,
+  "fits_current_project_cap": false,
+  "status_limit": "Two preparations are not two generations. Do not reset the project ledger."
+}

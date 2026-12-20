@@ -1,0 +1,74 @@
+{
+  "policy": "Document viewports and vector atom labels only; never edit source pixels or geometry.",
+  "figures": {
+    "home-19_paba_ball_and_stick": {
+      "viewport_pixels": [
+        630,
+        270,
+        975,
+        470
+      ],
+      "source_dimensions": [
+        1366,
+        736
+      ],
+      "markers": [
+        {
+          "label": "C6",
+          "source_pixel": [
+            727,
+            352
+          ],
+          "identity_source": "V_HOME_GUI_identity_trace PABA SDF serial6 carbonyl carbon; saved conf4"
+        }
+      ],
+      "quality_note": "Viewport magnifies an existing low-pixel molecule; high-resolution publication capture requires actual GUI fit/zoom and new screenshot."
+    },
+    "home-13_ethanol_ball_and_stick": {
+      "viewport_pixels": [
+        660,
+        260,
+        935,
+        480
+      ],
+      "source_dimensions": [
+        1366,
+        736
+      ],
+      "markers": [
+        {
+          "label": "O3",
+          "source_pixel": [
+            721,
+            344
+          ],
+          "identity_source": "V_HOME_GUI_identity_trace ethanol SDF serial3 hydroxyl oxygen; saved conf2"
+        }
+      ],
+      "quality_note": "No PABA/ethanol placement or inter-molecular distance implied."
+    },
+    "RESTORE-paba-edge": {
+      "viewport_pixels": [
+        160,
+        210,
+        1060,
+        550
+      ],
+      "source_dimensions": [
+        1215,
+        690
+      ],
+      "markers": [
+        {
+          "label": "C6",
+          "source_pixel": [
+            377,
+            373
+          ],
+          "identity_source": "Same PABA conf4; camera-only rotated saved view; identify carboxyl carbon from topology"
+        }
+      ],
+      "quality_note": "View change is not a new conformer or an optimized reaction complex."
+    }
+  }
+}

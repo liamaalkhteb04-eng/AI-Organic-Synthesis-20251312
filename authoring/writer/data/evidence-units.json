@@ -6287,5 +6287,85 @@
       ],
       "extraction": "analytical data only; no past report or response sentences"
     }
+  },
+  "pharmaceutical_role": {
+    "data": {
+      "ingredient": "benzocaine",
+      "purpose": "Oral Anesthetic",
+      "route": "TOPICAL",
+      "scope": "Official product label supports local/oral anesthetic use; no novel efficacy or dose claim."
+    },
+    "provenance": {
+      "source_file": "references/pharmaceutical-role.json",
+      "source_sha256": "516d3786fb30c9fa8cd1c12a8f85a12ba3dfd6fca255a244671c8c017144c6fb"
+    }
+  },
+  "harness_style": {
+    "data": [
+      {
+        "name": "OpenCode",
+        "characters": 2717,
+        "h2_count": 3,
+        "h3_count": 1,
+        "method": "완료 요약·포함 내용·미완료·다음 권장 사항 중심",
+        "source_SHA256": "40b569630ae0073f477d53cb050bd438f564398505e26c3f3692a352b907ebd0"
+      },
+      {
+        "name": "Pi",
+        "characters": 8881,
+        "h2_count": 9,
+        "h3_count": 6,
+        "method": "번호를 붙인 주제 절·경로 단계·추가분석 하위 절 중심",
+        "source_SHA256": "05477f3d9431b7709258c837ad26a1f1c7ba6367f51ef6e48b405e928fd83efa"
+      }
+    ],
+    "provenance": {
+      "source_file": "references/harness-style.json",
+      "source_sha256": "5292caa9b9f8ce8d32d77f6a1bf82f3248ce461df5ab801fbf00fce777ce2660"
+    }
+  },
+  "model_execution_status": {
+    "data": [
+      {
+        "model": "AiZynthFinder",
+        "role": "합성 경로",
+        "execution_status": "실행",
+        "actual_evidence": "routes.json / routes.raw.json"
+      },
+      {
+        "model": "SynthEx",
+        "role": "합성 경로",
+        "execution_status": "미실행",
+        "actual_evidence": "어댑터 미구현"
+      },
+      {
+        "model": "ASKCOS",
+        "role": "합성 조건",
+        "execution_status": "미실행",
+        "actual_evidence": "실제 모델 실행 기록 없음"
+      },
+      {
+        "model": "Parrot",
+        "role": "합성 조건",
+        "execution_status": "실행",
+        "actual_evidence": "conditions-parrot.json / raw"
+      },
+      {
+        "model": "rxn_yields / Yield-BERT",
+        "role": "수율 예측",
+        "execution_status": "실행",
+        "actual_evidence": "yields-rxn_yields.json / raw"
+      },
+      {
+        "model": "DRFP",
+        "role": "참고 반응 지문",
+        "execution_status": "참고용",
+        "actual_evidence": "실제 학습 수율 회귀기 실행 근거 없음"
+      }
+    ],
+    "provenance": {
+      "source_file": "references/model-execution-status.json",
+      "source_sha256": "de6fba4e781ca803fae4cd51231cd83bd558902abae3180e5f88767e58c993bb"
+    }
   }
 }

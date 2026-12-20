@@ -1,0 +1,17 @@
+criterion,baseline,new_run_A,findings,new_run_B,scope_limit
+target_identity,existing 22-page verified report; unchanged,NO_DEFINITE_CONFLICT_IDENTIFIED_IN_REVIEW,,NOT_EXECUTED_MAJOR_A_ERRORS,"No new assembled report; code facts/tables available, not exported"
+three_routes_four_steps,existing 22-page verified report; unchanged,SOURCE_CONFLICT,"M01,M02,M04,M05",NOT_EXECUTED_MAJOR_A_ERRORS,"No new assembled report; code facts/tables available, not exported"
+predicted_yields,existing 22-page verified report; unchanged,SOURCE_CONFLICT,"M03,C04",NOT_EXECUTED_MAJOR_A_ERRORS,"No new assembled report; code facts/tables available, not exported"
+literature_condition_boundaries,existing 22-page verified report; unchanged,NO_DEFINITE_CONFLICT_IDENTIFIED_IN_REVIEW,,NOT_EXECUTED_MAJOR_A_ERRORS,"No new assembled report; code facts/tables available, not exported"
+route05_final_step_and_supply,existing 22-page verified report; unchanged,SOURCE_CONFLICT,"M01,M02,M04,M05",NOT_EXECUTED_MAJOR_A_ERRORS,"No new assembled report; code facts/tables available, not exported"
+model_roles,existing 22-page verified report; unchanged,NO_DEFINITE_CONFLICT_IDENTIFIED_IN_REVIEW,,NOT_EXECUTED_MAJOR_A_ERRORS,"No new assembled report; code facts/tables available, not exported"
+evaluation_scope,existing 22-page verified report; unchanged,NO_DEFINITE_CONFLICT_IDENTIFIED_IN_REVIEW,,NOT_EXECUTED_MAJOR_A_ERRORS,"No new assembled report; code facts/tables available, not exported"
+four_analyses_existing_scope,existing 22-page verified report; unchanged,NO_DEFINITE_CONFLICT_IDENTIFIED_IN_REVIEW,,NOT_EXECUTED_MAJOR_A_ERRORS,"No new assembled report; code facts/tables available, not exported"
+figures_and_captions,existing 22-page verified report; unchanged,NO_DEFINITE_CONFLICT_IDENTIFIED_IN_REVIEW,,NOT_EXECUTED_MAJOR_A_ERRORS,"No new assembled report; code facts/tables available, not exported"
+citations_and_references,existing 22-page verified report; unchanged,NO_DEFINITE_CONFLICT_IDENTIFIED_IN_REVIEW,,NOT_EXECUTED_MAJOR_A_ERRORS,"No new assembled report; code facts/tables available, not exported"
+conclusion_direction,existing 22-page verified report; unchanged,NO_DEFINITE_CONFLICT_IDENTIFIED_IN_REVIEW,,NOT_EXECUTED_MAJOR_A_ERRORS,"No new assembled report; code facts/tables available, not exported"
+required_content_and_readability,existing 22-page verified report; unchanged,NO_DEFINITE_CONFLICT_IDENTIFIED_IN_REVIEW,,NOT_EXECUTED_MAJOR_A_ERRORS,"No new assembled report; code facts/tables available, not exported"
+13_figures,13 images,13 original image hashes verified and 13 caption IDs returned; not assembled/exported,,NOT_EXECUTED,Do not count as 13 images in a new PDF
+29_references,29 existing references,Canonical registry preserved; individual source/claim conflicts remain,"M04,M05,C01,C03",NOT_EXECUTED,No approved new bibliography/report
+conclusion_priority,route-01 conditionally preferred,S06 CONCLUSION same conditional route-01 direction,,NOT_EXECUTED,"Direction agrees, but other sections contradict route identity"
+DOCX_PDF_and_readability,"22 pages, existing verified files",NOT_GENERATED_SCIENTIFIC_GATE_FAILED,M01-M07,NOT_EXECUTED,No new pagination or full-page visual verification claim

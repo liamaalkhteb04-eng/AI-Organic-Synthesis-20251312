@@ -15,3 +15,8 @@ external/
 stock/
 *.claim
 validation/relocation-run/
+
+report/page-previews/
+validation/test-temp/
+validation/offline-A/
+validation/offline-B/

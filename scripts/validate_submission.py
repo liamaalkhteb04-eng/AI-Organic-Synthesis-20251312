@@ -72,7 +72,7 @@ def static_audit():
     issue=local_link(p,target)
     if issue:broken.append(issue)
  preservation=load(ROOT/'provenance/final-report-preservation.json')
- changed_reports=[x['file'] for x in preservation if sha(ROOT/x['file'])!=x['original_sha256']]
+ changed_reports=[x['file'] for x in preservation if sha(ROOT/x['file'])!=x['package_sha256']]
  manifest=load(ROOT/'PACKAGE-MANIFEST.json') if (ROOT/'PACKAGE-MANIFEST.json').exists() else None
  missing=[]
  if manifest:
@@ -96,64 +96,19 @@ def static_audit():
  result['pass']=not any([broken,absolute,secrets,private_files,syntax,large,changed_reports,missing,missing_units,figure_errors])
  return result
 def child(output,word):
- # Imports may use this interpreter's libraries; all project data must remain inside this checkout.
- allowed=[ROOT.resolve(),Path(sys.prefix).resolve(),Path(sys.base_prefix).resolve()]
- events={'outside_project_reads_blocked':[],'network_attempts_blocked':0}
- orig_builtin,orig_io=builtins.open,io.open;orig_connect=socket.socket.connect
- def guard_open(original):
-  def call(file,*args,**kwargs):
-   if isinstance(file,(str,os.PathLike)):
-    path=Path(file).resolve()
-    if not any(path.is_relative_to(p) for p in allowed):
-     events['outside_project_reads_blocked'].append(path.name);raise PermissionError('Outside-project read/write blocked: '+path.name)
-   return original(file,*args,**kwargs)
-  return call
- def no_network(*args,**kwargs):events['network_attempts_blocked']+=1;raise RuntimeError('Offline validation forbids network')
- result={}
- builtins.open,io.open=guard_open(orig_builtin),guard_open(orig_io);socket.socket.connect=no_network
- try:
-  sys.path[:0]=[str(ROOT/'authoring'),str(ROOT/'authoring/writer')]
-  import pipeline as pipeline
-  import render_fresh as renderer
-  cost=pipeline.prepare(ROOT/'inputs/benzocaine.json',ROOT/'validation/offline-run')
-  pipeline.verify_prepared(ROOT/'validation/offline-run')
-  stream=io.StringIO();suite=unittest.defaultTestLoader.discover(str(ROOT/'tests'));tests=unittest.TextTestRunner(stream=stream,verbosity=2).run(suite)
-  # Test TemporaryDirectory uses system temp; our tests are confined to the checkout instead.
-  result.update(unit_tests=tests.testsRun,unit_failures=len(tests.failures),unit_errors=len(tests.errors),unit_log=stream.getvalue())
-  fixtures=sorted((ROOT/'authoring/offline-tests').glob('synthetic-layout*.NOT-A-REPORT'))
-  fixture=fixtures[-1];source=fixture/'synthetic.NOT-A-REPORT.md';docx=fixture/'synthetic.NOT-A-REPORT.docx'
-  figures=load(ROOT/'authoring/writer/data/figure-manifest.json')
-  result['docx']=renderer.check_docx(source,docx,ROOT/'authoring/writer',figures)
-  if word:
-   proc=subprocess.run(['powershell.exe','-NoProfile','-ExecutionPolicy','Bypass','-File',str(ROOT/'authoring/word_export.ps1'),'-DocxPath',str(docx),'-PdfPath',str(fixture/'synthetic.NOT-A-REPORT.pdf'),'-RecordFolder',str(fixture/'word-record')],capture_output=True,text=True)
-   result['word_exit_code']=proc.returncode
-   if proc.returncode:result['word_error']=proc.stderr
-   else:result['pdf']=renderer.check_pdf(source,fixture/'synthetic.NOT-A-REPORT.pdf',figures)
-   from docx import Document
-   over=ROOT/'validation/over20';over.mkdir();d=Document()
-   for i in range(21):
-    d.add_paragraph('SYNTHETIC PAGE LIMIT TEST '+str(i+1))
-    if i<20:d.add_page_break()
-   d.save(over/'synthetic.docx')
-   rejected=subprocess.run(['powershell.exe','-NoProfile','-ExecutionPolicy','Bypass','-File',str(ROOT/'authoring/word_export.ps1'),'-DocxPath',str(over/'synthetic.docx'),'-PdfPath',str(over/'must-not-exist.pdf'),'-RecordFolder',str(over/'word-record')],capture_output=True,text=True)
-   result['over20_rejected']=rejected.returncode!=0 and not (over/'must-not-exist.pdf').exists() and 'PAGE_LIMIT' in rejected.stderr
-  else:result['pdf']={'pass':False,'status':'not tested without Word'}
-  result['prepared_requests']=6;result['cost_plan_USD_VAT']=cost['all_six_upper_USD_VAT'];result['new_Solar_calls']=0;result['new_model_inferences']=0
-  result['pass']=tests.wasSuccessful() and result['docx']['pass'] and (result['pdf']['pass'] and result.get('over20_rejected') if word else True) and not events['outside_project_reads_blocked'] and not events['network_attempts_blocked']
- except Exception as e:
-  result.update(pass_=False,error_type=type(e).__name__,error=str(e));result['pass']=False
- finally:builtins.open,io.open=orig_builtin,orig_io;socket.socket.connect=orig_connect
- result.update(events)
- # Do not publish temporary checkout/user absolute paths in audit logs.
- text=json.dumps(result,ensure_ascii=False,indent=2).replace(str(ROOT),'${CHECKOUT}').replace(str(ROOT).replace('\\','/'),'${CHECKOUT}')
- text=re.sub(r'(?i)\b[A-Z]:(?:\\+|/)[^\s\"<>]+','${RUNTIME_PATH}',text)
- save(output,json.loads(text));return result['pass']
+ from offline_validation import child as run_checks
+ return run_checks(output,word)
+
+
 def main():
  p=argparse.ArgumentParser();p.add_argument('--child-output',type=Path);p.add_argument('--no-word',action='store_true');a=p.parse_args()
  if a.child_output:
   # All test temporary files live inside the relocated checkout, including unittest fixtures.
   temp=ROOT/'validation/test-temp';temp.mkdir(parents=True,exist_ok=True);tempfile.tempdir=str(temp)
   sys.exit(0 if child(a.child_output,not a.no_word) else 2)
+ # Create honest pending records so first-run README links can be checked.
+ for name in ['static-audit.json','relocation-result.json']:
+  if not (ROOT/'validation'/name).exists():save(ROOT/'validation'/name,{'pass':False,'status':'PENDING_FIRST_VALIDATION'})
  static=static_audit();save(ROOT/'validation/static-audit.json',static)
  if not static['pass']:print(json.dumps(static,ensure_ascii=False,indent=2));sys.exit(2)
  with tempfile.TemporaryDirectory(prefix='AIOS-clean-') as td:
@@ -164,6 +119,6 @@ def main():
   if target.exists():result=load(target)
   else:result={'pass':False,'error':'child failed before result','exit_code':proc.returncode}
  save(ROOT/'validation/relocation-result.json',result)
- print(json.dumps({'static_pass':static['pass'],'relocation_pass':result.get('pass'),'unit_tests':result.get('unit_tests'),'PDF':result.get('pdf')},ensure_ascii=False))
+ print(json.dumps({'static_pass':static['pass'],'relocation_pass':result.get('pass'),'unit_tests':result.get('unit_tests'),'PDF_pass':result.get('PDF',{}).get('pass'),'pages':result.get('PDF',{}).get('pages')},ensure_ascii=False))
  sys.exit(0 if static['pass'] and result.get('pass') else 2)
 if __name__=='__main__':main()

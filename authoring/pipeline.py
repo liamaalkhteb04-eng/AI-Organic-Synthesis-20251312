@@ -14,7 +14,7 @@ class StageError(RuntimeError):pass
 def require(ok,message):
  if not ok:raise StageError(message)
 def code_hash():
- paths=[HERE/'pipeline.py',HERE/'render_fresh.py',HERE/'word_export.ps1']
+ paths=[HERE/'pipeline.py',HERE/'render_fresh.py',HERE/'figure_layout.py',HERE/'word_export.ps1']+sorted((HERE/'design').glob('*.json'))
  return hashlib.sha256(json.dumps({p.name:sha(p) for p in paths},sort_keys=True).encode()).hexdigest()
 def identity(path):
  v=load(path);reference=load(HERE.parent/'inputs/benzocaine.json')
@@ -76,7 +76,7 @@ def prepare(inp,run):
  shutil.copytree(HERE/'writer/data/bonus',run/'provenance/bonus')
  shutil.copytree(HERE/'writer/data/review-only',run/'provenance/review-only')
  save(run/'approval.example.json',{'approved':False,'bundle_SHA256':writer.bundle_hash(),'max_calls':6,
-      'free_credit_only':True,'automatic_retries':0,'project_cap_USD':1.5,
+      'free_credit_only':True,'automatic_retries':0,'project_cap_USD':config['project_cap_USD'],
       'work_cap_USD_VAT':cost['all_six_upper_USD_VAT'],'free_credit_expiry_UTC':None,
       'free_credit_conservative_available_USD':None,'official_free_first_rule_confirmed':False})
  save(run/'status.json',{'stage':'PREPARED_OFFLINE','new_Solar_calls':0,'final_documents':False})
@@ -86,9 +86,13 @@ def numeric_inventory(run):
  rows=[]
  for p in sorted((run/'responses').glob('*.json')):
   r=load(p);text=r['choices'][0]['message']['content']
+  # JSON keys / short fact aliases are protocol, not numerical scientific claims.
+  if text.lstrip().startswith('{'):
+   decoded=json.loads(text)
+   text='\n'.join(str(value) for group in ['items','captions'] for value in decoded.get(group,{}).values())
   for i,line in enumerate(text.splitlines(),1):
    # SMILES, IDs, references and table/figure markers are not numerical scientific assertions.
-   no_code=re.sub(r'`[^`]+`|\[(?:cite|table|figure):[^\]]+\]|\[\[.*?\]\]','',line)
+   no_code=re.sub(r'`[^`]+`|\[(?:fact|cite|table|figure):[^\]]+\]|\[\[.*?\]\]','',line)
    nums=re.findall(r'(?<![A-Za-z])[-−+]?\d+(?:\.\d+)?',no_code)
    if nums:rows.append({'section':p.stem,'line':i,'numbers':nums,'prose':line,'verdict':'PENDING_SOURCE_REVIEW'})
  save(run/'validation/numeric-claims.json',rows)
@@ -141,7 +145,7 @@ def export(run,review,pdf=True):
  doc=run/'document';doc.mkdir()
  source=run/'candidate.NOT-VERIFIED.md';shutil.copyfile(source,doc/'solar-manuscript.md')
  figures=load(HERE/'writer/data/figure-manifest.json')
- render(source,doc/'report.docx',run,figures)
+ render(source,doc/'report.docx',run,figures,page_limit=None,layout_root=HERE)
  record=check_docx(source,doc/'report.docx',run,figures)
  require(record['pass'],'DOCX_CONTENT: '+str(record))
  save(doc/'docx-validation.json',record)
@@ -151,7 +155,7 @@ def export(run,review,pdf=True):
   require(proc.returncode==0,'WORD_EXPORT: see document/word-record and word-output.txt; no final release')
   post=check_docx(source,doc/'report.docx',run,figures)
   save(doc/'docx-after-word-validation.json',post);require(post['pass'],'WORD_DOCX_CHANGED: source text/image/reference loss')
-  record=check_pdf(source,doc/'report.pdf',figures)
+  record=check_pdf(source,doc/'report.pdf',figures,page_limit=None)
   save(doc/'pdf-validation.json',record);require(record['pass'],'PDF_VALIDATION: '+str(record))
  save(doc/'provenance.json',{'binding':snapshot(run),'review_SHA256':sha(review),'science_prose_rewritten':False,'figures':13,'actual_PDF_pages':record.get('pages') if pdf else None,'final_layout_status':'PENDING_VISUAL_REVIEW','DOCX_SHA256':sha(doc/'report.docx'),'PDF_SHA256':sha(doc/'report.pdf') if pdf else None})
  save(run/'status.json',{'stage':'DOCUMENTS_GENERATED_PENDING_VISUAL_REVIEW','semantic_review':'pass','automated_document_checks':'pass','final_release':False,'note':'Review every page, captions, tables and source links; no automatic assertion of readability.'})

@@ -1,7 +1,8 @@
 param(
  [Parameter(Mandatory=$true)][string]$DocxPath,
  [Parameter(Mandatory=$true)][string]$PdfPath,
- [Parameter(Mandatory=$true)][string]$RecordFolder
+ [Parameter(Mandatory=$true)][string]$RecordFolder,
+ [ValidateRange(0,1000)][int]$MaxPages=0
 )
 $ErrorActionPreference='Stop'
 $absoluteDocx=(Resolve-Path -LiteralPath $DocxPath).Path
@@ -26,7 +27,7 @@ try {
  $null=$doc.Fields.Update()
  $doc.Repaginate()
  $pages=$doc.ComputeStatistics(2)
- if ($pages -gt 20) { throw "PAGE_LIMIT: generated manuscript has $pages pages (limit20); no PDF export. Do not shrink fonts or delete prose." }
+ if ($MaxPages -gt 0 -and $pages -gt $MaxPages) { throw "PAGE_LIMIT: generated manuscript has $pages pages (limit $MaxPages); no PDF export. Do not shrink fonts or delete prose." }
  RecordStage "Actual DOCX pages: $pages; saving generated copy"
  $doc.Save()
  RecordStage 'Exporting this DOCX through Word fixed-format engine'

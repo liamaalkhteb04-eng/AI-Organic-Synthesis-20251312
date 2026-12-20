@@ -1,0 +1,52 @@
+{
+  "rows": [
+    {
+      "model": "AiZynthFinder",
+      "role": "합성 경로",
+      "execution_status": "실행",
+      "actual_evidence": "routes.json / routes.raw.json"
+    },
+    {
+      "model": "SynthEx",
+      "role": "합성 경로",
+      "execution_status": "미실행",
+      "actual_evidence": "어댑터 미구현"
+    },
+    {
+      "model": "ASKCOS",
+      "role": "합성 조건",
+      "execution_status": "미실행",
+      "actual_evidence": "실제 모델 실행 기록 없음"
+    },
+    {
+      "model": "Parrot",
+      "role": "합성 조건",
+      "execution_status": "실행",
+      "actual_evidence": "conditions-parrot.json / raw"
+    },
+    {
+      "model": "rxn_yields / Yield-BERT",
+      "role": "수율 예측",
+      "execution_status": "실행",
+      "actual_evidence": "yields-rxn_yields.json / raw"
+    },
+    {
+      "model": "DRFP",
+      "role": "참고 반응 지문",
+      "execution_status": "참고용",
+      "actual_evidence": "실제 학습 수율 회귀기 실행 근거 없음"
+    }
+  ],
+  "basis": [
+    "authoring/writer/data/model-run/report-evidence.json",
+    "scripts/run_pipeline.py",
+    "scripts/predict_routes.py",
+    "scripts/predict_yields.py"
+  ],
+  "model_status": {
+    "routes": "success",
+    "conditions": "success",
+    "yields": "success"
+  },
+  "not_an_execution_of_all_six": true
+}

@@ -1,0 +1,14 @@
+{
+  "source_description": "Previous actual Solar selection-decision response, route-02 limitations first complete sentence",
+  "source_raw_SHA256": "bf60258a5981d4b1a6560247b99d4fd5572599b619419507e172d25383a094b3",
+  "Solar_sentence": "이 보고서에서 동일한 에틸 에스터 골격을 가진 N-아세틸 탈보호 실험 문헌은 확인되지 않았고, 탈보호 선택성·조건·스케일·분리 수율의 검증도 없다 [cite: D16].",
+  "Solar_sentence_SHA256": "460bcf7020e7e3e4e2956de43228daf06bf191e90d68de1c7d2df05a8c461289",
+  "old_occurrences": 2,
+  "locations": [
+    "comparison limitations cell",
+    "conclusion route02 sentence"
+  ],
+  "operation": "Replace two complete erroneous units by identical previous Solar sentence; citation D16 remapped to existing reference13",
+  "scientific_words_written_by_Codex": 0,
+  "new_Solar_calls": 0
+}

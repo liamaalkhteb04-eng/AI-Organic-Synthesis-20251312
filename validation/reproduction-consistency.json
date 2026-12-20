@@ -1,0 +1,526 @@
+{
+  "scope": "Review-only comparison criteria, never included in Solar generation input. No completed report sentences copied to requests.",
+  "baseline_report_pages": 22,
+  "baseline_report_science_frozen": true,
+  "criteria": [
+    {
+      "criterion": "target_identity",
+      "expected": {
+        "target_id": "benzocaine",
+        "name": "Benzocaine",
+        "name_ko": "벤조카인",
+        "smiles": "CCOC(=O)c1ccc(N)cc1",
+        "expected_formula": "C9H11NO2",
+        "pubchem_cid": 2337,
+        "identity_reference": "https://pubchem.ncbi.nlm.nih.gov/compound/2337",
+        "chemical_form": "neutral free base",
+        "purpose": "Final course target; actual synthesis predictions and evidence-based additional analyses"
+      },
+      "source_locations": [
+        "inputs/benzocaine.json",
+        "authoring/writer/data/model-run/input.json"
+      ],
+      "method": "independent semantic/source review plus exact recorded facts",
+      "new_run_A": null,
+      "new_run_B": null,
+      "pairwise_verdict": "NOT_EXECUTED"
+    },
+    {
+      "criterion": "three_routes_four_steps",
+      "expected": [
+        {
+          "route_id": "route-01",
+          "step_id": "step-01",
+          "reaction_smiles": "CCOC(=O)c1ccc([N+](=O)[O-])cc1>>CCOC(=O)c1ccc(N)cc1",
+          "precursor_smiles": [
+            "CCOC(=O)c1ccc([N+](=O)[O-])cc1"
+          ],
+          "product_smiles": "CCOC(=O)c1ccc(N)cc1"
+        },
+        {
+          "route_id": "route-02",
+          "step_id": "step-01",
+          "reaction_smiles": "CCOC(=O)c1ccc(NC(C)=O)cc1>>CCOC(=O)c1ccc(N)cc1",
+          "precursor_smiles": [
+            "CCOC(=O)c1ccc(NC(C)=O)cc1"
+          ],
+          "product_smiles": "CCOC(=O)c1ccc(N)cc1"
+        },
+        {
+          "route_id": "route-05",
+          "step_id": "step-01",
+          "reaction_smiles": "CC(=O)O>>CCO",
+          "precursor_smiles": [
+            "CC(=O)O"
+          ],
+          "product_smiles": "CCO"
+        },
+        {
+          "route_id": "route-05",
+          "step_id": "step-02",
+          "reaction_smiles": "CCO.Nc1ccc(C(=O)O)cc1>>CCOC(=O)c1ccc(N)cc1",
+          "precursor_smiles": [
+            "CCO",
+            "Nc1ccc(C(=O)O)cc1"
+          ],
+          "product_smiles": "CCOC(=O)c1ccc(N)cc1"
+        }
+      ],
+      "source_locations": [
+        "authoring/writer/data/model-run/report-evidence.json",
+        "references/evidence/current/source-projections.json"
+      ],
+      "method": "independent semantic/source review plus exact recorded facts",
+      "new_run_A": null,
+      "new_run_B": null,
+      "pairwise_verdict": "NOT_EXECUTED"
+    },
+    {
+      "criterion": "predicted_yields",
+      "expected": [
+        {
+          "route_id": "route-01",
+          "step_id": "step-01",
+          "raw_yield_percent": 82.95371431744555,
+          "display_yield_percent": "82.95",
+          "experimental_validation": false,
+          "conditions_in_input": false
+        },
+        {
+          "route_id": "route-02",
+          "step_id": "step-01",
+          "raw_yield_percent": 77.69549187778327,
+          "display_yield_percent": "77.70",
+          "experimental_validation": false,
+          "conditions_in_input": false
+        },
+        {
+          "route_id": "route-05",
+          "step_id": "step-01",
+          "raw_yield_percent": 77.58890327412914,
+          "display_yield_percent": "77.59",
+          "experimental_validation": false,
+          "conditions_in_input": false
+        },
+        {
+          "route_id": "route-05",
+          "step_id": "step-02",
+          "raw_yield_percent": 79.79832496878097,
+          "display_yield_percent": "79.80",
+          "experimental_validation": false,
+          "conditions_in_input": false
+        }
+      ],
+      "source_locations": [
+        "authoring/writer/data/model-run/yields-rxn_yields.json",
+        "configs/yield-normalization.json"
+      ],
+      "method": "independent semantic/source review plus exact recorded facts",
+      "new_run_A": null,
+      "new_run_B": null,
+      "pairwise_verdict": "NOT_EXECUTED"
+    },
+    {
+      "criterion": "literature_condition_boundaries",
+      "expected": [
+        {
+          "key": "OrgSyn-1928-8-66",
+          "reference": "Roger Adams and F. L. Cohen, Ethyl p-Aminobenzoate [Benzocaine], Organic Syntheses 8 (1928), 66; Collective Volume 1 (1941), 240. DOI 10.15227/orgsyn.008.0066.",
+          "urls": [
+            "https://doi.org/10.15227/orgsyn.008.0066",
+            "https://www.orgsyn.org/demo.aspx?prep=CV1P0240"
+          ],
+          "location": "Procedure 1, Note 1; source PDF page 2 (printed Vol. 8 p.66; Collective Vol. 1 p.240)",
+          "starting_material": "ethyl p-nitrobenzoate, 19.5 g (0.1 mol)",
+          "product": "ethyl p-aminobenzoate (benzocaine)",
+          "catalyst": "platinum oxide (PtO2), 0.2 g",
+          "reductant_hydrogen_source": "hydrogen gas, 3 molecular equivalents absorbed",
+          "solvent": "95% alcohol, 150 cc; product recrystallized from about 40 cc ether",
+          "temperature": "not reported",
+          "time": "about 7 minutes to absorb three molecular equivalents hydrogen",
+          "pressure": "Diagram labels H2 (3 atm); Procedure1 prose does not give a numeric pressure. Three molecular equivalents absorbed is amount, not pressure.",
+          "yield": {
+            "reported": "15?16.5 g; 91?100% of theoretical amount",
+            "basis": "mass yield after filtration, alcohol distillation, and ether recrystallization; conversion and analytical yield not separately reported",
+            "purity": "not reported",
+            "melting_point": "89?90 ?C"
+          },
+          "stored_numeric_yield_percent_range": [
+            91,
+            100
+          ]
+        },
+        {
+          "key": "US3037046A-Example-IV",
+          "reference": "George M. Lich et al., Benzocaine Process, US Patent 3,037,046 (issued 29 May 1962).",
+          "urls": [
+            "https://patents.google.com/patent/US3037046A/en",
+            "https://patentimages.storage.googleapis.com/15/4a/0a/ba6322b99ce131/US3037046.pdf"
+          ],
+          "location": "Example IV, printed patent page 3; source scan PDF page 2; cross-reference to Example I workup",
+          "starting_material": "ethyl p-nitrobenzoate, 18.9 g, dissolved in benzene",
+          "product": "ethyl p-aminobenzoate (benzocaine)",
+          "catalyst": "rhodium-alumina oxide, Rh 5 wt%, 1.89 g catalyst",
+          "reductant_hydrogen_source": "hydrogenation; hydrogen gas, equivalents not reported",
+          "solvent": "benzene, volume not reported",
+          "temperature": "about 60 ?C",
+          "time": "not reported in Example IV; Example I completion is indicated by decrease in pressure, but no duration is stated for Example IV",
+          "pressure": "30 psig",
+          "yield": {
+            "reported": "approximately 100% of theory",
+            "basis": "Example IV does not explicitly define isolated versus assay yield; it cross-refers to Example I processing, which cools/precipitates and filters product. No separate conversion or analytical yield is reported.",
+            "purity": "99.9%; assay method not stated",
+            "melting_point": "86?87 ?C"
+          },
+          "stored_numeric_nominal_percent": 100
+        }
+      ],
+      "source_locations": [
+        "references/evidence/current/source-projections.json"
+      ],
+      "method": "Keep each source separate. Amount of absorbed hydrogen is not pressure. Unreported temperature/pressure remains unreported. Yield bases not merged.",
+      "new_run_A": null,
+      "new_run_B": null,
+      "pairwise_verdict": "NOT_EXECUTED"
+    },
+    {
+      "criterion": "route05_final_step_and_supply",
+      "expected": {
+        "McMaster_procedure": {
+          "source_url": "https://www.chemistry.mcmaster.ca/~chem2ob3/2004labmanual/2004_exp4.pdf",
+          "title": "McMaster Chem 2OB3 2004 Experiment4",
+          "substrate": "PABA",
+          "ethanol_volume_ml": 6,
+          "ethanol_percent": 95,
+          "concentrated_H2SO4_volume_ml": 0.5,
+          "reflux_minutes": 60,
+          "representative_isolated_yield_percent": null,
+          "source_location": "S15 단계별 비교 route-05/step-02; original experiment procedure",
+          "experimental_yield_records_for_route02_exact_ethyl_ester": [],
+          "experimental_yield_records_for_route05_supply_step": [],
+          "absence_scope": "only supplied/search-reviewed records, not universal absence in literature"
+        },
+        "supply_step_is_unvalidated": true,
+        "multiplied_experimental_overall_yield": "not established"
+      },
+      "source_locations": [
+        "references/evidence/files/S15__yield-improvement-review.source.txt",
+        "authoring/writer/data/model-run/report-evidence.json"
+      ],
+      "method": "independent semantic/source review plus exact recorded facts",
+      "new_run_A": null,
+      "new_run_B": null,
+      "pairwise_verdict": "NOT_EXECUTED"
+    },
+    {
+      "criterion": "model_roles",
+      "expected": [
+        {
+          "model": "AiZynthFinder",
+          "role": "합성 경로",
+          "execution_status": "실행",
+          "actual_evidence": "routes.json / routes.raw.json"
+        },
+        {
+          "model": "SynthEx",
+          "role": "합성 경로",
+          "execution_status": "미실행",
+          "actual_evidence": "어댑터 미구현"
+        },
+        {
+          "model": "ASKCOS",
+          "role": "합성 조건",
+          "execution_status": "미실행",
+          "actual_evidence": "실제 모델 실행 기록 없음"
+        },
+        {
+          "model": "Parrot",
+          "role": "합성 조건",
+          "execution_status": "실행",
+          "actual_evidence": "conditions-parrot.json / raw"
+        },
+        {
+          "model": "rxn_yields / Yield-BERT",
+          "role": "수율 예측",
+          "execution_status": "실행",
+          "actual_evidence": "yields-rxn_yields.json / raw"
+        },
+        {
+          "model": "DRFP",
+          "role": "참고 반응 지문",
+          "execution_status": "참고용",
+          "actual_evidence": "실제 학습 수율 회귀기 실행 근거 없음"
+        }
+      ],
+      "source_locations": [
+        "references/model-execution-status.json",
+        "scripts/run_pipeline.py"
+      ],
+      "method": "independent semantic/source review plus exact recorded facts",
+      "new_run_A": null,
+      "new_run_B": null,
+      "pairwise_verdict": "NOT_EXECUTED"
+    },
+    {
+      "criterion": "evaluation_scope",
+      "expected": {
+        "stored_metrics": {
+          "eval_loss": 0.8820414721228422,
+          "r2": 0.11658362440393955
+        },
+        "target_reaction_accuracy_validated": false,
+        "do_not_interpret_R2_as_percent_accuracy": true
+      },
+      "source_locations": [
+        "references/evidence/current/reconciled-primary-facts.json"
+      ],
+      "method": "independent semantic/source review plus exact recorded facts",
+      "new_run_A": null,
+      "new_run_B": null,
+      "pairwise_verdict": "NOT_EXECUTED"
+    },
+    {
+      "criterion": "four_analyses_existing_scope",
+      "expected": {
+        "MOPAC_conformers": 25,
+        "MOPAC_new_analysis": false,
+        "EPI_materials": 7,
+        "Visualizer_existing_intramolecular_measurements": [
+          {
+            "measurement_id": "D-01",
+            "structure_file": "inputs/ethyl-4-nitrobenzoate-mopac-pm7-conformers.sdf",
+            "conformer_index": "1",
+            "atoms_visualizer_names": "N10-H21",
+            "atom_ids": "10;21",
+            "measurement": "distance",
+            "value": "2.684",
+            "unit": "angstrom",
+            "visualizer_version": "Discovery Studio Visualizer 2025 25.1.0",
+            "method": "Visualizer Measure tool DistanceMonitor table",
+            "screen_evidence": "screenshots/route01-distance-measured.png;screenshots/route01-distance-monitor-table.png;screenshots/route01-single-conformer-final-visibility.png",
+            "interpretation_limit": "isolated MOPAC PM7 conformer; geometric proximity only; not a reaction complex or barrier"
+          },
+          {
+            "measurement_id": "A-01",
+            "structure_file": "inputs/ethyl-4-nitrobenzoate-mopac-pm7-conformers.sdf",
+            "conformer_index": "1",
+            "atoms_visualizer_names": "C8-C9-N10",
+            "atom_ids": "8;9;10",
+            "measurement": "angle",
+            "value": "119.102",
+            "unit": "degrees",
+            "visualizer_version": "Discovery Studio Visualizer 2025 25.1.0",
+            "method": "Visualizer Measure tool AngleMonitor table",
+            "screen_evidence": "screenshots/route01-angle-three-atoms-selected.png;screenshots/route01-angle-measured.png;screenshots/route01-angle-monitor-table.png",
+            "interpretation_limit": "isolated MOPAC PM7 conformer local nitro substituent geometry; not a transition-state angle"
+          },
+          {
+            "measurement_id": "D-02",
+            "structure_file": "inputs/ethyl-4-nitrobenzoate-mopac-pm7-conformers.sdf",
+            "conformer_index": "2",
+            "atoms_visualizer_names": "N10-H21",
+            "atom_ids": "10;21",
+            "measurement": "distance",
+            "value": "2.682",
+            "unit": "angstrom",
+            "visualizer_version": "Discovery Studio Visualizer 2025 25.1.0",
+            "method": "Visualizer Measure tool DistanceMonitor table",
+            "screen_evidence": "screenshots/route01-conformer2-only.png;screenshots/route01-conf2-distance-atoms-selected.png;screenshots/route01-conf2-distance-monitor.png",
+            "interpretation_limit": "isolated MOPAC PM7 conformer; geometric proximity only; not a reaction complex or barrier"
+          },
+          {
+            "measurement_id": "A-02",
+            "structure_file": "inputs/ethyl-4-nitrobenzoate-mopac-pm7-conformers.sdf",
+            "conformer_index": "2",
+            "atoms_visualizer_names": "C8-C9-N10",
+            "atom_ids": "8;9;10",
+            "measurement": "angle",
+            "value": "119.062",
+            "unit": "degrees",
+            "visualizer_version": "Discovery Studio Visualizer 2025 25.1.0",
+            "method": "Visualizer Measure tool AngleMonitor table",
+            "screen_evidence": "screenshots/route01-conformer2-only.png;screenshots/route01-conf2-angle-atoms-selected.png;screenshots/route01-conf2-angle-monitor.png",
+            "interpretation_limit": "isolated MOPAC PM7 conformer local nitro substituent geometry; not a transition-state angle"
+          }
+        ],
+        "Visualizer_new_intermolecular_measurements": 0,
+        "harness_criteria": 16,
+        "harness_runs_each": 1
+      },
+      "source_locations": [
+        "analyses/mopac",
+        "analyses/bonus/epi/properties.csv",
+        "analyses/visualizer/visualizer-measurements.csv",
+        "analyses/bonus/harness/rubric.csv"
+      ],
+      "method": "independent semantic/source review plus exact recorded facts",
+      "new_run_A": null,
+      "new_run_B": null,
+      "pairwise_verdict": "NOT_EXECUTED"
+    },
+    {
+      "criterion": "figures_and_captions",
+      "expected": [
+        {
+          "figure_id": "old-target",
+          "asset_path": "data/assets/target.png",
+          "sha256": "257f09a109f1e38da95989f42a595f2362a5adb7628c243374e0a3cef439efaa"
+        },
+        {
+          "figure_id": "SCI-ROUTES",
+          "asset_path": "data/assets/route_overview_draft.png",
+          "sha256": "7100bf82d7b03c341933e90036f065159b5ec33aa1415411b8dbc2279113e711"
+        },
+        {
+          "figure_id": "DETAIL-route-01-step-01",
+          "asset_path": "data/assets/route-01-step-01-ko.png",
+          "sha256": "9c11e8ea081456805936dce833733aed2557a95c9d2ab7dd2276aa184aeafffd"
+        },
+        {
+          "figure_id": "DETAIL-route-02-step-01",
+          "asset_path": "data/assets/route-02-step-01-ko.png",
+          "sha256": "7202872646da0d4462151d7b3936163b1b80f1783292519d4bad8f6a33c5056d"
+        },
+        {
+          "figure_id": "DETAIL-route-05-step-02",
+          "asset_path": "data/assets/route-05-step-02-ko.png",
+          "sha256": "13d862b0fc79b943900e9a89f51f885925debf6cd906d855ea85585de549096b"
+        },
+        {
+          "figure_id": "SCI-EPI",
+          "asset_path": "data/assets/epi_properties_draft.png",
+          "sha256": "383fc1fbbd544a875971e45d42c17d87c73276c30378a1159bd5f9b50bcc304f"
+        },
+        {
+          "figure_id": "SCI-MOPAC",
+          "asset_path": "data/assets/mopac_conformers_draft.png",
+          "sha256": "01ce8394e80fe42e60cb7ca16bb95ed7a35f7ad0f16ce63dd17274f10fd43596"
+        },
+        {
+          "figure_id": "home-19_paba_ball_and_stick",
+          "asset_path": "data/assets/19_paba_ball_and_stick.png",
+          "sha256": "ff8a95b2ef5a08595b8752ea630367c75b85fec48cb3e2be7b737ca822a5f6ab"
+        },
+        {
+          "figure_id": "home-13_ethanol_ball_and_stick",
+          "asset_path": "data/assets/13_ethanol_ball_and_stick.png",
+          "sha256": "e2257ba9989699f1c79182934e8fd5375fb24cf197b421cfd4ce2c7e7725fd3f"
+        },
+        {
+          "figure_id": "RESTORE-distance",
+          "asset_path": "data/assets/visualizer-route01-conf1-distance.png",
+          "sha256": "fd36fc545ced9284d5392daed5625e7ddf493e5f9ba91f4be5b006e862a3b44f"
+        },
+        {
+          "figure_id": "RESTORE-angle",
+          "asset_path": "data/assets/visualizer-route01-conf1-angle.png",
+          "sha256": "237d787fa970f2be7cbe3532b996dc91d6294473cf9b7ffb5986a323e7c315c1"
+        },
+        {
+          "figure_id": "RESTORE-paba-edge",
+          "asset_path": "data/assets/visualizer-route05-paba-edge.png",
+          "sha256": "0a8e95cd3184f97c14ca402f78377e3a04084f1dd6717c40265402d320af4e1b"
+        },
+        {
+          "figure_id": "RESTORE-supply",
+          "asset_path": "data/assets/route-05-step-01-ko.png",
+          "sha256": "594c149c4f3f3b31c173181e9e4a1d70d8b5cafd04a077100ce7529fe2e8b0f7"
+        }
+      ],
+      "source_locations": [
+        "authoring/writer/data/figure-manifest.json"
+      ],
+      "method": "All13 fixed images exactly once; captions newly Solar-authored in fresh generation and independently source-checked; camera view is not a new conformer.",
+      "new_run_A": null,
+      "new_run_B": null,
+      "pairwise_verdict": "NOT_EXECUTED"
+    },
+    {
+      "criterion": "citations_and_references",
+      "expected": {
+        "required_existing_references": 29,
+        "number_map": {
+          "1": "1",
+          "18": "2",
+          "19": "3",
+          "2": "4",
+          "D1": "5",
+          "3": "6",
+          "4": "7",
+          "5": "8",
+          "6": "9",
+          "7": "10",
+          "16": "11",
+          "D11": "12",
+          "D16": "13",
+          "D13": "14",
+          "D12": "15",
+          "D14": "16",
+          "8": "17",
+          "21": "18",
+          "B_H": "19",
+          "22": "20",
+          "17": "21",
+          "D6": "22",
+          "B_E": "23",
+          "D5": "24",
+          "D7": "25",
+          "B_V": "26",
+          "D8": "27",
+          "P_STYLE": "28",
+          "PHARM": "29"
+        },
+        "support_must_match_each_claim": true
+      },
+      "source_locations": [
+        "authoring/writer/data/citation-registry.json",
+        "report/records/source-index.md"
+      ],
+      "method": "independent semantic/source review plus exact recorded facts",
+      "new_run_A": null,
+      "new_run_B": null,
+      "pairwise_verdict": "NOT_EXECUTED"
+    },
+    {
+      "criterion": "conclusion_direction",
+      "expected": {
+        "conditional_priority": "route-01 direct reduction based on corresponding experimental literature",
+        "ranking_from_yield_prediction_alone": "not allowed",
+        "route02": "N-deacetylation with preserved ethyl ester in structure; experimental selectivity unvalidated",
+        "route05": "documented final esterification procedure distinct from unvalidated supply branch"
+      },
+      "source_locations": [
+        "authoring/writer/data/evidence-units.json",
+        "report/records/source-index.md"
+      ],
+      "method": "independent semantic/source review plus exact recorded facts",
+      "new_run_A": null,
+      "new_run_B": null,
+      "pairwise_verdict": "NOT_EXECUTED"
+    },
+    {
+      "criterion": "required_content_and_readability",
+      "expected": {
+        "selection_reason": true,
+        "route_conditions_yields": true,
+        "model_performance_failures": true,
+        "four_analyses_and_limits": true,
+        "synthetic_conclusion": true,
+        "Korean_centered": true,
+        "all_pages_visual_review": true,
+        "forced20pages": false
+      },
+      "source_locations": [
+        "authoring/writer/config.json",
+        "authoring/design/design-spec.json"
+      ],
+      "method": "independent semantic/source review plus exact recorded facts",
+      "new_run_A": null,
+      "new_run_B": null,
+      "pairwise_verdict": "NOT_EXECUTED"
+    }
+  ],
+  "existing_baseline_review_reused": true,
+  "new_independent_generations_verified": 0,
+  "may_claim_repeated_reproduction_passed": false
+}

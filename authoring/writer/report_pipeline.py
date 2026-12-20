@@ -6,6 +6,7 @@ from decimal import Decimal as D
 from datetime import datetime,timezone
 from collections import Counter
 import argparse,csv,hashlib,io,json,re,os,sys,urllib.request,urllib.error,html,shutil
+from fact_contract import Contract, VERSION as CONTRACT_VERSION
 
 HERE=Path(__file__).resolve().parent
 def load(p):return json.loads(Path(p).read_text(encoding='utf-8-sig'))
@@ -42,6 +43,10 @@ def make_tables(units):
  tables.append(table_record('T_YIELDS','S02',list(yields[0]),yields,['D1','D16'],yd))
  c=d['checkpoint_eval'];n=d['normalization']
  stats=[{'field':k,'value':v} for k,v in {'checkpoint':c['checkpoint'],'R2':c['stored_eval_results']['r2'],'eval_loss':c['stored_eval_results']['eval_loss'],'train_rows':c['public_table_counts']['train'],'test_rows':c['public_table_counts']['test'],'normalization_mean':n['training_yield_mean'],'normalization_std':n['training_yield_std'],'saved_epochs':c['saved_checkpoint_args']['num_train_epochs'],'current_default_epochs':c['current_training_defaults']['num_train_epochs']}.items()]
+ # Named source fields: no positional inference between settings and metrics.
+ for scope in ['saved_checkpoint_args','current_training_defaults']:
+  for key in ['max_seq_length','num_train_epochs','evaluate_during_training','train_batch_size','eval_batch_size','learning_rate','manual_seed']:
+   if key in c[scope]:stats.append({'field':scope+'.'+key,'value':c[scope][key]})
  tables.append(table_record('T_MODEL','S02',['field','value'],stats,['8','21','D16']))
  tables.append(table_record('T_REVIEW','S02',['route_id','step_id','support','limitations','correctness_verdict'],d['yield_review_steps'],['D16']))
  timeline=[{'object':'historical_execution','date':'2026-10-31','recorded_status':d['routes_and_steps']['steps'][0]['yield_record']['applicability']},
@@ -60,7 +65,11 @@ def make_tables(units):
   tables.append(table_record(tid,'S04',cols,d[key],cites))
  hr=[]
  for r in d['additional_run_metadata']['harness']:
-  hr.append({'run':r['run'],**r['settings'],'system_bytes':r['message_bytes_by_role']['system'],'user_bytes':r['message_bytes_by_role']['user'],'roles':','.join(r['message_role_sequence']),'containers':','.join(r['content_container_types']),'assistant_bytes':r['assistant_message_bytes'],'tools_key_present':r['tools_key_present']})
+  hr.append({'run':r['run'],**r['settings'],'system_bytes':r['message_bytes_by_role']['system'],'user_bytes':r['message_bytes_by_role']['user'],'roles':','.join(r['message_role_sequence']),'containers':','.join(r['content_container_types']),'request_assistant_context_bytes':r['assistant_message_bytes'],'tools_key_present':r['tools_key_present']})
+ for row,tag in zip(hr,['opencode','pi']):
+  raw=load(HERE/f'data/review-only/bonus/sources/H_{tag}_response.raw.json/response.raw.json')
+  content=raw['choices'][0]['message']['content']
+  row['response_content_UTF8_bytes_public_snapshot']=len(content.encode('utf-8'))
  tables.append(table_record('T_HARNESS','S05',list(hr[0]),hr,['D8']))
  return {t['id']:t for t in tables}
 
@@ -69,13 +78,19 @@ def context_data(config):
  for relative,expected in load(HERE/'data/bonus-lock.json').items():
   if digest(HERE/relative)!=expected:raise ValueError('Bonus source snapshot changed: '+relative)
  tables=make_tables(units)
+ target=units['target']['data']
+ target_rows=[{'필드':field,'입력값':target[key]} for field,key in [('물질명','name_ko'),('영문명','name'),('분자식','formula'),('SMILES','smiles'),('PubChem CID','pubchem_cid')]]
+ tables['T_TARGET']=table_record('T_TARGET','S06',['필드','입력값'],target_rows,['1'])
  comparisons=[]
  for route in units['routes_and_steps']['data']['all_routes']:
   if route['route_id'] not in ['route-01','route-02','route-05']:continue
   steps=[s for s in units['routes_and_steps']['data']['steps'] if s['route_id']==route['route_id']]
   comparisons.append({'경로':route['route_id'],'단계 수':route['step_count'],'모델 상태 점수':format(route['scores']['state score'],'.5f'),'단계 수율 예측 %':' / '.join(format(s['yield_record']['yield_percent'],'.2f') for s in steps),'근거 수준':'구조 입력 예측·실험 미검증'})
  tables['T_ROUTES']=table_record('T_ROUTES','S01',list(comparisons[0]),comparisons,['D1','D16'])
- phase=units['bonus_epi']['data']['conditions-and-phase']
+ # Display-only overlay: preserve historical CSV and take the already approved
+ # pressure field from the primary-source extraction. Do not combine experiments.
+ phase=[dict(row) for row in units['bonus_epi']['data']['conditions-and-phase']]
+ phase[0]['압력']=units['primary_literature']['data'][0]['pressure']
  tables['T_PHASE']=table_record('T_PHASE','S04',list(phase[0]),phase,['B_E','18','19','22'])
  rubric=units['bonus_harness']['data']['rubric']
  tables['T_HARNESS_SCORE']=table_record('T_HARNESS_SCORE','S05',list(rubric[0]),rubric,['B_H'])
@@ -84,15 +99,32 @@ def context_data(config):
  tables['T_EPI']['markdown']=markdown_table(list(epi[0]),epi)
  counts=units['bonus_harness']['data']['counts']['counts']
  score=[{'하네스':h,**v} for h,v in counts.items()]
- tables['T_HARNESS_SCORE']['markdown']=markdown_table(list(score[0]),score)
- tables['T_HARNESS_SCORE']['body_row_count']=2
+ tables['T_HARNESS_COUNTS']=table_record('T_HARNESS_COUNTS','S05',list(score[0]),score,['B_H'])
+ styles=[{'하네스':x['name'],'문체·구성':x['method']} for x in units['harness_style']['data']]
+ tables['T_HARNESS_STYLE']=table_record('T_HARNESS_STYLE','S05',list(styles[0]),styles,['P_STYLE'])
+ executions=[{'모델':x['model'],'역할':x['role'],'실제 상태':x['execution_status']} for x in units['model_execution_status']['data']]
+ tables['T_EXECUTION']=table_record('T_EXECUTION','S06',list(executions[0]),executions,['D1','2','3','4','5','6','7'])
+ # Reproduction requirement: show all16 criteria, not only aggregate counts.
+ columns=['평가 항목','OpenCode','Pi']
+ display=[{'평가 항목':row['동일 판정 기준'],'OpenCode':row['OpenCode'],'Pi':row['Pi']} for row in rubric]
+ tables['T_HARNESS_SCORE']['markdown']=markdown_table(columns,display)
+ tables['T_HARNESS_SCORE']['body_row_count']=len(display)
  hr=[]
  for row in tables['T_HARNESS']['rows']:
-  hr.append({'실행':row['run'],'시스템/사용자 B':str(row['system_bytes'])+'/'+str(row['user_bytes']),'역할':row['roles'],'assistant B':row['assistant_bytes']})
+  hr.append({'실행':row['run'],'메시지 역할':row['roles'],'내용 컨테이너':row['containers']})
  tables['T_HARNESS']['markdown']=markdown_table(list(hr[0]),hr)
  selected=units['mopac_selected']['data']
  # Keep all25 values in raw CSV; selected records are already represented in the graph.
  tables['T_MOPAC']['markdown']=markdown_table(tables['T_MOPAC']['columns'],[r for r in tables['T_MOPAC']['rows'] if float(r['relative_heat_kcal_mol'])==0])
+ # Detailed checkpoint paths and full precision stay in lossless source CSV/JSON.
+ stat_labels={'R2':'결정계수(R²)','eval_loss':'평가 손실','train_rows':'공개 표 학습 행 수','test_rows':'공개 표 시험 행 수','normalization_mean':'학습 수율 평균(분율)','normalization_std':'학습 수율 표준편차(분율)','saved_epochs':'저장 학습 에폭','current_default_epochs':'공식 코드 기본 에폭'}
+ stat_display=[]
+ for row in tables['T_MODEL']['rows']:
+  if row['field']=='checkpoint':continue
+  value=row['value']
+  if row['field'] in ['R2','eval_loss','normalization_mean','normalization_std']:value=f"{float(value):.{3 if row['field']=='R2' else 4}f}"
+  stat_display.append({'항목':stat_labels.get(row['field'],row['field']),'값':value})
+ tables['T_MODEL']['markdown']=markdown_table(['항목','값'],stat_display)
  headers={'route_id':'경로','step_id':'단계','rank':'후보 순위','sequence_score':'순서 생성 점수','smiles':'구조 SMILES','rdkit_formula':'분자식','identity':'물질 식별','pubchem_cid':'PubChem CID','raw_value':'원시 출력','yield_percent':'예측 수율 %','input_tokens':'입력 토큰','max_input_tokens':'입력 한도','input_truncated':'입력 잘림','conditions_in_input':'조건 입력 여부','field':'필드','value':'값','support':'지지 근거','limitations':'한계','correctness_verdict':'정확도 판단','object':'검토 대상','date':'날짜','recorded_status':'기록 상태','record':'문헌','substrate':'기질','catalyst':'촉매','solvent':'용매','temperature':'온도','time':'시간','yield':'수율','yield_basis':'수율 정의','species_id':'물질','conformer_index':'배좌','energy_quantity':'물리량','raw_heat_kcal_mol':'생성열 kcal/mol','relative_heat_kcal_mol':'동일물질 상대값','energy_unit':'단위','comparison_eligible':'비교 범위','measurement_id':'측정ID','atoms_visualizer_names':'원자','measurement':'측정 종류','unit':'단위'}
  for t in tables.values():
   lines=t['markdown'].splitlines();cells=lines[0].strip('| ').split(' | ');lines[0]='| '+' | '.join(headers.get(x,x) for x in cells)+' |';t['markdown']='\n'.join(lines)
@@ -100,17 +132,17 @@ def context_data(config):
  return units,registry,figures,tables
 def writer_projection(value):
  """Keep scientific values/locations; move local paths/hashes/extraction logs to audit data."""
- excluded={'original_path','source_file','raw_file','input_file','out','raw_heat_line','heat_line','source_pointer','screen_evidence','structure_file','template_hash','system_sha256','user_sha256','evidence_ids','source_locations'}
- if isinstance(value,dict):return {k:writer_projection(v) for k,v in value.items() if k not in excluded and (not k.endswith('sha256') or k=='historical_skill_sha256')}
+ excluded={'original_path','source_file','raw_file','input_file','out','raw_heat_line','heat_line','source_pointer','screen_evidence','structure_file','template_hash','system_sha256','user_sha256','evidence_ids','source_locations','selected_by'}
+ if isinstance(value,dict):return {k:writer_projection(v) for k,v in value.items() if k not in excluded and not k.endswith('sha256')}
  if isinstance(value,list):return [writer_projection(v) for v in value]
  return value
 def bundle_hash():
- paths=[HERE/'config.json',HERE/'skill/SKILL.md',HERE/'report_pipeline.py']+sorted((HERE/'data').rglob('*'))
+ paths=[HERE/'config.json',HERE/'skill/SKILL.md',HERE/'report_pipeline.py',HERE/'fact_contract.py']+sorted((HERE/'data').rglob('*'))
  return hashlib.sha256(dumps({str(p.relative_to(HERE)):digest(p) for p in paths if p.is_file()}).encode()).hexdigest()
 def latest_cumulative(config,out=None):
  repo=(HERE/config['repository_relative']).resolve()
  candidates=[load(HERE/'data/ledger-baseline.json')['project_cumulative_conservative_USD']]
- ledger_paths=list((repo/'reports').glob('**/cumulative-ledger-after.json'))+list(HERE.parent.glob('**/cumulative-ledger-after.json'))
+ ledger_paths=list((repo/'reports').glob('**/cumulative-ledger-after.json'))+list((repo/'runs').glob('**/cumulative-ledger-after.json'))+list(HERE.parent.glob('**/cumulative-ledger-after.json'))
  for p in ledger_paths:
   try:
    d=load(p)
@@ -126,7 +158,10 @@ def prepare(out,config):
  out=Path(out)
  if out.exists():raise FileExistsError('Choose a fresh output folder; existing run is preserved')
  units,registry,figures,tables=context_data(config);system=(HERE/'skill/SKILL.md').read_text(encoding='utf-8')
+ contract=Contract(config,units,registry,figures,tables)
  out.mkdir(parents=True);save(out/'bundle.json',{'bundle_SHA256':bundle_hash(),'mode':'OFFLINE_PREPARATION','Solar_calls':0})
+ save(out/'fact-registry.json',{'version':CONTRACT_VERSION,'facts':contract.facts,'aliases':contract.aliases})
+ save(out/'layout-plan.json',{s['id']:s['layout_plan'] for s in config['sections']})
  source_index=[]
  for key,entry in registry.items():
   source_index+=['<a id="ref-'+key+'"></a>','## '+key,entry['title']]
@@ -152,17 +187,28 @@ def prepare(out,config):
    key=config['table_source_units'].get(tid)
    if key:data.pop(key,None)
   fixed={tid:{k:tables[tid][k] for k in ['id','CSV','csv_SHA256','body_row_count','cites']} for tid in section['tables']}
-  user={'section_contract':section,'evidence_data':data,'fixed_tables':fixed,
+  # Positions are a code-only contract, not model output responsibilities.
+  model_contract={k:v for k,v in section.items() if k not in ['layout_plan','format']}
+  # Exact source identifiers are source links, not model-authored reference numbers.
+  # Their claim-level adequacy is still a mandatory independent review.
+  model_contract['citation_rule']='Use only [cite: ID] from allowed_citations and only for supported claims. Do not use a fact tag for a source ID.'
+  model_contract['format']={'protocol':'json-section-v1','output_schema':{'items':{x['id']:'Solar-written prose with exact fact/cite refs' for x in section['items']},'captions':{fid:'Solar-written caption text only' for fid in section['figures']}},'rule':'Return one JSON object only. Code adds fragment/item/caption boundaries; no control markers or tables in values.'}
+  user={'section_contract':model_contract,'evidence_data':data,'fixed_tables':fixed,
         'allowed_citations':{k:{field:registry[k][field] for field in ['title','url','supports'] if field in registry[k]} for k in section['allowed_citations']},
         'owned_figures':[f for f in figures if f['figure_id'] in section['figures']],
         'figure_pixels_sent':False,'data_keys_are_not_citations':True,
         'no_prior_manuscripts_or_Solar_sentences':True}
+  user['fact_contract']={'version':CONTRACT_VERSION,'syntax':'[fact: short_alias] only; use aliases from this request',
+       'aliases':contract.request_catalog(section),'source_scope':section['source_units']+['target'],
+       'rules':'Write scientific interpretation. Code supplies exact numerical facts, settings, scores and structures in fixed tables. Do not repeat numerical table rows in prose. Use only listed short aliases when a name/value is essential. Never invent pointers, literals, placement markers or extra units. Captions describe only documented observations.'}
+  user['fixed_tables']={tid:{**v,'placement':'automatic; do not emit a table marker','fact_source':'code-owned factual table; do not refer to row numbers in output'} for tid,v in fixed.items()}
+  user['global_target']={key:units['target']['data'][key] for key in ['name','name_ko','formula','smiles','pubchem_cid']}
   req={'model':config['model'],'messages':[{'role':'system','content':system},{'role':'user','content':json.dumps(user,ensure_ascii=False,separators=(',',':'))}],
        'temperature':0,'reasoning_effort':'none','max_tokens':section['max_output_tokens'],'n':1,'stream':False}
   save(out/f'requests/{section["id"]}.json',req)
   c=cost_upper(req,config);c.update(section_id=section['id'],request_SHA256=digest(out/f'requests/{section["id"]}.json'));costs.append(c)
  total=sum((D(str(c['upper_USD_VAT'])) for c in costs),D(0));cum=latest_cumulative(config)
- report={'per_section':costs,'all_six_upper_USD_VAT':float(total),'price_basis':config['price'],'project_cumulative_USD':float(cum),'project_cap_USD':1.5,'project_remaining_USD':float(D('1.5')-cum),'fits_project_cap':cum+total<=D('1.5'),'all_contexts_fit_512000':all(c['context_proxy']<=512000 for c in costs),'automatic_retries':0,'actual_calls':0,'approval_for_calls':False,'scope':'prepared bytes +2048 framing proxy; actual tokenizer/server not measured'}
+ report={'per_section':costs,'all_six_upper_USD_VAT':float(total),'price_basis':config['price'],'project_cumulative_USD':float(cum),'project_cap_USD':config['project_cap_USD'],'project_remaining_USD':float(D(str(config['project_cap_USD']))-cum),'fits_project_cap':cum+total<=D(str(config['project_cap_USD'])),'all_contexts_fit_512000':all(c['context_proxy']<=512000 for c in costs),'automatic_retries':0,'actual_calls':0,'approval_for_calls':False,'scope':'prepared bytes +2048 framing proxy; actual tokenizer/server not measured'}
  save(out/'cost-and-limits.json',report);save(out/'table-manifest.json',{k:{f:v for f,v in t.items() if f not in ['CSV','markdown','rows']} for k,t in tables.items()})
  return report
 
@@ -171,88 +217,38 @@ def span(text,tag):
  matches=list(re.finditer(pat,text,re.S))
  if len(matches)!=1:raise ValueError('Expected one fragment '+tag)
  return matches[0].group(1).strip(),matches[0].span()
+def decode_section_output(section,text):
+ if not text.lstrip().startswith('{'):return text
+ def unique(pairs):
+  result={}
+  for key,value in pairs:
+   if key in result:raise ValueError('DUPLICATE_JSON_KEY: '+key)
+   result[key]=value
+  return result
+ data=json.loads(text,object_pairs_hook=unique)
+ if set(data)!={'items','captions'} or not isinstance(data['items'],dict) or not isinstance(data['captions'],dict):raise ValueError('SECTION_JSON_SCHEMA')
+ if set(data['items'])!={x['id'] for x in section['items']} or set(data['captions'])!=set(section['figures']):raise ValueError('SECTION_JSON_IDS')
+ for value in list(data['items'].values())+list(data['captions'].values()):
+  if not isinstance(value,str) or re.search(r'\[\[|\[(?:/?caption|figure|table):?',value):raise ValueError('SECTION_JSON_NESTED_CONTROL')
+ fragments=[]
+ for i,tag in enumerate(section['fragments']):
+  ids=section.get('fragment_item_ownership',{}).get(tag,[x['id'] for x in section['items']])
+  parts=['[[item:'+key+']]\n'+data['items'][key]+'\n[[/item]]' for key in ids]
+  if i==0:parts+=['[caption:'+key+']\n'+data['captions'][key]+'\n[/caption]' for key in section['figures']]
+  fragments.append('[[BEGIN:'+tag+']]\n'+'\n\n'.join(parts)+'\n[[END:'+tag+']]')
+ return '\n\n'.join(fragments)
+
 def validate(section,text,config,units,registry,figures,tables):
- errors=[];warnings=[];fragments={};allspans=[]
- for tag in section['fragments']:
-  try:body,s=span(text,tag);fragments[tag]=body;allspans.append(s)
-  except ValueError as e:errors.append(str(e))
- outside=text
- for a,b in sorted(allspans,reverse=True):outside=outside[:a]+outside[b:]
- if outside.strip():errors.append('Output outside owned fragments')
- if errors:return {'structural_pass':False,'errors':errors,'semantic_status':'NOT_REVIEWED','fragments':fragments}
- body='\n\n'.join(fragments.values());visible=clean(body)
- found=re.findall(r'^\[\[item:([^\]\n]+)\]\]\s*$',visible,re.M)
- expected=[x['id'] for x in section['items']]
- if Counter(found)!=Counter(expected):errors.append('Missing, duplicate or foreign required item IDs')
- for tag,owned_items in section.get('fragment_item_ownership',{}).items():
-  actual=re.findall(r'^\[\[item:([^\]\n]+)\]\]\s*$',clean(fragments.get(tag,'')),re.M)
-  if Counter(actual)!=Counter(owned_items):errors.append('Item in wrong fragment '+tag)
- for item in section['items']:
-  matches=list(re.finditer(r'^\[\[item:'+re.escape(item['id'])+r'\]\]\s*\n(.*?)^\[\[/item\]\]\s*$',visible,re.M|re.S))
-  if len(matches)!=1:errors.append('Malformed item '+item['id']);continue
-  prose=matches[0][1]
-  if any('[cite: '+c+']' not in prose and '[cite:'+c+']' not in prose for c in item.get('required_cites',[])):errors.append('Missing item-specific citation '+item['id'])
-  prose=re.sub(r'\[(?:cite|figure|table):[^\]]+\]','',prose);prose=re.sub(r'^캡션:.*$','',prose,flags=re.M)
-  if len(re.sub(r'[\W\d_]','',prose))<20:errors.append('No explanatory body in '+item['id'])
- cites=re.findall(r'\[cite:\s*([^\]\n]+)\]',visible)
- if set(cites)-set(section['allowed_citations']):errors.append('Unknown/foreign citation ID')
- # Source keys and bare citation numbers are forbidden; chemical structures stay in inline code.
- no_code=re.sub(r'`[^`\n]+`','',visible)
- for m in re.finditer(r'\[([^\]\n]+)\]',no_code):
-  val=m[1]
-  if val in units or re.fullmatch(r'D\d+|\d+(?:,\s*\d+)*',val):errors.append('Bare or internal-data citation: '+val)
- if re.search(r'^#{1,6}\s*참고문헌',visible,re.M):errors.append('Model must not rewrite canonical bibliography')
- tableids=re.findall(r'^\[table:\s*([^\]\n]+)\]\s*$',visible,re.M)
- if Counter(tableids)!=Counter(section['tables']):errors.append('Missing, duplicate or foreign immutable table markers')
- if re.search(r'^\s*\|',visible,re.M):errors.append('Model rewrote a code-owned table')
- if re.search(r'!\[|^\[(?:그림|Figure)\s*\d',visible,re.M):errors.append('Unsupported figure format')
- figureids=re.findall(r'^\[figure:\s*([^\]\n]+)\]\s*$',visible,re.M)
- if Counter(figureids)!=Counter(section['figures']):errors.append('Missing, duplicate or foreign figure IDs')
- for fid in figureids:
-  if not re.search(r'^\[figure:\s*'+re.escape(fid)+r'\]\s*\n\s*캡션:\s*[^\n]+',visible,re.M):errors.append('Missing Solar caption '+fid)
- for f in figures:
-  if f['figure_id'] in section['figures'] and digest(HERE/f['asset_path'])!=f['sha256']:errors.append('Asset hash mismatch '+f['figure_id'])
- # These are review flags, not word-matching scientific decisions.
- if re.search(r'잘렸|절단되었|truncated\s*[:=]\s*true',visible,re.I):warnings.append('Review actual truncation assertion against four false records; wording/negation requires semantic review')
- if section['id']=='S01' and re.search(r'reagent1[^\n]{0,100}FB\(F\)F',visible):warnings.append('Review BF3 slot against reagent2; do not auto-rewrite')
- return {'structural_pass':not errors,'errors':sorted(set(errors)),'review_flags':warnings,'semantic_status':'PENDING_INDEPENDENT_REVIEW','fragments':fragments,'cited_IDs':sorted(set(cites))}
+ contract=Contract(config,units,registry,figures,tables)
+ try:canonical=decode_section_output(section,text)
+ except (ValueError,TypeError) as error:
+  result=contract.validate(section,'');result['errors'].append('SECTION_PROTOCOL: '+str(error));result['structural_pass']=False
+ else:result=contract.validate(section,canonical)
+ result['protocol_raw_text_SHA256']=hashlib.sha256(text.encode()).hexdigest()
+ return result
 
 def assemble(results,config,units,registry,figures,tables):
- if set(results)!=set(s['id'] for s in config['sections']):raise ValueError('Missing section results')
- for sid,result in results.items():
-  if not result['structural_pass']:raise ValueError('Structural failure '+sid)
- fragments={};seen=Counter();seen_tables=Counter();paragraphs={};dup=[]
- for sid,result in results.items():
-  for tag,body in result['fragments'].items():
-   if tag in fragments:raise ValueError('Duplicate owned fragment '+tag)
-   fragments[tag]=body
-   seen.update(re.findall(r'^\[figure:\s*([^\]\n]+)\]\s*$',body,re.M));seen_tables.update(re.findall(r'^\[table:\s*([^\]\n]+)\]\s*$',body,re.M))
-   # Only prose paragraphs; repeated essential captions are checked via asset ownership.
-   for para in clean(body).split('\n\n'):
-    if para.startswith(('[','캡션:','#')):continue
-    normalized=re.sub(r'\s+','',para)
-    if len(normalized)>=50:
-     if normalized in paragraphs and paragraphs[normalized]!=sid:dup.append([paragraphs[normalized],sid,para[:100]])
-     paragraphs[normalized]=sid
- if dup:raise ValueError('Duplicate prose across sections: '+dumps(dup))
- if seen!=Counter(f['figure_id'] for f in figures):raise ValueError('Global figure ownership mismatch')
- if seen_tables!=Counter(tables.keys()):raise ValueError('Global table ownership mismatch')
- output='\n\n'.join(fragments[tag] for tag in config['assembly_order'])
- output=re.sub(r'^\[\[item:[^\]\n]+\]\]\s*\n|^\[\[/item\]\]\s*$', '',output,flags=re.M)
- allcites=set(re.findall(r'\[cite:\s*([^\]]+)\]',output))
- def insert_table(m):
-  t=tables[m[1]];allcites.update(t['cites']);return t['markdown']+'\n\n'+' '.join('[cite: '+c+']' for c in t['cites'])+'\n\n'
- output=re.sub(r'^\[table:\s*([^\]]+)\]\s*$',insert_table,output,flags=re.M)
- assets={f['figure_id']:f for f in figures}
- def insert_figure(m):
-  f=assets[m[1]]
-  return '!['+f['figure_id']+']('+f['asset_path']+')\n\n'+m[2]
- output=re.sub(r'^\[figure:\s*([^\]\n]+)\]\s*\n\s*캡션:\s*([^\n]+)',insert_figure,output,flags=re.M)
- output=re.sub(r'\[cite:\s*([^\]]+)\]',lambda m:'['+m[1]+'](#ref-'+m[1]+')',output)
- output+='\n\n## 참고문헌\n\n'
- for key in sorted(allcites,key=lambda k:(not k.isdigit(),int(k) if k.isdigit() else k)):
-  r=registry[key];output+='<a id="ref-'+key+'"></a>\n\n- ['+key+'] '+r['title']+('. '+r['url'] if r.get('url','').startswith('http') else '')+' [근거 대응](provenance/source-index.md#ref-'+key+')\n\n'
- return output,{'figures':dict(seen),'tables':dict(seen_tables),'duplicate_prose':dup,'fragments':list(fragments),'scientific_prose_rewritten':False,'semantic_status':'PENDING_INDEPENDENT_REVIEW'}
+ return Contract(config,units,registry,figures,tables).assemble(results)
 
 def audit_run(out,config):
  if load(Path(out)/'bundle.json')['bundle_SHA256']!=bundle_hash():raise ValueError('Bundle changed since request preparation')
@@ -277,9 +273,10 @@ def execute(out,config,approval):
  out=Path(out);auth=load(approval);cost=load(out/'cost-and-limits.json')
  if auth.get('approved') is not True or auth.get('bundle_SHA256')!=bundle_hash():raise PermissionError('Approval must match this exact bundle')
  if auth.get('max_calls')!=6 or auth.get('free_credit_only') is not True or auth.get('automatic_retries')!=0:raise PermissionError('Approval scope mismatch')
- if D(str(auth.get('project_cap_USD',0)))!=D('1.50'):raise PermissionError('Project cap mismatch')
+ if D(str(auth.get('project_cap_USD',0)))!=D(str(config['project_cap_USD'])):raise PermissionError('Project cap mismatch')
  workcap=D(str(auth['work_cap_USD_VAT']));total=D(str(cost['all_six_upper_USD_VAT']))
- if total>workcap or latest_cumulative(config)+total>D('1.50'):raise ValueError('Insufficient work/project budget')
+ if auth.get('combined_trial_cap_USD_VAT') is not None and D(str(auth.get('prior_trial_cost_USD_VAT',0)))+total>D(str(auth['combined_trial_cap_USD_VAT'])):raise ValueError('Combined trial cap insufficient')
+ if total>workcap or latest_cumulative(config)+total>D(str(config['project_cap_USD'])):raise ValueError('Insufficient work/project budget')
  expires=datetime.fromisoformat(auth['free_credit_expiry_UTC'].replace('Z','+00:00'))
  if datetime.now(timezone.utc)>=expires or D(str(auth['free_credit_conservative_available_USD']))<total:raise ValueError('Free credits insufficient/expired')
  if auth.get('official_free_first_rule_confirmed') is not True:raise PermissionError('Credit-only basis missing')
@@ -288,11 +285,12 @@ def execute(out,config,approval):
  global_claim=HERE/'approval-claims'/f'{digest(approval)}.claim';global_claim.parent.mkdir(exist_ok=True)
  with global_claim.open('x') as f:f.write(datetime.now(timezone.utc).isoformat())
  units,registry,figures,tables=context_data(config);used=D(0);base=latest_cumulative(config)
+ failed_sections=[]
  for call_number,(section,c) in enumerate(zip(config['sections'],cost['per_section']),1):
   sid=section['id'];requestfile=out/'requests'/f'{sid}.json'
   if digest(requestfile)!=c['request_SHA256']:raise ValueError('Request bytes changed')
   remaining=sum((D(str(x['upper_USD_VAT'])) for x in cost['per_section'] if x['section_id']>=sid),D(0))
-  if used+remaining>workcap or latest_cumulative(config)+remaining>D('1.50'):raise ValueError('Budget changed; stopped before POST')
+  if used+remaining>workcap or latest_cumulative(config)+remaining>D(str(config['project_cap_USD'])):raise ValueError('Budget changed; stopped before POST')
   claim=out/'attempts'/f'{sid}.claim';claim.parent.mkdir(exist_ok=True)
   with claim.open('x') as f:f.write(datetime.now(timezone.utc).isoformat())
   raw=b'';http=None;error=None
@@ -307,12 +305,18 @@ def execute(out,config,approval):
   usage=r.get('usage',{});it,ot=usage.get('prompt_tokens'),usage.get('completion_tokens');priced=None
   if isinstance(it,int) and isinstance(ot,int) and it>=0 and 0<=ot<=section['max_output_tokens']:priced=(D(it)*D(str(config['price']['input_per_M']))+D(ot)*D(str(config['price']['output_per_M'])))*D('1.10')/D(1000000)
   charge=priced if priced is not None else D(str(c['upper_USD_VAT']));used+=charge
-  save(out/'execution/cumulative-ledger-after.json',{'prior_project_USD':float(base),'work_accounted_USD_VAT':float(used),'project_cumulative_conservative_USD':float(base+used),'project_cap_USD':1.5,'remaining_reserved_USD_VAT':float(max(D(0),remaining-D(str(c['upper_USD_VAT'])))),'status':'RUNNING_OR_PENDING_REVIEW','actual_Console_debit':None,'calls':call_number,'retries':0,'Paid_with_credits':None,'Postpaid':None})
+  save(out/'execution/cumulative-ledger-after.json',{'prior_project_USD':float(base),'work_accounted_USD_VAT':float(used),'project_cumulative_conservative_USD':float(base+used),'project_cap_USD':config['project_cap_USD'],'remaining_reserved_USD_VAT':float(max(D(0),remaining-D(str(c['upper_USD_VAT'])))),'status':'RUNNING_OR_PENDING_REVIEW','actual_Console_debit':None,'calls':call_number,'retries':0,'Paid_with_credits':None,'Postpaid':None})
   save(out/'bundle.json',{'bundle_SHA256':bundle_hash(),'mode':'ACTUAL_SCOPED_CALL_RUN','Solar_calls':call_number,'semantic_status':'PENDING_INDEPENDENT_REVIEW'})
   save(out/'execution'/f'{sid}.json',{'http':http,'usage':usage,'usage_priced_USD_VAT':float(priced) if priced is not None else None,'accounted_USD_VAT':float(charge),'error':error,'POST_attempts':1,'retries':0})
   if http!=200 or priced is None or priced>D(str(c['upper_USD_VAT'])) or r.get('model') not in ['solar-pro4-260806','solar-pro-4-260806'] or (r.get('choices') or [{}])[0].get('finish_reason')!='stop':raise RuntimeError('Transport/usage/model failure; remaining calls stopped')
   text=r['choices'][0]['message']['content'];check=validate(section,text,config,units,registry,figures,tables);save(out/'validation'/f'{sid}.json',check)
-  if not check['structural_pass'] or check.get('review_flags'):raise RuntimeError('Section contract/review flag; remaining calls stopped without retry')
+  if not check['structural_pass'] or check.get('review_flags'):
+   failed_sections.append(sid)
+   save(out/'execution/section-progress.json',{'failed_sections':failed_sections,'calls':call_number,'policy':'Independent sections continue; failed responses are never retried or repaired'})
+   continue
+ if failed_sections:
+  ledger=load(out/'execution/cumulative-ledger-after.json');ledger.update(closed=True,remaining_reserved_USD_VAT=0,status='INDEPENDENT_SECTIONS_COMPLETED_WITH_VALIDATION_FAILURES');save(out/'execution/cumulative-ledger-after.json',ledger)
+  raise RuntimeError('Section validation failures preserved: '+', '.join(failed_sections)+'; no assembly/export and no retries')
  record=audit_run(out,config)
  ledger=load(out/'execution/cumulative-ledger-after.json');ledger.update(closed=True,remaining_reserved_USD_VAT=0,status='SIX_DRAFTS_PENDING_SEMANTIC_REVIEW');save(out/'execution/cumulative-ledger-after.json',ledger)
  return record

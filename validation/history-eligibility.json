@@ -1,0 +1,79 @@
+{
+  "current_request_hashes": {
+    "S01": "1a077dfbea8c4405dd977d1b17d1301381449bc2481a9787b603ee52a54327ab",
+    "S02": "ded37eceb7b75f115d02d7261125e086d5e200dee6bfbd30c586f35f07624c82",
+    "S03": "d00613dd6de5b70dacaffea1c4a825b037c9d31f260c9d9ab88f307cd838a528",
+    "S04": "0e4be1e0f95ff85a09e21af90978277bac97a2a887d2476ea54fbe2d855ed303",
+    "S05": "86c266264d26932499eb25a36c26fb3d9ae5baad07e602b24a48ebc9ca725724",
+    "S06": "6d874fb94288f25e160732f6240a5ba22e33f2078ee06d49a9feb9eae0cf5d5a"
+  },
+  "reviewed_runs": [
+    {
+      "run": "professor-live-20261216-01",
+      "request_hashes": {
+        "S01": "b9f16ed7f082f09ddbe96f0fcbf149d0384f33ccffd937272902427ecaa0827f",
+        "S02": "a7ee2a75369e3de0dec7a65129469123824ac0002bed7a14db73ff48ca5c1b75",
+        "S03": "7bdd46eaac999d08f9c47571e2f98306f544b7c62d9eb7f8ada5edfbd625db85",
+        "S04": "0d7ce8b70259277500235e67751a7a0c07cc42728d6c506063078408e1a83dfd",
+        "S05": "68d566a5999d246083060ece2746e050171ca70f46852ea58fc639fabd00f1a0",
+        "S06": "797f40c4f06ddf9918326b70df78c864f0c6b202249e6a933df7eda316c71824"
+      },
+      "recorded_response_count": 1,
+      "six_actual_responses_present": false,
+      "same_exact_current_requests": false,
+      "reuse_as_current_independent_generation": false
+    },
+    {
+      "run": "professor-rerun-live-20261216-01",
+      "request_hashes": {
+        "S01": "65135fcb2650d16f8a7ae7b9298293f415a78a79b0fe15e97c0e49a3c7feed7f",
+        "S02": "1ba79a606d03d2ab93b007e5ef03abafc7b3ccbb61276f0e373d7f2792de603d",
+        "S03": "d4933ad35b928586446ec11420dfdaaf04bd8e9338c3bc871abfd9412e31e82b",
+        "S04": "524c8fbf0e77d0c0cf564c7f108f5b251823fd854461065752e97356b6ac5bc9",
+        "S05": "2fe183f2c3ce0b27c0ef060e332c377e8cc35420296392f72292b5b71a5def46",
+        "S06": "4b7e2546214b9bfdef8d7387c7d31f9a2a91e3903ef9d4578662a4713e2599ea"
+      },
+      "recorded_response_count": 6,
+      "six_actual_responses_present": true,
+      "same_exact_current_requests": false,
+      "reuse_as_current_independent_generation": false
+    },
+    {
+      "run": "professor-rerun-preflight-20261216-01",
+      "request_hashes": {
+        "S01": "65135fcb2650d16f8a7ae7b9298293f415a78a79b0fe15e97c0e49a3c7feed7f",
+        "S02": "1ba79a606d03d2ab93b007e5ef03abafc7b3ccbb61276f0e373d7f2792de603d",
+        "S03": "d4933ad35b928586446ec11420dfdaaf04bd8e9338c3bc871abfd9412e31e82b",
+        "S04": "524c8fbf0e77d0c0cf564c7f108f5b251823fd854461065752e97356b6ac5bc9",
+        "S05": "2fe183f2c3ce0b27c0ef060e332c377e8cc35420296392f72292b5b71a5def46",
+        "S06": "4b7e2546214b9bfdef8d7387c7d31f9a2a91e3903ef9d4578662a4713e2599ea"
+      },
+      "recorded_response_count": 0,
+      "six_actual_responses_present": false,
+      "same_exact_current_requests": false,
+      "reuse_as_current_independent_generation": false
+    },
+    {
+      "run": "professor-rerun-prepared-20261216-02",
+      "request_hashes": {
+        "S01": "65135fcb2650d16f8a7ae7b9298293f415a78a79b0fe15e97c0e49a3c7feed7f",
+        "S02": "1ba79a606d03d2ab93b007e5ef03abafc7b3ccbb61276f0e373d7f2792de603d",
+        "S03": "d4933ad35b928586446ec11420dfdaaf04bd8e9338c3bc871abfd9412e31e82b",
+        "S04": "524c8fbf0e77d0c0cf564c7f108f5b251823fd854461065752e97356b6ac5bc9",
+        "S05": "2fe183f2c3ce0b27c0ef060e332c377e8cc35420296392f72292b5b71a5def46",
+        "S06": "4b7e2546214b9bfdef8d7387c7d31f9a2a91e3903ef9d4578662a4713e2599ea"
+      },
+      "recorded_response_count": 0,
+      "six_actual_responses_present": false,
+      "same_exact_current_requests": false,
+      "reuse_as_current_independent_generation": false
+    }
+  ],
+  "latest_three_call_partial_review": {
+    "scope": "P01/P03/P04 partial corrections, not six-section fresh writing",
+    "same_current_full_input": false,
+    "eligible": false
+  },
+  "eligible_complete_current_runs": 0,
+  "reason": "No historical six-response run has exact current system/request/input hashes. Partial edits and prepared-only folders do not count as complete independent generations."
+}

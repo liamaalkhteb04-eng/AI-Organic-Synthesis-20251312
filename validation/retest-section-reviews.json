@@ -1,0 +1,170 @@
+[
+  {
+    "section": "S01",
+    "HTTP": 200,
+    "finish_reason": "stop",
+    "items": [
+      "ROUTES",
+      "MAPPING",
+      "SLOTS",
+      "SUPPLY"
+    ],
+    "captions": [
+      "SCI-ROUTES",
+      "DETAIL-route-01-step-01",
+      "DETAIL-route-02-step-01",
+      "DETAIL-route-05-step-02",
+      "RESTORE-supply"
+    ],
+    "structural_pass": false,
+    "format_and_contract_errors": [
+      "LITERAL_MATERIAL_NAME: use a fact reference for ethanol",
+      "LITERAL_MATERIAL_NAME: use a fact reference for 벤조카인",
+      "LITERAL_NUMBER: values/atom IDs/route IDs/versions must use fact references",
+      "RAW_STRUCTURE_TOKEN: BF3",
+      "RAW_STRUCTURE_TOKEN: C13-C14",
+      "RAW_STRUCTURE_TOKEN: C13-C15",
+      "RAW_STRUCTURE_TOKEN: C4-O13",
+      "RAW_STRUCTURE_TOKEN: N10-C13",
+      "RAW_STRUCTURE_TOKEN: N13",
+      "RAW_STRUCTURE_TOKEN: N14",
+      "RAW_STRUCTURE_TOKEN: O3-C4"
+    ],
+    "scientific_findings": [
+      "M01",
+      "M02"
+    ],
+    "caption_count": 5
+  },
+  {
+    "section": "S02",
+    "HTTP": 200,
+    "finish_reason": "stop",
+    "items": [
+      "Y_TIME",
+      "Y_METHOD",
+      "Y_STEPS",
+      "Y_INPUT",
+      "Y_EVAL",
+      "MODEL_FAILURES"
+    ],
+    "captions": [],
+    "structural_pass": false,
+    "format_and_contract_errors": [
+      "LITERAL_MATERIAL_NAME: use a fact reference for 벤조카인",
+      "LITERAL_NUMBER: values/atom IDs/route IDs/versions must use fact references",
+      "LITERAL_STRUCTURE: SMILES",
+      "RAW_STRUCTURE_TOKEN: BF3"
+    ],
+    "scientific_findings": [
+      "M03",
+      "C04"
+    ],
+    "caption_count": 0
+  },
+  {
+    "section": "S03",
+    "HTTP": 200,
+    "finish_reason": "stop",
+    "items": [
+      "L_PRIMARY",
+      "L_MCMASTER",
+      "L_COURSE"
+    ],
+    "captions": [],
+    "structural_pass": false,
+    "format_and_contract_errors": [
+      "LITERAL_MATERIAL_NAME: use a fact reference for Benzocaine",
+      "LITERAL_MATERIAL_NAME: use a fact reference for ethanol",
+      "LITERAL_MATERIAL_NAME: use a fact reference for methanol",
+      "LITERAL_NUMBER: values/atom IDs/route IDs/versions must use fact references",
+      "LITERAL_UNIT: recorded physical units are inserted by code",
+      "RAW_STRUCTURE_TOKEN: (3"
+    ],
+    "scientific_findings": [
+      "M04",
+      "M05"
+    ],
+    "caption_count": 0
+  },
+  {
+    "section": "S04",
+    "HTTP": 200,
+    "finish_reason": "stop",
+    "items": [
+      "A_EPI",
+      "A_MOPAC",
+      "A_VISUAL",
+      "A_PHASE",
+      "A_EXPOSURE"
+    ],
+    "captions": [
+      "SCI-EPI",
+      "SCI-MOPAC",
+      "home-19_paba_ball_and_stick",
+      "home-13_ethanol_ball_and_stick",
+      "RESTORE-distance",
+      "RESTORE-angle",
+      "RESTORE-paba-edge"
+    ],
+    "structural_pass": false,
+    "format_and_contract_errors": [
+      "LITERAL_MATERIAL_NAME: use a fact reference for ethanol",
+      "LITERAL_MATERIAL_NAME: use a fact reference for 벤조카인",
+      "LITERAL_NUMBER: values/atom IDs/route IDs/versions must use fact references",
+      "LITERAL_UNIT: recorded physical units are inserted by code"
+    ],
+    "scientific_findings": [
+      "C01",
+      "C02",
+      "C03"
+    ],
+    "caption_count": 7
+  },
+  {
+    "section": "S05",
+    "HTTP": 200,
+    "finish_reason": "stop",
+    "items": [
+      "H_MATCH",
+      "H_DIFF",
+      "H_RUBRIC"
+    ],
+    "captions": [],
+    "structural_pass": false,
+    "format_and_contract_errors": [
+      "LITERAL_NUMBER: values/atom IDs/route IDs/versions must use fact references",
+      "LITERAL_STRUCTURE: SMILES"
+    ],
+    "scientific_findings": [
+      "M06",
+      "M07"
+    ],
+    "caption_count": 0
+  },
+  {
+    "section": "S06",
+    "HTTP": 200,
+    "finish_reason": "stop",
+    "items": [
+      "EXECUTIVE",
+      "INTRO",
+      "SELECTION",
+      "CONCLUSION"
+    ],
+    "captions": [
+      "old-target"
+    ],
+    "structural_pass": false,
+    "format_and_contract_errors": [
+      "LITERAL_MATERIAL_NAME: use a fact reference for 벤조카인",
+      "LITERAL_NUMBER: values/atom IDs/route IDs/versions must use fact references",
+      "LITERAL_STRUCTURE: SMILES",
+      "Missing item-specific citation EXECUTIVE:D16"
+    ],
+    "scientific_findings": [
+      "Q01"
+    ],
+    "caption_count": 1
+  }
+]

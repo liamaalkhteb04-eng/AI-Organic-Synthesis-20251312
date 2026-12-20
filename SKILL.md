@@ -1,35 +1,44 @@
 ---
 name: benzocaine-final-project
-description: 벤조카인 입력과 저장된 실제 모델·추가 분석으로 Solar Pro 4 새 보고서 작성, 독립 검증과 20쪽 DOCX/PDF 생성 절차를 실행한다.
+description: 동일 벤조카인의 저장 실제 근거로 Solar Pro 4 새 보고서를 작성·검증·문서화하는 진입점. 저장 원고 재조판과 새 작성을 구분한다.
 ---
 
-# 교수님·AI 에이전트 실행 진입점
+# 교수님·AI 에이전트 시작점
 
-저장소 루트에서 [README](README.md)의 문서 환경과 명령을 따른다. 실제 Solar system은 [절별 작성 스킬](authoring/writer/skill/SKILL.md)이며 이 안내나 과거 하네스 스킬을 system으로 합치지 않는다.
+최신 수정 스킬의 실제 새 작성 시험도 과학 검증에 실패했다. 두 번째 시험은 보류했고 추가 호출 승인은 종료했다. [실제 결과](validation/retest-final-summary.json)를 먼저 읽는다. 저장된 22쪽 보고서를 새 생성 결과로 표시하지 않는다.
 
-입력은 [벤조카인 JSON](inputs/benzocaine.json)이다. 이름·SMILES·분자식·CID·중성형을 검증하고 저장된 실제 모델 결과와 대조한다. 다른 물질이나 불일치 입력을 일반화해 처리하지 않는다. 기본 동작은 저장된 AiZynthFinder·Parrot·rxn_yields 결과를 읽는 것이며 새 모델 추론이 아니다.
+[README](README.md)의 환경과 명령을 따른다. [벤조카인 입력](inputs/benzocaine.json)의 이름·중성형·SMILES·분자식·CID를 실제 저장 모델 결과와 대조한다. 다른 물질로 일반화하지 않는다. 기본은 저장 근거 사용이며 새 모델 추론이 아니다.
 
-## 실행 순서
+## 실행 연결
 
-1. README의 `prepare` 명령으로 새 폴더에 요청·비용·표·그림·출처·승인 양식을 만든다. 준비만으로 API는 호출되지 않는다.
-2. 실제 호출이 요청·승인되고 현재 키·크레딧·누적 상한이 확인된 경우에만 `run --execute --approval ...`을 사용한다. 과거 승인이나 미승인 양식을 재사용하지 않는다. 승인 해시는 현재 입력 묶음에 맞아야 한다.
-3. Solar는 기존 완성 원고나 과거 완성 문장 없이 본문·과학적 해석·캡션을 새로 쓴다. 코드는 고정 사실 표·13개 그림·출처·조판만 담당한다. 한국어 문체, 경로 비교, 구조식·그래프, 조건부 결론과 디자인 계약을 유지한다.
-4. 구조검사와 수치 검토 목록은 과학적 정확도의 자동 판정이 아니다. 실제 출처·수치·인용·한계·절간 모순·캡션을 독립 검토하고 해시에 연결한다. 없거나 실패하면 후보 단계에서 중단한다. README의 `finish`로 재개할 수 있다.
-5. 검토 통과 후 DOCX/PDF를 생성한다. Word 실제20쪽, 필수 내용·표·13개 그림·출처와 문서 손실을 검사한다. 전체 페이지 시각검토 전 최종 제출 완료로 선언하지 않는다. 원고 삭제·글자 축소·가짜 수치·자동 재시도는 없다.
+1. authoring/pipeline.py prepare로 새 폴더에 요청6개·사실 참조·표/그림 배치·출처·비용을 만든다. API 호출은 없다.
+2. 실제 Solar system은 [새 작성용 스킬](authoring/writer/skill/SKILL.md)이다. 코드는 이 파일을 system으로 사용한다. 완성 원고·과거 Solar 문장·하네스 응답은 새 작성 입력에 넣지 않는다.
+3. 호출은 현재 묶음 해시와 무료 크레딧·예산을 확인한 별도 승인 후 README의 run 명령으로만 진행한다. **누적 $1.59411062, 한도 $2.00이다. 첫 시험 A의 6회 응답은 검증 실패했고 B는 보류했다. 이전 시험 승인은 종료됐으며 이 수정 사본의 새 호출은 미승인이다.** 원장을 초기화하지 않는다. 자동 재시도·추가 호출·결제·충전은 없다.
+4. Solar는 과학 본문·해석·결론·캡션을 작성한다. 코드는 검증된 물질명/SMILES/수치·표·그림13개를 삽입한다. 배치는 응답의 표식 여부에 의존하지 않는다. 정확한 literal의 형식 위반과 사실 오류는 구별하고 실제 내용·인용은 독립 검토한다.
+5. 응답·입력·스킬·코드 해시에 연결한 독립 검토 없이는 finish가 문서를 생성하지 않는다. 필수 내용·수치·조건·수율 정의·한계·출처·캡션·절간 일관성을 확인한다. 편집자가 과학 문장을 고치거나 오류를 통과시키지 않는다.
+6. DOCX/PDF 생성 후 원문 손실·그림13개·기존 참고문헌29개·잘림과 전체 페이지를 검토한다. 20쪽 강제 압축은 없고 기존20쪽 충족 여부를 기록한다. 제출본을 자동 교체하지 않는다.
 
-새 입력 준비 파일은 `runs/<run>/requests/`, 실제 응답은 `responses/`, 독립검토/실패 기록은 해당 run, 문서는 `document/`에 저장한다. 기존 `report/`의 확정 PDF·DOCX를 덮어쓰지 않는다.
+결과는 runs 아래 요청·응답·검증과 document 아래 DOCX/PDF다. [모델 환경·자산](references/environments.md)은 모델 재실행을 별도 요청받았을 때만 준비한다.
 
-## 추가 분석과 공식 모델 출처
+## 현재 보고서·스킬·반복 검증
 
-하네스 비교는 동일한 과거 스킬로 각1회 실행한 사례다. EPI는 순물질·문헌별 혼합물·후처리를 구별하며 Visualizer 내부 기하·정적 노출을 반응물 접근성 검증으로 바꾸지 않는다. 실제 입력은 `authoring/writer/data/bonus/`이며 원자료는 검토 전용 영역에 분리되어 프롬프트에 과거 보고서 문장을 보내지 않는다.
+[현재22쪽 보고서](report/20251312_리야마_벤조카인_최종보고서.pdf)는 실제 Solar 작성·교정 결과를 조립한 검토본이다. 마지막 부분 보완의 [실제 사용 스킬](provenance/authoring/solar-three-call-skill.used.md)과 [이력](provenance/authoring/README.md)을 보존했다. 최신 새 작성용 스킬은 그 경험을 반영한 별도 버전이며 과거 응답을 이 버전의 새 실행이라고 표시하지 않는다.
 
-|교수님 지정 모델|공식 저장소|이 프로젝트의 범위|
+authoring/assemble_saved.py는 저장 원고 재조판 전용이다. 최신 동일 스킬·입력의 실제 전체 생성2회는 없다. [반복 검증](validation/repeatability.md)의 준비·실행·비교를 구분한다.
+
+route-02는 N-아세틸 탈보호와 기존 에틸 에스터 보존을 구분한다. route-05 최종 에스터화 절차와 미검증 공급 가지를 섞지 않는다. 예측 수율은 실험값이 아니다. OrgSyn 수소3당량 흡수와 도해3atm을 구분한다. 서로 다른 문헌의 온도·압력·수율 정의를 합치지 않는다.
+
+하네스는 동일 과거 스킬의 각1회·16기준, MOPAC은 고립분자 배좌, EPI는 순물질/혼합물/후처리, Visualizer는 기존 내부 실측과 정성노출 범위다. PABA C6와 ethanol O3의 분자 간 검증은 미실행이다. 추가 Visualizer 측정·MOPAC 해석은 생략하고 기존 분석 결과와 한계를 유지한다. 보고서 내용 수정·새 계산을 진행하지 않는다. [재현 시험 계획](validation/reproduction-plan.md)과 [GitHub 변경 예정 목록](validation/github-change-plan.md)에 따라 오프라인 준비만 한다.
+
+## 교수님 지정6개 모델
+
+|역할|공식 저장소|실제 상태|
 |---|---|---|
-|AiZynthFinder|https://github.com/MolecularAI/aizynthfinder|저장된 실제 역합성 결과|
-|SynthEx|https://github.com/schwallergroup/synthex/tree/submission|어댑터 미구현·미실행을 유지|
-|ASKCOS|https://gitlab.com/mlpds_mit/askcosv2/context_recommender|미실행을 유지|
-|Parrot|https://github.com/wangxr0526/Parrot|저장된 실제 조건 후보|
-|rxn_yields|https://github.com/rxn4chemistry/rxn_yields|저장된 Yield-BERT 예측·정규화|
-|DRFP|https://github.com/reymond-group/drfp|반응 지문; 학습된 회귀기 없이 수율 모델로 취급하지 않음|
+|합성 경로|[AiZynthFinder](https://github.com/MolecularAI/aizynthfinder)|실행;12개 탐색 경로|
+|합성 경로|[SynthEx submission](https://github.com/schwallergroup/synthex/tree/submission)|어댑터 미구현·미실행|
+|합성 조건|[ASKCOS context_recommender](https://gitlab.com/mlpds_mit/askcosv2/context_recommender)|미실행|
+|합성 조건|[Parrot](https://github.com/wangxr0526/Parrot)|실행;조건 후보60개|
+|산출율|[rxn_yields / Yield-BERT](https://github.com/rxn4chemistry/rxn_yields)|실행;4단계 예측·역정규화|
+|반응 지문|[DRFP](https://github.com/reymond-group/drfp)|참고용;실제 실행 수율 회귀기로 표시하지 않음|
 
-이 저장소의 실제 파일은 위치를 옮겨도 동작하도록 상대경로로 구성한다. 공개 사본에서 과거 PC 경로만 정리한 파일은 provenance에 원본/사본 해시를 남긴다. 과거 경로·추출 기록은 실행 의존성이 아니다. 새 작성 반복 재현성은 실제 독립 실행을 비교하기 전 미검증으로 유지한다.
+공식 주소는2026-12-19 확인했다. SynthEx submission은 Git 원격 브랜치로 확인했으며 웹 본문 접근은 실패했다. ASKCOS는 프로젝트 정보 수준만 열렸다. 공식 주소는 프로젝트 실행 사실을 대신하지 않는다.

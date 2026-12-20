@@ -1,0 +1,986 @@
+[
+  {
+    "item": "AiZynthFinder 12개 탐색 및 대표3경로/4단계",
+    "status": "완료",
+    "evidence_units": [
+      "routes_and_steps",
+      "route_tree"
+    ],
+    "files": [
+      {
+        "file": "authoring/writer/data/model-run/routes.json",
+        "SHA256": "c88a2ac1e85e70a63d0efc80fcc44193f673233f52bcfbf9a36ebccfd8d8784a"
+      },
+      {
+        "file": "authoring/writer/data/model-run/routes.raw.json",
+        "SHA256": "2e2123f9561ff2b73855dd2ed402cadf9b3ce843f3e3d6611de3713162e50e80"
+      },
+      {
+        "file": "authoring/writer/data/model-run/report-evidence.json",
+        "SHA256": "41affc489605104722b6795085e4a9a5b7c44cff523441ab0f66c8d2c9a9edd3"
+      }
+    ],
+    "limit": ""
+  },
+  {
+    "item": "원자 매핑·결합 변화·구조식",
+    "status": "완료",
+    "evidence_units": [
+      "mapping"
+    ],
+    "files": [
+      {
+        "file": "authoring/writer/data/model-run/figures/route-01-step-01-molecule-1.png",
+        "SHA256": "3f1b8a2d0e229b3853c777dadb743abbe37da0a73ff9169bc62f74f5affe13ce"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-01-step-01-molecule-2.png",
+        "SHA256": "5bf69eff01c524d56d387473f195b7521a663f24c7abef16faba018f4ba059dd"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-01-step-01.png",
+        "SHA256": "42f47032880a4b4e5936e5cf8572e3ec44232953f592b7132bb230ef21dda3d7"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-02-step-01-molecule-1.png",
+        "SHA256": "c2c1fa6e97bcda266dcb45fcf0fb2a05999d1447a3e0ef5dd4c5f6c299139c58"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-02-step-01-molecule-2.png",
+        "SHA256": "5bf69eff01c524d56d387473f195b7521a663f24c7abef16faba018f4ba059dd"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-02-step-01.png",
+        "SHA256": "cf09de3b47f8354e1bb9bcff219bb8ded618309f2ae77477fbbe052d5b8075c2"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-03-step-01-molecule-1.png",
+        "SHA256": "db2bd6489ab89f381841d63b06fabded793841a5f170f63084eb00ca5aa1c5ca"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-03-step-01-molecule-2.png",
+        "SHA256": "99f37f48b78f5b76556724a78c1696702af22d6dd97b681ad5d6fea02e0434d1"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-03-step-01-molecule-3.png",
+        "SHA256": "5bf69eff01c524d56d387473f195b7521a663f24c7abef16faba018f4ba059dd"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-03-step-01.png",
+        "SHA256": "f193169f2a8a1e862d136b21e3699268f25f5220d37cf198053a886739404ea2"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-04-step-01-molecule-1.png",
+        "SHA256": "e90e16902aa7c6e08fa4f790164665452078521b9a5cd298d245667e6a1db65f"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-04-step-01-molecule-2.png",
+        "SHA256": "3b97afab7e0189e93f405147531675ca3bd618312b1535047b061c429f56af71"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-04-step-01-molecule-3.png",
+        "SHA256": "5bf69eff01c524d56d387473f195b7521a663f24c7abef16faba018f4ba059dd"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-04-step-01.png",
+        "SHA256": "06c5119d46b63c104def9f0ef5a1dcc5219b7b71d0c2e1f096bdb7152b1aae0a"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-05-step-01-molecule-1.png",
+        "SHA256": "462d659944269edd4d952587a7954a3b90487b69711b85a21a0e8f41583ffa8d"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-05-step-01-molecule-2.png",
+        "SHA256": "d0ed99d07231754d1a88b18b5d4d7a669b0c2ff79d91a1c39547d980cca4169b"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-05-step-01.png",
+        "SHA256": "eb2995a7f1ff8bdd381efa7d5485033b7bab9d1938a44439ff5d00e094ce6c1d"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-05-step-02-molecule-1.png",
+        "SHA256": "d0ed99d07231754d1a88b18b5d4d7a669b0c2ff79d91a1c39547d980cca4169b"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-05-step-02-molecule-2.png",
+        "SHA256": "b775eb261932415625c4bbfcf5de5fd6ebff2938f9ae4c9d2a0f2bc203b47a77"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-05-step-02-molecule-3.png",
+        "SHA256": "5bf69eff01c524d56d387473f195b7521a663f24c7abef16faba018f4ba059dd"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-05-step-02.png",
+        "SHA256": "ecc5a2b821d81e10b71cebceeb8e57a3d697e0c45e611da51622ebb99cb0fadb"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-06-step-01-molecule-1.png",
+        "SHA256": "628094ba68c2dbfc9a938eea1f4ca1667e615445cfca3c16ffe1f27ecc432d89"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-06-step-01-molecule-2.png",
+        "SHA256": "d0ed99d07231754d1a88b18b5d4d7a669b0c2ff79d91a1c39547d980cca4169b"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-06-step-01.png",
+        "SHA256": "ca5a6136f22b0e5e9ef6b2c43fc22401dc7dd0c964e7035898ea36a67209a6ce"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-06-step-02-molecule-1.png",
+        "SHA256": "d0ed99d07231754d1a88b18b5d4d7a669b0c2ff79d91a1c39547d980cca4169b"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-06-step-02-molecule-2.png",
+        "SHA256": "b775eb261932415625c4bbfcf5de5fd6ebff2938f9ae4c9d2a0f2bc203b47a77"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-06-step-02-molecule-3.png",
+        "SHA256": "5bf69eff01c524d56d387473f195b7521a663f24c7abef16faba018f4ba059dd"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-06-step-02.png",
+        "SHA256": "ecc5a2b821d81e10b71cebceeb8e57a3d697e0c45e611da51622ebb99cb0fadb"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-07-step-01-molecule-1.png",
+        "SHA256": "5698416ea0a983ad14f67ae4b94ff3fdc4921f85af3aa542063e7ad4c448e4f9"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-07-step-01-molecule-2.png",
+        "SHA256": "d0ed99d07231754d1a88b18b5d4d7a669b0c2ff79d91a1c39547d980cca4169b"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-07-step-01.png",
+        "SHA256": "1cbd1a4f5493c1c00e9e9801fbe79e78694dac2f457c1ad1144a2cf3021d1320"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-07-step-02-molecule-1.png",
+        "SHA256": "d0ed99d07231754d1a88b18b5d4d7a669b0c2ff79d91a1c39547d980cca4169b"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-07-step-02-molecule-2.png",
+        "SHA256": "b775eb261932415625c4bbfcf5de5fd6ebff2938f9ae4c9d2a0f2bc203b47a77"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-07-step-02-molecule-3.png",
+        "SHA256": "5bf69eff01c524d56d387473f195b7521a663f24c7abef16faba018f4ba059dd"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-07-step-02.png",
+        "SHA256": "ecc5a2b821d81e10b71cebceeb8e57a3d697e0c45e611da51622ebb99cb0fadb"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-08-step-01-molecule-1.png",
+        "SHA256": "dea5919ac250d4cef2e605a9c727d93325d48c0d08c90847edc5587a86d16ab1"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-08-step-01-molecule-2.png",
+        "SHA256": "d0ed99d07231754d1a88b18b5d4d7a669b0c2ff79d91a1c39547d980cca4169b"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-08-step-01.png",
+        "SHA256": "ab1800eb2201e0543dfa47013d89bded036ad2270e88c39c233ff69c52ad5ee5"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-08-step-02-molecule-1.png",
+        "SHA256": "d0ed99d07231754d1a88b18b5d4d7a669b0c2ff79d91a1c39547d980cca4169b"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-08-step-02-molecule-2.png",
+        "SHA256": "b775eb261932415625c4bbfcf5de5fd6ebff2938f9ae4c9d2a0f2bc203b47a77"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-08-step-02-molecule-3.png",
+        "SHA256": "5bf69eff01c524d56d387473f195b7521a663f24c7abef16faba018f4ba059dd"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-08-step-02.png",
+        "SHA256": "ecc5a2b821d81e10b71cebceeb8e57a3d697e0c45e611da51622ebb99cb0fadb"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-09-step-01-molecule-1.png",
+        "SHA256": "9c1d0de58a047787f2b941eb3eed2eb5d3c628697e1a32380335771c42c2dc4d"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-09-step-01-molecule-2.png",
+        "SHA256": "d0ed99d07231754d1a88b18b5d4d7a669b0c2ff79d91a1c39547d980cca4169b"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-09-step-01.png",
+        "SHA256": "9a8c5784a44cb0cf61bf168e4aabb036081fcfb4e7c43ac10f10d6dc68d8845e"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-09-step-02-molecule-1.png",
+        "SHA256": "d0ed99d07231754d1a88b18b5d4d7a669b0c2ff79d91a1c39547d980cca4169b"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-09-step-02-molecule-2.png",
+        "SHA256": "b775eb261932415625c4bbfcf5de5fd6ebff2938f9ae4c9d2a0f2bc203b47a77"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-09-step-02-molecule-3.png",
+        "SHA256": "5bf69eff01c524d56d387473f195b7521a663f24c7abef16faba018f4ba059dd"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-09-step-02.png",
+        "SHA256": "ecc5a2b821d81e10b71cebceeb8e57a3d697e0c45e611da51622ebb99cb0fadb"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-10-step-01-molecule-1.png",
+        "SHA256": "3f1b8a2d0e229b3853c777dadb743abbe37da0a73ff9169bc62f74f5affe13ce"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-10-step-01-molecule-2.png",
+        "SHA256": "599612ebe21cbd0ee5385251bb9a6347fd6962e707a832fc3019013f539e85eb"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-10-step-01-molecule-3.png",
+        "SHA256": "3bc22442240562d0bb34b5e110ced4385b57283b38e032501113430ae47dbcff"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-10-step-01.png",
+        "SHA256": "b61acfef7387040786a8a1b3be31e6d7b1d6accbf3c78c16d17933e548b10b2e"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-10-step-02-molecule-1.png",
+        "SHA256": "3bc22442240562d0bb34b5e110ced4385b57283b38e032501113430ae47dbcff"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-10-step-02-molecule-2.png",
+        "SHA256": "5bf69eff01c524d56d387473f195b7521a663f24c7abef16faba018f4ba059dd"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-10-step-02.png",
+        "SHA256": "4927eb8fd94296e3f2d4a426136db18938a5700ac6ebd47c0e836602c90d3c9c"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-11-step-01-molecule-1.png",
+        "SHA256": "230e2a8357c7a79cad34aaa2f29788ea5eaedf309ba58283e8ae8f56e9e7b526"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-11-step-01-molecule-2.png",
+        "SHA256": "99f37f48b78f5b76556724a78c1696702af22d6dd97b681ad5d6fea02e0434d1"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-11-step-01-molecule-3.png",
+        "SHA256": "3bc22442240562d0bb34b5e110ced4385b57283b38e032501113430ae47dbcff"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-11-step-01.png",
+        "SHA256": "fb259fdc8cb990da8f1982858642cdef9e37850ec66de65b741e265ab49770b6"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-11-step-02-molecule-1.png",
+        "SHA256": "3bc22442240562d0bb34b5e110ced4385b57283b38e032501113430ae47dbcff"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-11-step-02-molecule-2.png",
+        "SHA256": "5bf69eff01c524d56d387473f195b7521a663f24c7abef16faba018f4ba059dd"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-11-step-02.png",
+        "SHA256": "4927eb8fd94296e3f2d4a426136db18938a5700ac6ebd47c0e836602c90d3c9c"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-12-step-01-molecule-1.png",
+        "SHA256": "b2f81ae05d0f3f273b1c1142c69d531e47ab532149ab8209fc9a552b514b71ad"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-12-step-01-molecule-2.png",
+        "SHA256": "a0a14d4b1aaf889dce95fdbd32ebc0fd1fb2470f5a176ccf35b8abcb6dcdcc9d"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-12-step-01-molecule-3.png",
+        "SHA256": "3bc22442240562d0bb34b5e110ced4385b57283b38e032501113430ae47dbcff"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-12-step-01.png",
+        "SHA256": "933717ad8a80d6eb0c262f582714bb0b9f97f21f7d8368d5dda9a711a6bbd961"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-12-step-02-molecule-1.png",
+        "SHA256": "3bc22442240562d0bb34b5e110ced4385b57283b38e032501113430ae47dbcff"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-12-step-02-molecule-2.png",
+        "SHA256": "5bf69eff01c524d56d387473f195b7521a663f24c7abef16faba018f4ba059dd"
+      },
+      {
+        "file": "authoring/writer/data/model-run/figures/route-12-step-02.png",
+        "SHA256": "4927eb8fd94296e3f2d4a426136db18938a5700ac6ebd47c0e836602c90d3c9c"
+      },
+      {
+        "file": "references/evidence/current/source-projections.json",
+        "SHA256": "99ffba7a6e93e552300c9afe1bd7ad73a7f907bbebeda6bbec8caedbea246629"
+      }
+    ],
+    "limit": ""
+  },
+  {
+    "item": "Parrot 60개 후보·순위·슬롯·정체 검토",
+    "status": "완료",
+    "evidence_units": [
+      "parrot_candidates",
+      "token_identity"
+    ],
+    "files": [
+      {
+        "file": "authoring/writer/data/model-run/conditions-parrot.json",
+        "SHA256": "134f4c9e3a79d270d654203672b4ecc29fe949f4ad1f36e4eeaeefad294d37a4"
+      },
+      {
+        "file": "authoring/writer/data/model-run/conditions-parrot.raw.json",
+        "SHA256": "a3ce595d787695da6eeaf2baace4b5c65b41d393c551e22b12002d8cbf9d9b52"
+      }
+    ],
+    "limit": ""
+  },
+  {
+    "item": "Yield-BERT 실제 입력·역정규화·4개 예측·평가R2",
+    "status": "완료",
+    "evidence_units": [
+      "normalization",
+      "checkpoint_eval",
+      "official_training_code",
+      "training_input_sample",
+      "yield_review_steps"
+    ],
+    "files": [
+      {
+        "file": "authoring/writer/data/model-run/yields-rxn_yields.json",
+        "SHA256": "bc115337644690cb6f0b33256bf894305f759e31b3374874609cac74b900d06d"
+      },
+      {
+        "file": "authoring/writer/data/model-run/yields-rxn_yields.raw.json",
+        "SHA256": "8c1a1b890eb18698c198196ce00112d06df8a48730400504a558036fe78b5c79"
+      },
+      {
+        "file": "configs/yield-normalization.json",
+        "SHA256": "1bbb157d0b163a809a5af617d7e3a8989dc5179c5f97427613df82e5923279d5"
+      }
+    ],
+    "limit": ""
+  },
+  {
+    "item": "체크포인트와 모델 자산 준비",
+    "status": "부분 완료",
+    "evidence_units": [],
+    "files": [
+      {
+        "file": "configs/model-assets.lock.json",
+        "SHA256": "072e741822c8360ed6c0b288c98100aba2080ce182ec456eed2d51032c1cd458"
+      },
+      {
+        "file": "references/environments.md",
+        "SHA256": "4649892a171e1fe38f87e4d895026f869dca19b02d36d71d66eb10aef49ab03c"
+      }
+    ],
+    "limit": "실제 대용량 checkpoint/stock 미포함. 잠금정보·확보 방법은 보존. 이번에 설치/다운로드/추론하지 않음."
+  },
+  {
+    "item": "문헌·route05 공급 가지·수소 압력/흡수량 구분",
+    "status": "완료",
+    "evidence_units": [
+      "primary_literature",
+      "mcmaster_procedure",
+      "route_tree"
+    ],
+    "files": [
+      {
+        "file": "references/literature-check.md",
+        "SHA256": "b511095fd9fd430b2ff428bee355aac13335c1cc0c5964350569fb627e675e8e"
+      },
+      {
+        "file": "references/evidence/current/source-projections.json",
+        "SHA256": "99ffba7a6e93e552300c9afe1bd7ad73a7f907bbebeda6bbec8caedbea246629"
+      }
+    ],
+    "limit": ""
+  },
+  {
+    "item": "모델 실패·이상·미실행 구분",
+    "status": "완료",
+    "evidence_units": [
+      "yield_review_steps",
+      "additional_run_metadata"
+    ],
+    "files": [
+      {
+        "file": "scripts/run_pipeline.py",
+        "SHA256": "0e9d682b2bb704cf448b8a009a3db03c9d42e29212bf88cd4e0ff014fe354351"
+      },
+      {
+        "file": "authoring/writer/data/model-run/report-evidence.json",
+        "SHA256": "41affc489605104722b6795085e4a9a5b7c44cff523441ab0f66c8d2c9a9edd3"
+      }
+    ],
+    "limit": ""
+  },
+  {
+    "item": "MOPAC25건 수렴·생성열·전하·배좌",
+    "status": "부분 완료",
+    "evidence_units": [
+      "mopac_all_conformers",
+      "mopac_charges",
+      "mopac_bonds"
+    ],
+    "files": [
+      {
+        "file": "analyses/mopac/acetic-acid/conformer-01/acetic-acid-conf-01.out",
+        "SHA256": "ba948e332401d4573ebe28d3116ecab96e426ee1f9aad23cb635398b4ce23a0a"
+      },
+      {
+        "file": "analyses/mopac/acetic-acid/conformer-02/acetic-acid-conf-02.out",
+        "SHA256": "9d11bbf04a332ada2907624b44f98927af6664721be7d767b9b5c68758680f6f"
+      },
+      {
+        "file": "analyses/mopac/acetic-acid/conformer-03/acetic-acid-conf-03.out",
+        "SHA256": "3b4907389134b311626b7d4ec0474c5b57089dbeb8d82da26c6b5d752db15588"
+      },
+      {
+        "file": "analyses/mopac/acetic-acid/conformer-04/acetic-acid-conf-04.out",
+        "SHA256": "4148ad0e8b0e5286c0b2b50fd18698f570dc04916b95f7bc337f5df0dfec0d95"
+      },
+      {
+        "file": "analyses/mopac/acetic-acid/conformer-05/acetic-acid-conf-05.out",
+        "SHA256": "40240330a7d38570f170817be7e1227f50a971dfede19fb5763911df32011809"
+      },
+      {
+        "file": "analyses/mopac/benzocaine/conformer-01/benzocaine-conf-01.out",
+        "SHA256": "f15be553c9441be962632385af72ce3824c94d139b23843f3b1e8d5edbbbb5c9"
+      },
+      {
+        "file": "analyses/mopac/benzocaine/conformer-02/benzocaine-conf-02.out",
+        "SHA256": "2b82c2ee6eff166818d3311f601d22c1a5d212036307df5e95edfddae3f24590"
+      },
+      {
+        "file": "analyses/mopac/benzocaine/conformer-03/benzocaine-conf-03.out",
+        "SHA256": "1f538aa0d13396511c3a5161874ec6600c8b5b30d37465f958992fea5ecd96ac"
+      },
+      {
+        "file": "analyses/mopac/benzocaine/conformer-04/benzocaine-conf-04.out",
+        "SHA256": "a364806171cd22bdd132254948cfd07e670c44120eaa70a9892e5e10b140d934"
+      },
+      {
+        "file": "analyses/mopac/benzocaine/conformer-05/benzocaine-conf-05.out",
+        "SHA256": "1139ec5713c3ff80da1f364a07df91d63dcc0e09d80bd9c7a93051c257a33e61"
+      },
+      {
+        "file": "analyses/mopac/ethanol/conformer-01/ethanol-conf-01.out",
+        "SHA256": "dbf2947f85627bd2f8fa17c850a11475abdbb59032c362e5af39002592d3dde9"
+      },
+      {
+        "file": "analyses/mopac/ethanol/conformer-02/ethanol-conf-02.out",
+        "SHA256": "ed1a0acda7063000474901ad5f0ea8372757164f82064b71f1837a4d53626f7f"
+      },
+      {
+        "file": "analyses/mopac/ethanol/conformer-03/ethanol-conf-03.out",
+        "SHA256": "2e6f178616971507965e271ba66067f3a1a7874d90e1c6b33e606b2bccf96b70"
+      },
+      {
+        "file": "analyses/mopac/ethanol/conformer-04/ethanol-conf-04.out",
+        "SHA256": "2a5c8f2dc10bd9c54c712fcc5531604b2bbf964e3a392b4e352a140123e3e6db"
+      },
+      {
+        "file": "analyses/mopac/ethanol/conformer-05/ethanol-conf-05.out",
+        "SHA256": "66c39e9771ad8d4b91b31ea7f4fdb1133bc201aab2e76b5ee22c5843dee3cf69"
+      },
+      {
+        "file": "analyses/mopac/ethyl-4-nitrobenzoate/conformer-01/ethyl-4-nitrobenzoate-conf-01.out",
+        "SHA256": "2d00add4d7a4dd6c601d66c7a1f0c916bbdd20b680e91969028d5c56df7cde08"
+      },
+      {
+        "file": "analyses/mopac/ethyl-4-nitrobenzoate/conformer-02/ethyl-4-nitrobenzoate-conf-02.out",
+        "SHA256": "7ed804a6d3a6d9e8a2a8afe0ac3bfbb3e376e513f08a3c55d01f21a6812b61e9"
+      },
+      {
+        "file": "analyses/mopac/ethyl-4-nitrobenzoate/conformer-03/ethyl-4-nitrobenzoate-conf-03.out",
+        "SHA256": "dcb1f7483fa3475cea2c80aacb550d7e58c0abbe4fa45d71fd2815cfc782e90b"
+      },
+      {
+        "file": "analyses/mopac/ethyl-4-nitrobenzoate/conformer-04/ethyl-4-nitrobenzoate-conf-04.out",
+        "SHA256": "889546d4192fdd2f78cc75a0f70f558c6a7f70ac7c85874340dc9479c852fe13"
+      },
+      {
+        "file": "analyses/mopac/ethyl-4-nitrobenzoate/conformer-05/ethyl-4-nitrobenzoate-conf-05.out",
+        "SHA256": "8155c8251829fafbe0fca4ac4112657dd8dde72415fd1150da161f8452819831"
+      },
+      {
+        "file": "analyses/mopac/p-aminobenzoic-acid/conformer-01/p-aminobenzoic-acid-conf-01.out",
+        "SHA256": "4be10efb23614541fa230b9f3a583aca8c8c6bc568361bb690fb2f4699122896"
+      },
+      {
+        "file": "analyses/mopac/p-aminobenzoic-acid/conformer-02/p-aminobenzoic-acid-conf-02.out",
+        "SHA256": "928e34c089de6aff4066edf9afb1dccb53fd1781bc0503300d463ca1133b9179"
+      },
+      {
+        "file": "analyses/mopac/p-aminobenzoic-acid/conformer-03/p-aminobenzoic-acid-conf-03.out",
+        "SHA256": "1d523fcefbb9008419322f8e415c4d4207ae67cf5e9054ef617cffc9d1e631f3"
+      },
+      {
+        "file": "analyses/mopac/p-aminobenzoic-acid/conformer-04/p-aminobenzoic-acid-conf-04.out",
+        "SHA256": "183d712d2ac91c4b4735514996b66febd7f7c0dab4956fa16fc0819164fa4ea8"
+      },
+      {
+        "file": "analyses/mopac/p-aminobenzoic-acid/conformer-05/p-aminobenzoic-acid-conf-05.out",
+        "SHA256": "c336846e062b05bf21828a780aa33632d1734f646123c34d91a3783d0b2a28f8"
+      },
+      {
+        "file": "analyses/mopac/acetic-acid/conformer-01/acetic-acid-conf-01.mop",
+        "SHA256": "c784fed1df96c79aac6efed1d9e4a7815b632250125c6ab12e0df4a9dd058af8"
+      },
+      {
+        "file": "analyses/mopac/acetic-acid/conformer-02/acetic-acid-conf-02.mop",
+        "SHA256": "83c9a53f85ba36bbb04abb50ed631c09d010fd71f237109457eb8539181c37dc"
+      },
+      {
+        "file": "analyses/mopac/acetic-acid/conformer-03/acetic-acid-conf-03.mop",
+        "SHA256": "c9f3d7cffbb5ee1b0edf6a285be85b6ffa23eac8181571e7ad13028e6adcde84"
+      },
+      {
+        "file": "analyses/mopac/acetic-acid/conformer-04/acetic-acid-conf-04.mop",
+        "SHA256": "68fb9404c507c07856cd6c5dd400d3d538b50f92580bda8e65aa6274a4de7dc4"
+      },
+      {
+        "file": "analyses/mopac/acetic-acid/conformer-05/acetic-acid-conf-05.mop",
+        "SHA256": "fe11135b012cae6402b6f081e03be15601904f69eb9bd944808d60776ddd7784"
+      },
+      {
+        "file": "analyses/mopac/benzocaine/conformer-01/benzocaine-conf-01.mop",
+        "SHA256": "63ecd295c286d3ac841d455ff552238b5a9199154d184b1d55696efc97dbda96"
+      },
+      {
+        "file": "analyses/mopac/benzocaine/conformer-02/benzocaine-conf-02.mop",
+        "SHA256": "d339663feca2639089580ac09686d20498ec3b69edf32a2f0178c880bb313aa3"
+      },
+      {
+        "file": "analyses/mopac/benzocaine/conformer-03/benzocaine-conf-03.mop",
+        "SHA256": "5c8c881e54bfd77fae84ce57b063ba6d071834d827f778fe5870b2ba6ca50c64"
+      },
+      {
+        "file": "analyses/mopac/benzocaine/conformer-04/benzocaine-conf-04.mop",
+        "SHA256": "ccd7eda6b2e50aa25d43d3e8001d582f3953ffc492cc8412549045081181b164"
+      },
+      {
+        "file": "analyses/mopac/benzocaine/conformer-05/benzocaine-conf-05.mop",
+        "SHA256": "cc3b97cfa09b6020696a657b9ddb6701dcf2779e21b8832974a40383010cc40c"
+      },
+      {
+        "file": "analyses/mopac/ethanol/conformer-01/ethanol-conf-01.mop",
+        "SHA256": "599f5f1cbb942db6b99f69ac1d43f24bdc5768455b66a19ad117f91f224aba29"
+      },
+      {
+        "file": "analyses/mopac/ethanol/conformer-02/ethanol-conf-02.mop",
+        "SHA256": "17c6f852c3506c576edaeedc12ee5aa6fe1de994247cd4fd54d8442fdb46f6ee"
+      },
+      {
+        "file": "analyses/mopac/ethanol/conformer-03/ethanol-conf-03.mop",
+        "SHA256": "06b89865a266cd6011d871a2fa5c3747d449ffc249c44dde13bea22281e02fde"
+      },
+      {
+        "file": "analyses/mopac/ethanol/conformer-04/ethanol-conf-04.mop",
+        "SHA256": "52f763e9f9dec5837596f97cc3196b188c608626f3ffb61c4f5592b3d90df11d"
+      },
+      {
+        "file": "analyses/mopac/ethanol/conformer-05/ethanol-conf-05.mop",
+        "SHA256": "cd68b1624beae5b80339f1ffadcd1904f32f1b7d202bb906051c7de549d2cad9"
+      },
+      {
+        "file": "analyses/mopac/ethyl-4-nitrobenzoate/conformer-01/ethyl-4-nitrobenzoate-conf-01.mop",
+        "SHA256": "985f241124e0a4dcea5fe63b2be5f52fbdee44a94bb335b2b3d5f4183c4653ba"
+      },
+      {
+        "file": "analyses/mopac/ethyl-4-nitrobenzoate/conformer-02/ethyl-4-nitrobenzoate-conf-02.mop",
+        "SHA256": "ad12dc20703237adad2fe64480c300cce71a33077a1347acc0e1825e6d968035"
+      },
+      {
+        "file": "analyses/mopac/ethyl-4-nitrobenzoate/conformer-03/ethyl-4-nitrobenzoate-conf-03.mop",
+        "SHA256": "a293d8443832b0139933d8a333170fd0fdb6595b28b98274ec11992bdb7b9dc5"
+      },
+      {
+        "file": "analyses/mopac/ethyl-4-nitrobenzoate/conformer-04/ethyl-4-nitrobenzoate-conf-04.mop",
+        "SHA256": "fc7df934952a22f6242ee49dfe77fcdd6188ef6aae821ef77c766cb2468537c8"
+      },
+      {
+        "file": "analyses/mopac/ethyl-4-nitrobenzoate/conformer-05/ethyl-4-nitrobenzoate-conf-05.mop",
+        "SHA256": "62440b28d88c9ae4562ed069f66c40eccc2a0f59b1b6f5ae8e8e52b04246a298"
+      },
+      {
+        "file": "analyses/mopac/p-aminobenzoic-acid/conformer-01/p-aminobenzoic-acid-conf-01.mop",
+        "SHA256": "8bc91652727b1104734b2fd4cc2259f1ff8b2ee3eea8a17a2384bea28a943bb0"
+      },
+      {
+        "file": "analyses/mopac/p-aminobenzoic-acid/conformer-02/p-aminobenzoic-acid-conf-02.mop",
+        "SHA256": "6244c8932970867737a4db26c6e4e57dcb13bb505e2ea01ccafe511cf8b8a9ce"
+      },
+      {
+        "file": "analyses/mopac/p-aminobenzoic-acid/conformer-03/p-aminobenzoic-acid-conf-03.mop",
+        "SHA256": "505c43ab72021883e91ff34639329aa3e8ce5440a32e9a54aa4c679a421cf61e"
+      },
+      {
+        "file": "analyses/mopac/p-aminobenzoic-acid/conformer-04/p-aminobenzoic-acid-conf-04.mop",
+        "SHA256": "8e3759bf6e630d1a85c4cc4e32a3a724635fdce45230e58ecb6eaf1f7f6f8bbc"
+      },
+      {
+        "file": "analyses/mopac/p-aminobenzoic-acid/conformer-05/p-aminobenzoic-acid-conf-05.mop",
+        "SHA256": "c70eb002cc79f1075dfe33cf15d1f2116c93828d912918b008fdf76b9b5c6b12"
+      },
+      {
+        "file": "analyses/mopac/net-atomic-charges.csv",
+        "SHA256": "8d0a3f47f8ee995dc1a9c6f91b6785de0f963fd2d1a4e8433252a369d0475f8e"
+      }
+    ],
+    "limit": "원시25건과 전하80개·기존 분석/한계 보존. 사용자 결정으로 본문 전하 추가 해석을 생략하며 수행 완료로 표시하지 않는다."
+  },
+  {
+    "item": "EPI7종 MP/BP·문헌·상태",
+    "status": "완료",
+    "evidence_units": [
+      "bonus_epi",
+      "epi_data"
+    ],
+    "files": [
+      {
+        "file": "analyses/bonus/epi/conditions-and-phase.csv",
+        "SHA256": "bfd4bbea3c21e466fc9e409c234941afae105f3e0bb7cf7f386b42bf1a11dd4c"
+      },
+      {
+        "file": "analyses/bonus/epi/properties.csv",
+        "SHA256": "aeb02d8337bdd756aa41d7785038b0a5d4ee43a6a62090c68484ea59f1a8f9f2"
+      },
+      {
+        "file": "analyses/epi-suite/response.json",
+        "SHA256": "672e46699a172b5852276218e9df88764adf344ca630cfed6a4639e7ded5f413"
+      },
+      {
+        "file": "analyses/epi-suite/response.raw.json",
+        "SHA256": "300998a80aab75715c1d1998680bd38a8d0014215e7a680334f3fcb308c21186"
+      },
+      {
+        "file": "analyses/epi-suite/classified-results.json",
+        "SHA256": "f029b58a9d0e3e1896cc430a12838d93c42855273aabe118ffb614561d778401"
+      }
+    ],
+    "limit": ""
+  },
+  {
+    "item": "Visualizer 기존실측·캡처·정성노출",
+    "status": "부분 완료",
+    "evidence_units": [
+      "bonus_visualizer",
+      "visualizer_measurements",
+      "visualizer_home"
+    ],
+    "files": [
+      {
+        "file": "analyses/visualizer/visualizer-measurements.csv",
+        "SHA256": "f2419631a9a67252744a4e1c0dabc112675ff0356a8fbb0fdb0b1957b1ecbd33"
+      },
+      {
+        "file": "analyses/visualizer/structures/route01-ethyl-4-nitrobenzoate-conf1.sdf",
+        "SHA256": "60e537da8ab7a6d75bd938e581161e4471391986cab301226fd5860dfa7354b1"
+      },
+      {
+        "file": "analyses/visualizer/structures/route01-ethyl-4-nitrobenzoate-conf2.sdf",
+        "SHA256": "2ee406d775d4c24445dc480fb277be753a115c19edfb8bf7c5d0533674ff0604"
+      },
+      {
+        "file": "analyses/visualizer/structures/route05-ethanol-conf2.sdf",
+        "SHA256": "5c0b776996d130696cccb083623051516bb279d82d80ef7b17a8247709e2081d"
+      },
+      {
+        "file": "analyses/visualizer/structures/route05-p-aminobenzoic-acid-conf4.sdf",
+        "SHA256": "4f4643cbe0d3450dd77ca6ef204651e159f1de6b854bbff025524312ca785f48"
+      },
+      {
+        "file": "authoring/writer/data/review-only/bonus/sources/V_HOME_13_ethanol_ball_and_stick.png/13_ethanol_ball_and_stick.png",
+        "SHA256": "e2257ba9989699f1c79182934e8fd5375fb24cf197b421cfd4ce2c7e7725fd3f"
+      },
+      {
+        "file": "authoring/writer/data/review-only/bonus/sources/V_HOME_16_ethanol_rotated_stopped.png/16_ethanol_rotated_stopped.png",
+        "SHA256": "bf4ff43ed10861ea5c5dbf7e651be94878f996fea6a31d442cc929bf5ca62923"
+      },
+      {
+        "file": "authoring/writer/data/review-only/bonus/sources/V_HOME_19_paba_ball_and_stick.png/19_paba_ball_and_stick.png",
+        "SHA256": "ff8a95b2ef5a08595b8752ea630367c75b85fec48cb3e2be7b737ca822a5f6ab"
+      },
+      {
+        "file": "authoring/writer/data/review-only/bonus/sources/V_HOME_24_paba_rotated_stopped.png/24_paba_rotated_stopped.png",
+        "SHA256": "29c24f99631d48ad8d2c9c57c866c0d1f8d0d22038cc770dc8ece1dbbe67b18f"
+      },
+      {
+        "file": "authoring/writer/data/review-only/bonus/sources/V_MONITOR_route01-angle-monitor-table.png/route01-angle-monitor-table.png",
+        "SHA256": "61bec9038a65f881eadcfab944f21f8d38e312297225d5f90c30421c96db92bc"
+      },
+      {
+        "file": "authoring/writer/data/review-only/bonus/sources/V_MONITOR_route01-conf2-angle-monitor.png/route01-conf2-angle-monitor.png",
+        "SHA256": "0221359b067ae0787cbf6b8ff8db02092fcbbe11be4c426f0059128035ca775c"
+      },
+      {
+        "file": "authoring/writer/data/review-only/bonus/sources/V_MONITOR_route01-conf2-distance-monitor.png/route01-conf2-distance-monitor.png",
+        "SHA256": "0d68a29165ecd90e778897242cdafce8d964403a4cb8ec2ace94a95c0fc9ff3e"
+      },
+      {
+        "file": "authoring/writer/data/review-only/bonus/sources/V_MONITOR_route01-distance-monitor-table.png/route01-distance-monitor-table.png",
+        "SHA256": "08cc8d0fd4606dd2bcda49862e11fa43d18a85e0a43ca93d051f849e11eb7ab1"
+      },
+      {
+        "file": "authoring/writer/data/review-only/bonus/sources/V_NITRO_IMAGE/route01-conf1-visualizer-open.png",
+        "SHA256": "35c514c1106df4e5c684e7d13e506ba176112624747168a685c733f37d112a83"
+      }
+    ],
+    "limit": "기존 분자 내부4개 측정과 관찰/한계 보존. 분자 간 측정0건. 사용자 결정으로 추가 측정·계산을 생략한다."
+  },
+  {
+    "item": "OpenCode/Pi 동일과거스킬·16기준",
+    "status": "완료",
+    "evidence_units": [
+      "bonus_harness",
+      "harness_style"
+    ],
+    "files": [
+      {
+        "file": "analyses/bonus/harness/errors.csv",
+        "SHA256": "eded479f942de25f53d757c70c2294ea963c16408a96254a1a6c218b14fecc11"
+      },
+      {
+        "file": "analyses/bonus/harness/rubric.csv",
+        "SHA256": "b3a837c578cbb86982684b8927b5488994e6d316894eca0d8b60e27a6ddc4ab0"
+      },
+      {
+        "file": "report/records/historical-skill-and-style.json",
+        "SHA256": "c8e8938c20a7d95c6135db477fc29290e3ac042e27ba4dc5ec8e3184af772040"
+      },
+      {
+        "file": "authoring/writer/data/review-only/bonus/sources/H_MANIFEST/comparison-input-payload-manifest.json",
+        "SHA256": "e6bdd209517ffa4ef1ac6da906252084cc677b3146af215ea1bb245d5b3e86d4"
+      },
+      {
+        "file": "authoring/writer/data/review-only/bonus/sources/H_opencode_metadata.json/metadata.json",
+        "SHA256": "6d352cd658bf316e6cf3d3581256d8381fbf52c2913e29073c89ac941048bd6c"
+      },
+      {
+        "file": "authoring/writer/data/review-only/bonus/sources/H_opencode_request.redacted.json/request.redacted.json",
+        "SHA256": "7a67cd60eb70e5e92762ff64813f37882b1f3fa08bf10f0b7a93da1e00800958"
+      },
+      {
+        "file": "authoring/writer/data/review-only/bonus/sources/H_opencode_response.raw.json/response.raw.json",
+        "SHA256": "40b569630ae0073f477d53cb050bd438f564398505e26c3f3692a352b907ebd0"
+      },
+      {
+        "file": "authoring/writer/data/review-only/bonus/sources/H_pi_metadata.json/metadata.json",
+        "SHA256": "822d4c458f0958a88e66ecbaf52235b64cdf2b79f7f9ccc34249745b23eb2ff1"
+      },
+      {
+        "file": "authoring/writer/data/review-only/bonus/sources/H_pi_request.redacted.json/request.redacted.json",
+        "SHA256": "9dbfe535234bdeef75b12f61516be1d67515c45137e4f8aa01fe0c9b7ed62434"
+      },
+      {
+        "file": "authoring/writer/data/review-only/bonus/sources/H_pi_response.raw.json/response.raw.json",
+        "SHA256": "05477f3d9431b7709258c837ad26a1f1c7ba6367f51ef6e48b405e928fd83efa"
+      }
+    ],
+    "limit": "각1회 사례. 현재 작성 스킬의 일반 성능 비교가 아님."
+  },
+  {
+    "item": "강의 연계",
+    "status": "부분 완료",
+    "evidence_units": [
+      "course_reference"
+    ],
+    "files": [
+      {
+        "file": "references/evidence/current/source-projections.json",
+        "SHA256": "99ffba7a6e93e552300c9afe1bd7ad73a7f907bbebeda6bbec8caedbea246629"
+      }
+    ],
+    "limit": "기존 강의 메모만 제공. 원래 강의 PDF 미제공; 직접 확인했다고 쓰지 않음."
+  },
+  {
+    "item": "선정 이유·공식 약학 출처",
+    "status": "완료",
+    "evidence_units": [
+      "target",
+      "pharmaceutical_role"
+    ],
+    "files": [
+      {
+        "file": "references/pharmaceutical-role.json",
+        "SHA256": "516d3786fb30c9fa8cd1c12a8f85a12ba3dfd6fca255a244671c8c017144c6fb"
+      }
+    ],
+    "limit": ""
+  },
+  {
+    "item": "그림13·그래프·표 코드 및 데이터",
+    "status": "완료",
+    "evidence_units": [],
+    "files": [
+      {
+        "file": "report/assets/13_ethanol_ball_and_stick.png",
+        "SHA256": "e2257ba9989699f1c79182934e8fd5375fb24cf197b421cfd4ce2c7e7725fd3f"
+      },
+      {
+        "file": "report/assets/19_paba_ball_and_stick.png",
+        "SHA256": "ff8a95b2ef5a08595b8752ea630367c75b85fec48cb3e2be7b737ca822a5f6ab"
+      },
+      {
+        "file": "report/assets/epi_properties_draft.png",
+        "SHA256": "383fc1fbbd544a875971e45d42c17d87c73276c30378a1159bd5f9b50bcc304f"
+      },
+      {
+        "file": "report/assets/mopac_conformers_draft.png",
+        "SHA256": "01ce8394e80fe42e60cb7ca16bb95ed7a35f7ad0f16ce63dd17274f10fd43596"
+      },
+      {
+        "file": "report/assets/route-01-step-01-ko.png",
+        "SHA256": "9c11e8ea081456805936dce833733aed2557a95c9d2ab7dd2276aa184aeafffd"
+      },
+      {
+        "file": "report/assets/route-02-step-01-ko.png",
+        "SHA256": "7202872646da0d4462151d7b3936163b1b80f1783292519d4bad8f6a33c5056d"
+      },
+      {
+        "file": "report/assets/route-05-step-01-ko.png",
+        "SHA256": "594c149c4f3f3b31c173181e9e4a1d70d8b5cafd04a077100ce7529fe2e8b0f7"
+      },
+      {
+        "file": "report/assets/route-05-step-02-ko.png",
+        "SHA256": "13d862b0fc79b943900e9a89f51f885925debf6cd906d855ea85585de549096b"
+      },
+      {
+        "file": "report/assets/route_overview_draft.png",
+        "SHA256": "7100bf82d7b03c341933e90036f065159b5ec33aa1415411b8dbc2279113e711"
+      },
+      {
+        "file": "report/assets/target.png",
+        "SHA256": "257f09a109f1e38da95989f42a595f2362a5adb7628c243374e0a3cef439efaa"
+      },
+      {
+        "file": "report/assets/visualizer-route01-conf1-angle.png",
+        "SHA256": "237d787fa970f2be7cbe3532b996dc91d6294473cf9b7ffb5986a323e7c315c1"
+      },
+      {
+        "file": "report/assets/visualizer-route01-conf1-distance.png",
+        "SHA256": "fd36fc545ced9284d5392daed5625e7ddf493e5f9ba91f4be5b006e862a3b44f"
+      },
+      {
+        "file": "report/assets/visualizer-route05-paba-edge.png",
+        "SHA256": "0a8e95cd3184f97c14ca402f78377e3a04084f1dd6717c40265402d320af4e1b"
+      },
+      {
+        "file": "scripts/build_evidence.py",
+        "SHA256": "d4fa3096186bfabb73fa0b459afb83a0eb617a9fe8be18297c3903b40aa55c44"
+      },
+      {
+        "file": "scripts/check_repeatability.py",
+        "SHA256": "344b8399e8fb3bd3751b9f7c5a70ebaaf6cec62111a722935ba868d659064e11"
+      },
+      {
+        "file": "scripts/disk_stock.py",
+        "SHA256": "de5d980a710cf0f9ec6626faa2b0542b7631c1f0b4b64597c49b3360dd01e41a"
+      },
+      {
+        "file": "scripts/draw_routes.py",
+        "SHA256": "f782f64ca38ae7c6e8946c89e82e27dc50e49201478b4296f4a0eea136a895c5"
+      },
+      {
+        "file": "scripts/draw_structures.py",
+        "SHA256": "e0aacf3ad9e6b5b1b5bc250920b2da5bf0dfd13d71905b641cb87da4f03393fd"
+      },
+      {
+        "file": "scripts/predict_conditions.py",
+        "SHA256": "7cd66f8e4d147261e4427c1697c6665434c0e2cc8369d3d9feec341d4b18a31e"
+      },
+      {
+        "file": "scripts/predict_routes.py",
+        "SHA256": "bb9e9fd1261964b8749740b4cfea79bdc80f386035d06582ec4f58d75d3deaf0"
+      },
+      {
+        "file": "scripts/predict_yields.py",
+        "SHA256": "754ca8a4b6f5b0680b61e3443c4128056811895d7530d46b6ba4ad1339b6783d"
+      },
+      {
+        "file": "scripts/preflight_models.py",
+        "SHA256": "0a518de287a339a9579b354113f8450975b6163551e2ea2c05566cea341b55f1"
+      },
+      {
+        "file": "scripts/prepare_additional_analyses.py",
+        "SHA256": "a49b289e9850f2d41cd866ee3180dcb291af3445736542fd8db916dff93b10e9"
+      },
+      {
+        "file": "scripts/prepare_additional_structures.py",
+        "SHA256": "aa24d48751bec78b1cd4d93d351e4720e79b982cd65e2565287d3a48947f7ee4"
+      },
+      {
+        "file": "scripts/prepare_report_figures.py",
+        "SHA256": "e2d8fa7684b9b6b2ddbcfdcbf1410c32034e5483525773884d2703053d7b992f"
+      },
+      {
+        "file": "scripts/prepare_stock_buckets.py",
+        "SHA256": "7bb9294156089e1c4a9df1ebeca708a1182ee9c7c0f4f31c62f695bb30590c5c"
+      },
+      {
+        "file": "scripts/prepare_target.py",
+        "SHA256": "607309b9255485c08b8771afbf9e00178d8ff29bf7de727bfe3c27844a0d167f"
+      },
+      {
+        "file": "scripts/run_mopac_batch.py",
+        "SHA256": "0a091af0583615e99b66bf8e17e2205fe0fe703d9c028641a17c60c3215fa042"
+      },
+      {
+        "file": "scripts/run_pipeline.py",
+        "SHA256": "0e9d682b2bb704cf448b8a009a3db03c9d42e29212bf88cd4e0ff014fe354351"
+      },
+      {
+        "file": "scripts/summarize_mopac.py",
+        "SHA256": "1e844b1f78a2be2f3181e679df4ff6e435b8c7c7726e3a06debfc25243f5aaee"
+      },
+      {
+        "file": "scripts/validate_submission.py",
+        "SHA256": "888dba19586e3bd28c597acb558d942358ca0b65ae47d80f95a5eeeee04b2a5b"
+      },
+      {
+        "file": "scripts/_parrot_worker.py",
+        "SHA256": "31e7131e49082bc70384300a2ceb68762c38af24d0751e92182b1045875d6e9f"
+      },
+      {
+        "file": "scripts/_runtime.py",
+        "SHA256": "252305c639379359b269815108c7f2d5de3c29698cc0a0fcd538f3d195b12cbf"
+      },
+      {
+        "file": "authoring/render_fresh.py",
+        "SHA256": "d6b55b0dbfda3078bb4b799e4e08a7357112eb177c0fefc07547becabd270f9b"
+      },
+      {
+        "file": "authoring/writer/report_pipeline.py",
+        "SHA256": "e1906bf4f1cafefcc8786a5d4277bd6eb61a8267900307b990c3cd6ee94f3111"
+      }
+    ],
+    "limit": ""
+  },
+  {
+    "item": "최신 작성 스킬·프롬프트·조판·검증",
+    "status": "부분 완료",
+    "evidence_units": [],
+    "files": [
+      {
+        "file": "SKILL.md",
+        "SHA256": "205562ea29e64256beb977e9960e06b1c10914c7f2b15c441c08a715dab7a399"
+      },
+      {
+        "file": "authoring/writer/skill/SKILL.md",
+        "SHA256": "4fe5d0999d224ab2de99fa1362b04736b94bd5220aefd90ceca64af1a2c2dd30"
+      },
+      {
+        "file": "authoring/pipeline.py",
+        "SHA256": "4b5dcfecf7f06202dd6d4120cc29acfb6e2871640285d06db28a8d88360bcd68"
+      },
+      {
+        "file": "authoring/writer/fact_contract.py",
+        "SHA256": "20a1c401364d59d97bc273a0e18389611503bac3de6cd91517e70c9aeac4c968"
+      }
+    ],
+    "limit": "오프라인 계약 검증 가능. 최신 스킬의 완전 새 작성 2회 실증은 아직 없음."
+  }
+]

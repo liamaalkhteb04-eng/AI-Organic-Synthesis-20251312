@@ -1,14 +1,16 @@
 [
   {
     "file": "report/20251312_리야마_벤조카인_최종보고서.docx",
-    "original_sha256": "a9caacc9cc0371182f388c541cd09a2c9b19d6b4013ec795043e43f8260b770b",
-    "package_sha256": "a9caacc9cc0371182f388c541cd09a2c9b19d6b4013ec795043e43f8260b770b",
-    "byte_identical": true
+    "baseline22_sha256": "fb996a63c906e98d137efc1108bd19bf19a2d906c72d0801b963d912f60024ef",
+    "package_sha256": "e4436dbaf822e31c7afa9b3106db72e73dd06de15f85c3d84f898f70312f928b",
+    "byte_identical_to_baseline22": false,
+    "authorized_change": "Two complete route02 units replaced by existing Solar sentence; typesetting retains all other scientific content and13captions/images. Original baseline preserved."
   },
   {
     "file": "report/20251312_리야마_벤조카인_최종보고서.pdf",
-    "original_sha256": "878aba8160fe4a1b7f035f64ab5ed08164619912734b4be818a06bbe6355c890",
-    "package_sha256": "878aba8160fe4a1b7f035f64ab5ed08164619912734b4be818a06bbe6355c890",
-    "byte_identical": true
+    "baseline22_sha256": "1a2ebe657a43d8a39cd05d4980bd7fa2debcdc6669e65b96b10e48bc081e1803",
+    "package_sha256": "0ba73960d827d9867d98af7008e03d2257957d23eabf4ead8c4e41ac116c0a00",
+    "byte_identical_to_baseline22": false,
+    "authorized_change": "Two complete route02 units replaced by existing Solar sentence; typesetting retains all other scientific content and13captions/images. Original baseline preserved."
   }
 ]

@@ -1,20 +1,103 @@
 {
-  "prior_project_USD": 1.38590108,
-  "work_accounted_USD_VAT": 0.00043824,
-  "project_cumulative_conservative_USD": 1.38633932,
-  "work_cap_USD_VAT": 0.01,
-  "project_cap_USD": 1.5,
-  "remaining_reserved_USD_VAT": 0,
-  "calls": 1,
+  "prior_project_USD": 1.4650298,
+  "work_accounted_USD_VAT": 0.0063822,
+  "project_cumulative_conservative_USD": 1.59411062,
+  "calls": 3,
   "retries": 0,
-  "status": "PASSED_ONE_SENTENCE_20PAGE_CORRECTION",
   "actual_Console_debit": null,
-  "Paid_with_credits": null,
-  "Postpaid": null,
+  "free_credit_only": true,
   "closed": true,
-  "actual_DOCX_pages": 20,
-  "actual_PDF_pages": 20,
-  "images": 13,
-  "automatic_retries": 0,
-  "repeated_reproducibility_verified": false
+  "receipts": [
+    {
+      "name": "P01-narrative",
+      "started_UTC": "2026-12-19T10:10:08.871665+00:00",
+      "attempts": 1,
+      "retries": 0,
+      "request_SHA256": "a4a7dced3b9cb83f4569629b28fd94c3883a17f89327c540f388fe4b1076b058",
+      "free_credit_only": true,
+      "status": "RECEIVED",
+      "accounted_USD_VAT": 0.00311388,
+      "HTTP_status": 200,
+      "usage": {
+        "prompt_tokens": 4512,
+        "completion_tokens": 1231,
+        "total_tokens": 5743,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "response_SHA256": "6fadcb390eefcd8a57a8111247e31c0b7fda0da785b20385550eb9e8cf6e5af6",
+      "provider_model": "solar-pro4-260806",
+      "ended_UTC": "2026-12-19T10:10:19.987899+00:00"
+    },
+    {
+      "name": "P03-harness-method",
+      "started_UTC": "2026-12-19T10:10:19.996645+00:00",
+      "attempts": 1,
+      "retries": 0,
+      "request_SHA256": "2d4f6d0016531beb68f7af51eecc1cc3852d3768e15a8ebd5c4e63e09386caf3",
+      "free_credit_only": true,
+      "status": "RECEIVED",
+      "accounted_USD_VAT": 0.00126159,
+      "HTTP_status": 200,
+      "usage": {
+        "prompt_tokens": 1859,
+        "completion_tokens": 491,
+        "total_tokens": 2350,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "response_SHA256": "7b3fa155ced1f13a078c08883789d07140153b39014b0f339ca34dc41c1e459c",
+      "provider_model": "solar-pro4-260806",
+      "ended_UTC": "2026-12-19T10:10:24.763526+00:00"
+    },
+    {
+      "name": "P04-limits-style",
+      "started_UTC": "2026-12-19T10:10:24.772139+00:00",
+      "attempts": 1,
+      "retries": 0,
+      "request_SHA256": "addb608903b2143c7dbc6f56956fe0b46690593066880b605ef06a41f6e361cb",
+      "free_credit_only": true,
+      "status": "RECEIVED",
+      "accounted_USD_VAT": 0.00200673,
+      "HTTP_status": 200,
+      "usage": {
+        "prompt_tokens": 2681,
+        "completion_tokens": 850,
+        "total_tokens": 3531,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "response_SHA256": "cef64e3d642162ba6bcfca5521e669c570a4a1324d203b0c4c389d80aa508c65",
+      "provider_model": "solar-pro4-260806",
+      "ended_UTC": "2026-12-19T10:10:31.101308+00:00"
+    }
+  ],
+  "baseline_update_reason": "Includes closed retest A six actual calls; B held; old costs retained."
 }

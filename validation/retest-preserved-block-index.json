@@ -1,0 +1,367 @@
+[
+  {
+    "section": "S01",
+    "kind": "items",
+    "id": "ROUTES",
+    "original_text_SHA256": "2e09cb39fa4e6d3b805605fef95e27b6379961f77f796716a58ec12ece69569c",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S01",
+    "kind": "items",
+    "id": "MAPPING",
+    "original_text_SHA256": "31ee66eb223099728e5fb406472b9f569a51812c9f54c21403e4121ec4062461",
+    "findings": [
+      "M01",
+      "M02"
+    ],
+    "status": "REQUIRES_SCIENTIFIC_REWRITING_OR_SCOPE_REVIEW",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S01",
+    "kind": "items",
+    "id": "SLOTS",
+    "original_text_SHA256": "417b1159349819e2aee2640644d4f05382bf2516ea08ff36927a2458ea15e6b7",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S01",
+    "kind": "items",
+    "id": "SUPPLY",
+    "original_text_SHA256": "aa375b93a2af2be272cb998068d1cdabfb3bf9ac49eba665f43dcf61a12efea3",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S01",
+    "kind": "captions",
+    "id": "SCI-ROUTES",
+    "original_text_SHA256": "b51e507bd88b415ad5b3243ddf2238f4be5e2cd30d054f01d64a4a3a858850b4",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S01",
+    "kind": "captions",
+    "id": "DETAIL-route-01-step-01",
+    "original_text_SHA256": "a36feefd49a5350f6e0968e2d71d560de9b9c45f57e9aa636b6f9adcbc345817",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S01",
+    "kind": "captions",
+    "id": "DETAIL-route-02-step-01",
+    "original_text_SHA256": "1655ad691a60ba507070624da412146a53f078c1d9405bbd3c3df289208920f4",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S01",
+    "kind": "captions",
+    "id": "DETAIL-route-05-step-02",
+    "original_text_SHA256": "3570fe78925f9609f29a19b410d41b43a9f6457b5b75a52b57e206bf2878ce28",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S01",
+    "kind": "captions",
+    "id": "RESTORE-supply",
+    "original_text_SHA256": "d20ae81a40aa7c7fae217372dbe1d736d9483708ebc23b38d1110fe39d4f9a68",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S02",
+    "kind": "items",
+    "id": "Y_TIME",
+    "original_text_SHA256": "c5377e4658400794e3325f9f10213c3bfa879635a58251e66c1ce587b337599b",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S02",
+    "kind": "items",
+    "id": "Y_METHOD",
+    "original_text_SHA256": "ff066010dcdb9e2c015ed033339030306a6f909e26fec87248c4051dfcfa9e13",
+    "findings": [
+      "C04"
+    ],
+    "status": "REQUIRES_SCIENTIFIC_REWRITING_OR_SCOPE_REVIEW",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S02",
+    "kind": "items",
+    "id": "Y_STEPS",
+    "original_text_SHA256": "a3bef4423f071569f9f131a885e3146660ab21a53889a26e29418c1e91894be1",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S02",
+    "kind": "items",
+    "id": "Y_INPUT",
+    "original_text_SHA256": "39dc9b16db5df9c0538460df515262d2b024af1423c67780ac4c73d6e2e26a35",
+    "findings": [
+      "M03"
+    ],
+    "status": "REQUIRES_SCIENTIFIC_REWRITING_OR_SCOPE_REVIEW",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S02",
+    "kind": "items",
+    "id": "Y_EVAL",
+    "original_text_SHA256": "f5f598ae4406df6470afe21e0bd4d92d90e481db8497195d369112fbee12377c",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S02",
+    "kind": "items",
+    "id": "MODEL_FAILURES",
+    "original_text_SHA256": "a12a8509dea0b5c3b33fd89cc236c2923e30356cb96263dfd2719e2a3df532e1",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S03",
+    "kind": "items",
+    "id": "L_PRIMARY",
+    "original_text_SHA256": "a781135fe4886aa929fc59560a2501ad524eafc761c1012bd80c55279ac012a9",
+    "findings": [
+      "M04"
+    ],
+    "status": "REQUIRES_SCIENTIFIC_REWRITING_OR_SCOPE_REVIEW",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S03",
+    "kind": "items",
+    "id": "L_MCMASTER",
+    "original_text_SHA256": "6cbc697cdd31cba935874c0baac52ff5cd17b02a2b84c5696a78fc16fe032f87",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S03",
+    "kind": "items",
+    "id": "L_COURSE",
+    "original_text_SHA256": "d010fbf79ef25a53a90703c7015687ecc04202af68656d438eddbcf02f943174",
+    "findings": [
+      "M05"
+    ],
+    "status": "REQUIRES_SCIENTIFIC_REWRITING_OR_SCOPE_REVIEW",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S04",
+    "kind": "items",
+    "id": "A_EPI",
+    "original_text_SHA256": "32954aa3c96fb0be85537f07b91389035ffa469c6aaaf3d6c8e345d074b3e915",
+    "findings": [
+      "C01"
+    ],
+    "status": "REQUIRES_SCIENTIFIC_REWRITING_OR_SCOPE_REVIEW",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S04",
+    "kind": "items",
+    "id": "A_MOPAC",
+    "original_text_SHA256": "3546cc75c134970af2bec83238d113b23a12a2471a62cbbb22268aa712554936",
+    "findings": [
+      "C02"
+    ],
+    "status": "REQUIRES_SCIENTIFIC_REWRITING_OR_SCOPE_REVIEW",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S04",
+    "kind": "items",
+    "id": "A_VISUAL",
+    "original_text_SHA256": "8bf34b7d25355a96e721a6fb05d9533d1ef7a15bf908a1743c43697e1adf21a9",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S04",
+    "kind": "items",
+    "id": "A_PHASE",
+    "original_text_SHA256": "11373766b8d745f305cf2bbaea14bdae2accb80548b44d5e815059300f2fb2df",
+    "findings": [
+      "C03"
+    ],
+    "status": "REQUIRES_SCIENTIFIC_REWRITING_OR_SCOPE_REVIEW",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S04",
+    "kind": "items",
+    "id": "A_EXPOSURE",
+    "original_text_SHA256": "472d4d52e3b36085ffa4e50cf942a20de0522cf4d62603739a1cc977c9ec7bbd",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S04",
+    "kind": "captions",
+    "id": "SCI-EPI",
+    "original_text_SHA256": "21a319ef71c83e0dd899010f851e5f3dcedfb0974d78bf92fad91579d411165d",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S04",
+    "kind": "captions",
+    "id": "SCI-MOPAC",
+    "original_text_SHA256": "2c2da945712e9fe1438e2dd75cb02743c4020570cabf85317392336eb9923295",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S04",
+    "kind": "captions",
+    "id": "home-19_paba_ball_and_stick",
+    "original_text_SHA256": "84ab828fa932bbeed40f2f351b5f487726e5c71201a747cb4e2b127a0f6ccad0",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S04",
+    "kind": "captions",
+    "id": "home-13_ethanol_ball_and_stick",
+    "original_text_SHA256": "feb9a000bb8b31613616985651e70340fd75b147da7995b750d59e08b2414c29",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S04",
+    "kind": "captions",
+    "id": "RESTORE-distance",
+    "original_text_SHA256": "ba2a558fada44bfbcb8399366505db62d8770530a4085205e0a14e1b5a46054c",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S04",
+    "kind": "captions",
+    "id": "RESTORE-angle",
+    "original_text_SHA256": "7a8cd5c90ed921cd17ec740f9f701340b66ffafb3d961c9456e453925e8e551f",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S04",
+    "kind": "captions",
+    "id": "RESTORE-paba-edge",
+    "original_text_SHA256": "293dbd0065b4a297a7e29936aaf1a8f0c1a4b69b2e3a86b7f246a984730ae172",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S05",
+    "kind": "items",
+    "id": "H_MATCH",
+    "original_text_SHA256": "f5cfaab8b5d3c05405780652d6d6003e044e2bec324a98fd88ee0a55f2f6011f",
+    "findings": [
+      "M06"
+    ],
+    "status": "REQUIRES_SCIENTIFIC_REWRITING_OR_SCOPE_REVIEW",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S05",
+    "kind": "items",
+    "id": "H_DIFF",
+    "original_text_SHA256": "5e7b4baf05e87de81683c80364d4a86bd0a9b8316f73ba06e3d82bb212b046c0",
+    "findings": [
+      "M07"
+    ],
+    "status": "REQUIRES_SCIENTIFIC_REWRITING_OR_SCOPE_REVIEW",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S05",
+    "kind": "items",
+    "id": "H_RUBRIC",
+    "original_text_SHA256": "6eba85fc4e54bfa9422ff18f446bb329a5c208abe986b403057c0c81184e5158",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S06",
+    "kind": "items",
+    "id": "EXECUTIVE",
+    "original_text_SHA256": "9ab9a327a32df09762cbe2500b2f9f119c3f9765fffa1b658309cffde682f2df",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S06",
+    "kind": "items",
+    "id": "INTRO",
+    "original_text_SHA256": "a544e9b2aab435702583c966fbd1986b73d4a082ddccadd717178cad94cab0f4",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S06",
+    "kind": "items",
+    "id": "SELECTION",
+    "original_text_SHA256": "b053cde4be938510aef1f3f49badaa479f652c39bcb0c9abb8c48925ef96350f",
+    "findings": [
+      "Q01"
+    ],
+    "status": "REQUIRES_SCIENTIFIC_REWRITING_OR_SCOPE_REVIEW",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S06",
+    "kind": "items",
+    "id": "CONCLUSION",
+    "original_text_SHA256": "c06abbb824ea7f758ff81d76541a1074d68804d6ca18250ce17432e38c4d8aec",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  },
+  {
+    "section": "S06",
+    "kind": "captions",
+    "id": "old-target",
+    "original_text_SHA256": "d41c39957d5a0d6221ccc0723db46feeee10becd0c66068273765ffd0b6462ea",
+    "findings": [],
+    "status": "NO_DEFINITE_SCIENTIFIC_ERROR_IDENTIFIED_NOT_FINAL_APPROVAL",
+    "scientific_text_changed": false
+  }
+]

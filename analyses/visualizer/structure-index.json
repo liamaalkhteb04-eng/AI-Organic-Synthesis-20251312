@@ -1,0 +1,55 @@
+[
+  {
+    "file": "analyses/visualizer/structures/route01-ethyl-4-nitrobenzoate-conf1.sdf",
+    "SHA256": "60e537da8ab7a6d75bd938e581161e4471391986cab301226fd5860dfa7354b1",
+    "source": "authoring/writer/data/review-only/bonus/sources/V_SDF_route01-ethyl-4-nitrobenzoate-conf1.sdf/route01-ethyl-4-nitrobenzoate-conf1.sdf",
+    "coordinate_change": false,
+    "frame": "separate isolated-molecule frame; not an intermolecular complex"
+  },
+  {
+    "file": "analyses/visualizer/structures/route01-ethyl-4-nitrobenzoate-conf2.sdf",
+    "SHA256": "2ee406d775d4c24445dc480fb277be753a115c19edfb8bf7c5d0533674ff0604",
+    "source": "authoring/writer/data/review-only/bonus/sources/V_SDF_route01-ethyl-4-nitrobenzoate-conf2.sdf/route01-ethyl-4-nitrobenzoate-conf2.sdf",
+    "coordinate_change": false,
+    "frame": "separate isolated-molecule frame; not an intermolecular complex"
+  },
+  {
+    "file": "analyses/visualizer/structures/route05-ethanol-conf2.sdf",
+    "SHA256": "5c0b776996d130696cccb083623051516bb279d82d80ef7b17a8247709e2081d",
+    "source": "authoring/writer/data/review-only/bonus/sources/V_SDF_route05-ethanol-conf2.sdf/route05-ethanol-conf2.sdf",
+    "coordinate_change": false,
+    "frame": "separate isolated-molecule frame; not an intermolecular complex"
+  },
+  {
+    "file": "analyses/visualizer/structures/route05-p-aminobenzoic-acid-conf4.sdf",
+    "SHA256": "4f4643cbe0d3450dd77ca6ef204651e159f1de6b854bbff025524312ca785f48",
+    "source": "authoring/writer/data/review-only/bonus/sources/V_SDF_route05-p-aminobenzoic-acid-conf4.sdf/route05-p-aminobenzoic-acid-conf4.sdf",
+    "coordinate_change": false,
+    "frame": "separate isolated-molecule frame; not an intermolecular complex"
+  },
+  {
+    "file": "analyses/mopac/optimized-structures/acetic-acid-pm7-optimized.sdf",
+    "SHA256": "f2faa8003f62f19a3716438611b6b145fdafdc1eba076410340a40677d3d4e01",
+    "frame": "existing selected optimized single-molecule structure"
+  },
+  {
+    "file": "analyses/mopac/optimized-structures/benzocaine-pm7-optimized.sdf",
+    "SHA256": "20944b8b849fef0fa9d18028b2534c6c3f4a2c0c2287ceaa8621f81bf3434692",
+    "frame": "existing selected optimized single-molecule structure"
+  },
+  {
+    "file": "analyses/mopac/optimized-structures/ethanol-pm7-optimized.sdf",
+    "SHA256": "676c0d9de2c580250fa883267bb50b19a517ec20cb7d0be4e14cd26e62563882",
+    "frame": "existing selected optimized single-molecule structure"
+  },
+  {
+    "file": "analyses/mopac/optimized-structures/ethyl-4-nitrobenzoate-pm7-optimized.sdf",
+    "SHA256": "2f0c163c38c6362d151bde1d39bef5511a8103765b19c77a0c2809b6572e130c",
+    "frame": "existing selected optimized single-molecule structure"
+  },
+  {
+    "file": "analyses/mopac/optimized-structures/p-aminobenzoic-acid-pm7-optimized.sdf",
+    "SHA256": "08b499ed436dca6fcb5c4ea1571f9c7623485896a75321e260799c6f132441f0",
+    "frame": "existing selected optimized single-molecule structure"
+  }
+]

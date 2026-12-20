@@ -26,7 +26,8 @@
         "D13",
         "D14",
         "D18",
-        "D16"
+        "D16",
+        "1"
       ],
       "max_output_tokens": 5500,
       "fragments": [
@@ -70,11 +71,63 @@
       "format": {
         "fragment": "[[BEGIN:<fragment>]]\n...\n[[END:<fragment>]]",
         "required_item": "[[item:<item_id>]]\n실제 본문과 허용 [cite: ID]\n[[/item]]",
-        "table": "[table: ID]",
-        "figure": "[figure: ID]\n\n캡션: Solar가 새로 작성한 한 문단",
+        "table": "No placement marker: code inserts every owned table at layout_plan anchor.",
+        "figure": "[caption: FIGURE_ID]\nSolar-written scientific caption using fact references\n[/caption]. Code places image and caption.",
         "references": "Do not produce a bibliography; code generates canonical entries",
-        "tables": "Only markers. Never reproduce table rows, even if identical."
-      }
+        "tables": "Code-owned automatic placement. Never emit table markers or rows.",
+        "facts": "[fact: alias] or [fact: source_unit#/JSON/pointer]; never retype a literal structure/value.",
+        "page_rule": "No forced page cap; record actual pages and whether assignment20 is met."
+      },
+      "layout_plan": [
+        {
+          "after_item": "ROUTES",
+          "type": "table",
+          "id": "T_ROUTES",
+          "title": "합성 경로 비교"
+        },
+        {
+          "after_item": "ROUTES",
+          "type": "figure",
+          "id": "SCI-ROUTES",
+          "title": ""
+        },
+        {
+          "after_item": "MAPPING",
+          "type": "figure",
+          "id": "DETAIL-route-01-step-01",
+          "title": ""
+        },
+        {
+          "after_item": "MAPPING",
+          "type": "figure",
+          "id": "DETAIL-route-02-step-01",
+          "title": ""
+        },
+        {
+          "after_item": "SLOTS",
+          "type": "table",
+          "id": "T_PARROT",
+          "title": "조건 후보와 원시 슬롯"
+        },
+        {
+          "after_item": "SLOTS",
+          "type": "table",
+          "id": "T_IDENTITIES",
+          "title": "구조 토큰의 검증된 정체성"
+        },
+        {
+          "after_item": "SUPPLY",
+          "type": "figure",
+          "id": "RESTORE-supply",
+          "title": ""
+        },
+        {
+          "after_item": "SUPPLY",
+          "type": "figure",
+          "id": "DETAIL-route-05-step-02",
+          "title": ""
+        }
+      ]
     },
     {
       "id": "S02",
@@ -88,7 +141,8 @@
         "training_input_sample",
         "yield_review_method",
         "yield_review_steps",
-        "yield_review_catalog"
+        "yield_review_catalog",
+        "bonus_harness"
       ],
       "figures": [],
       "allowed_citations": [
@@ -98,7 +152,9 @@
         "20",
         "21",
         "D1",
-        "D16"
+        "D16",
+        "B_H",
+        "1"
       ],
       "max_output_tokens": 4500,
       "fragments": [
@@ -140,6 +196,15 @@
           "required_cites": [
             "21"
           ]
+        },
+        {
+          "id": "MODEL_FAILURES",
+          "question": "실패/한계 사례: 하네스 상태충돌·Pi 내부모순, 조건 필드 미제공, 미검증 공급 간선. 각각 실제 실행 실패·미실행·적용성 한계를 구별.",
+          "required_cites": [
+            "B_H",
+            "D1",
+            "D16"
+          ]
         }
       ],
       "tables": [
@@ -151,11 +216,39 @@
       "format": {
         "fragment": "[[BEGIN:<fragment>]]\n...\n[[END:<fragment>]]",
         "required_item": "[[item:<item_id>]]\n실제 본문과 허용 [cite: ID]\n[[/item]]",
-        "table": "[table: ID]",
-        "figure": "[figure: ID]\n\n캡션: Solar가 새로 작성한 한 문단",
+        "table": "No placement marker: code inserts every owned table at layout_plan anchor.",
+        "figure": "[caption: FIGURE_ID]\nSolar-written scientific caption using fact references\n[/caption]. Code places image and caption.",
         "references": "Do not produce a bibliography; code generates canonical entries",
-        "tables": "Only markers. Never reproduce table rows, even if identical."
-      }
+        "tables": "Code-owned automatic placement. Never emit table markers or rows.",
+        "facts": "[fact: alias] or [fact: source_unit#/JSON/pointer]; never retype a literal structure/value.",
+        "page_rule": "No forced page cap; record actual pages and whether assignment20 is met."
+      },
+      "layout_plan": [
+        {
+          "after_item": "Y_TIME",
+          "type": "table",
+          "id": "T_TIMELINE",
+          "title": "실행·방법 검토·실험 검증의 구분"
+        },
+        {
+          "after_item": "Y_METHOD",
+          "type": "table",
+          "id": "T_MODEL",
+          "title": "모델과 평가·정규화 기록"
+        },
+        {
+          "after_item": "Y_STEPS",
+          "type": "table",
+          "id": "T_YIELDS",
+          "title": "단계별 수율 예측"
+        },
+        {
+          "after_item": "Y_STEPS",
+          "type": "table",
+          "id": "T_REVIEW",
+          "title": "단계별 적용 범위"
+        }
+      ]
     },
     {
       "id": "S03",
@@ -174,7 +267,8 @@
         "22",
         "D1",
         "D9",
-        "D19"
+        "D19",
+        "1"
       ],
       "max_output_tokens": 3000,
       "fragments": [
@@ -210,11 +304,21 @@
       "format": {
         "fragment": "[[BEGIN:<fragment>]]\n...\n[[END:<fragment>]]",
         "required_item": "[[item:<item_id>]]\n실제 본문과 허용 [cite: ID]\n[[/item]]",
-        "table": "[table: ID]",
-        "figure": "[figure: ID]\n\n캡션: Solar가 새로 작성한 한 문단",
+        "table": "No placement marker: code inserts every owned table at layout_plan anchor.",
+        "figure": "[caption: FIGURE_ID]\nSolar-written scientific caption using fact references\n[/caption]. Code places image and caption.",
         "references": "Do not produce a bibliography; code generates canonical entries",
-        "tables": "Only markers. Never reproduce table rows, even if identical."
-      }
+        "tables": "Code-owned automatic placement. Never emit table markers or rows.",
+        "facts": "[fact: alias] or [fact: source_unit#/JSON/pointer]; never retype a literal structure/value.",
+        "page_rule": "No forced page cap; record actual pages and whether assignment20 is met."
+      },
+      "layout_plan": [
+        {
+          "after_item": "L_PRIMARY",
+          "type": "table",
+          "id": "T_LITERATURE",
+          "title": "문헌별 조건·수율 비교"
+        }
+      ]
     },
     {
       "id": "S04",
@@ -254,7 +358,8 @@
         "B_V",
         "18",
         "19",
-        "22"
+        "22",
+        "1"
       ],
       "max_output_tokens": 5000,
       "fragments": [
@@ -308,23 +413,96 @@
       "format": {
         "fragment": "[[BEGIN:<fragment>]]\n...\n[[END:<fragment>]]",
         "required_item": "[[item:<item_id>]]\n실제 본문과 허용 [cite: ID]\n[[/item]]",
-        "table": "[table: ID]",
-        "figure": "[figure: ID]\n\n캡션: Solar가 새로 작성한 한 문단",
+        "table": "No placement marker: code inserts every owned table at layout_plan anchor.",
+        "figure": "[caption: FIGURE_ID]\nSolar-written scientific caption using fact references\n[/caption]. Code places image and caption.",
         "references": "Do not produce a bibliography; code generates canonical entries",
-        "tables": "Only markers. Never reproduce table rows, even if identical."
-      }
+        "tables": "Code-owned automatic placement. Never emit table markers or rows.",
+        "facts": "[fact: alias] or [fact: source_unit#/JSON/pointer]; never retype a literal structure/value.",
+        "page_rule": "No forced page cap; record actual pages and whether assignment20 is met."
+      },
+      "layout_plan": [
+        {
+          "after_item": "A_EPI",
+          "type": "table",
+          "id": "T_EPI",
+          "title": "순물질 물성: 모델·DB·문헌"
+        },
+        {
+          "after_item": "A_EPI",
+          "type": "figure",
+          "id": "SCI-EPI",
+          "title": ""
+        },
+        {
+          "after_item": "A_MOPAC",
+          "type": "table",
+          "id": "T_MOPAC",
+          "title": "동일 분자 내 생성열 비교"
+        },
+        {
+          "after_item": "A_MOPAC",
+          "type": "figure",
+          "id": "SCI-MOPAC",
+          "title": ""
+        },
+        {
+          "after_item": "A_VISUAL",
+          "type": "table",
+          "id": "T_VISUALIZER",
+          "title": "실제 분자 내부 측정"
+        },
+        {
+          "after_item": "A_VISUAL",
+          "type": "figure",
+          "id": "RESTORE-distance",
+          "title": ""
+        },
+        {
+          "after_item": "A_VISUAL",
+          "type": "figure",
+          "id": "RESTORE-angle",
+          "title": ""
+        },
+        {
+          "after_item": "A_PHASE",
+          "type": "table",
+          "id": "T_PHASE",
+          "title": "문헌별 혼합물·후처리 상태"
+        },
+        {
+          "after_item": "A_EXPOSURE",
+          "type": "figure",
+          "id": "home-19_paba_ball_and_stick",
+          "title": ""
+        },
+        {
+          "after_item": "A_EXPOSURE",
+          "type": "figure",
+          "id": "home-13_ethanol_ball_and_stick",
+          "title": ""
+        },
+        {
+          "after_item": "A_EXPOSURE",
+          "type": "figure",
+          "id": "RESTORE-paba-edge",
+          "title": ""
+        }
+      ]
     },
     {
       "id": "S05",
       "name": "하네스 사례 비교",
       "source_units": [
         "additional_run_metadata",
-        "bonus_harness"
+        "bonus_harness",
+        "harness_style"
       ],
       "figures": [],
       "allowed_citations": [
         "D8",
-        "B_H"
+        "B_H",
+        "1",
+        "P_STYLE"
       ],
       "max_output_tokens": 2300,
       "fragments": [
@@ -340,14 +518,14 @@
         },
         {
           "id": "H_DIFF",
-          "question": "system/user byte, roles/container/assistant 차이는 무엇이며 하네스 해석을 어떻게 제한하는가?",
+          "question": "요청 역할·컨테이너 및 문맥 구성 차이를 해석한다. request assistant context와 실제 response content는 별개다. 정확한 바이트 수는 코드 표에 맡긴다.",
           "required_cites": [
             "D8"
           ]
         },
         {
           "id": "H_RUBRIC",
-          "question": "과거 스킬 버전/해시 식별과 동일16항목 충족·부분·누락·미충족 수, 실행상태 오류·인용·문체 차이 및각1회 한계를 설명. 현재 스킬의 성능평가로 확대하지 않음.",
+          "question": "동일 기준의 판정 차이, 오류·인용·문체 및 각 1회 사례의 한계를 해석한다. 정확한 기준별 판정·합계는 코드 표가, 과거 스킬 버전·해시는 재현 부록이 제공한다. 현재 스킬 성능으로 확대하지 않는다.",
           "required_cites": [
             "B_H"
           ]
@@ -355,16 +533,46 @@
       ],
       "tables": [
         "T_HARNESS",
-        "T_HARNESS_SCORE"
+        "T_HARNESS_SCORE",
+        "T_HARNESS_COUNTS",
+        "T_HARNESS_STYLE"
       ],
       "format": {
         "fragment": "[[BEGIN:<fragment>]]\n...\n[[END:<fragment>]]",
         "required_item": "[[item:<item_id>]]\n실제 본문과 허용 [cite: ID]\n[[/item]]",
-        "table": "[table: ID]",
-        "figure": "[figure: ID]\n\n캡션: Solar가 새로 작성한 한 문단",
+        "table": "No placement marker: code inserts every owned table at layout_plan anchor.",
+        "figure": "[caption: FIGURE_ID]\nSolar-written scientific caption using fact references\n[/caption]. Code places image and caption.",
         "references": "Do not produce a bibliography; code generates canonical entries",
-        "tables": "Only markers. Never reproduce table rows, even if identical."
-      }
+        "tables": "Code-owned automatic placement. Never emit table markers or rows.",
+        "facts": "[fact: alias] or [fact: source_unit#/JSON/pointer]; never retype a literal structure/value.",
+        "page_rule": "No forced page cap; record actual pages and whether assignment20 is met."
+      },
+      "layout_plan": [
+        {
+          "after_item": "H_MATCH",
+          "type": "table",
+          "id": "T_HARNESS",
+          "title": "하네스 실제 요청 차이"
+        },
+        {
+          "after_item": "H_RUBRIC",
+          "type": "table",
+          "id": "T_HARNESS_SCORE",
+          "title": "동일 기준별 하네스 비교"
+        },
+        {
+          "after_item": "H_RUBRIC",
+          "type": "table",
+          "id": "T_HARNESS_COUNTS",
+          "title": "동일16기준 판정 수"
+        },
+        {
+          "after_item": "H_RUBRIC",
+          "type": "table",
+          "id": "T_HARNESS_STYLE",
+          "title": "기존 실제 응답의 문체와 구성"
+        }
+      ]
     },
     {
       "id": "S06",
@@ -377,7 +585,9 @@
         "checkpoint_eval",
         "yield_review_steps",
         "bonus_epi",
-        "bonus_visualizer"
+        "bonus_visualizer",
+        "pharmaceutical_role",
+        "model_execution_status"
       ],
       "figures": [
         "old-target"
@@ -398,53 +608,94 @@
         "4",
         "5",
         "6",
-        "7"
+        "7",
+        "PHARM"
       ],
-      "max_output_tokens": 2000,
+      "max_output_tokens": 4200,
       "fragments": [
         "S06.INTRO",
         "S06.CONCLUSION"
       ],
       "items": [
         {
+          "id": "EXECUTIVE",
+          "question": "첫 페이지 핵심 결과와 우선 검토 경로를 근거 수준에 따라 요약. 예측과 문헌 실험 수율을 구분.",
+          "required_cites": [
+            "18",
+            "19",
+            "D16"
+          ]
+        },
+        {
           "id": "INTRO",
-          "question": "표적·사용자 선정·근거 수준별 핵심 결과를 간결히 소개.",
+          "question": "약학적 용도·구조 특징을 설명. 내부 선정 경위나 개인적 동기를 쓰지 않음.",
           "required_cites": [
             "1",
-            "2",
-            "3",
-            "4",
-            "5",
-            "6",
-            "7"
+            "PHARM"
+          ]
+        },
+        {
+          "id": "SELECTION",
+          "question": "국소 마취 용도, para 아미노/에틸 에스터 구조 및 환원·N-아세틸 탈보호·에스터화의 교육적 비교 가치. 개인적 사유·사용자 지정·작성 지시는 쓰지 않음.",
+          "required_cites": [
+            "1",
+            "PHARM",
+            "D1"
           ]
         },
         {
           "id": "CONCLUSION",
-          "question": "확인된 결과에서 조건부 우선 검토와 그 근거·한계·추가 확인을 독립적으로 판단. 예측 순위만으로 결론 내리지 않음.",
+          "question": "확인된 결과에서 조건부 우선 검토와 그 근거·한계·추가 확인을 독립적으로 판단. 예측 순위만으로 결론 내리지 않음. route-02는 N-아세틸 탈보호이며 기존 에틸 에스터 보존 변환이다. 에틸 에스터 생성 반응으로 서술하지 않는다. route-05 에스터화 실험 절차와 미검증 공급 단계를 구분한다. 세 경로의 장단점과 실험에서 확인할 선택성·조건·수율 정의를 연결한다.",
           "required_cites": [
             "18",
             "D16"
           ]
         }
       ],
-      "tables": [],
+      "tables": [
+        "T_TARGET",
+        "T_EXECUTION"
+      ],
       "format": {
         "fragment": "[[BEGIN:<fragment>]]\n...\n[[END:<fragment>]]",
         "required_item": "[[item:<item_id>]]\n실제 본문과 허용 [cite: ID]\n[[/item]]",
-        "table": "[table: ID]",
-        "figure": "[figure: ID]\n\n캡션: Solar가 새로 작성한 한 문단",
+        "table": "No placement marker: code inserts every owned table at layout_plan anchor.",
+        "figure": "[caption: FIGURE_ID]\nSolar-written scientific caption using fact references\n[/caption]. Code places image and caption.",
         "references": "Do not produce a bibliography; code generates canonical entries",
-        "tables": "Only markers. Never reproduce table rows, even if identical."
+        "tables": "Code-owned automatic placement. Never emit table markers or rows.",
+        "facts": "[fact: alias] or [fact: source_unit#/JSON/pointer]; never retype a literal structure/value.",
+        "page_rule": "No forced page cap; record actual pages and whether assignment20 is met."
       },
       "fragment_item_ownership": {
         "S06.INTRO": [
-          "INTRO"
+          "EXECUTIVE",
+          "INTRO",
+          "SELECTION"
         ],
         "S06.CONCLUSION": [
           "CONCLUSION"
         ]
-      }
+      },
+      "layout_plan": [
+        {
+          "after_item": "INTRO",
+          "type": "table",
+          "id": "T_EXECUTION",
+          "title": "모델 역할과 실제 실행 범위"
+        },
+        {
+          "after_item": "INTRO",
+          "type": "table",
+          "id": "T_TARGET",
+          "title": "검증된 목표 물질 입력"
+        },
+        {
+          "after_item": "INTRO",
+          "type": "figure",
+          "id": "old-target",
+          "title": ""
+        }
+      ]
     }
   ],
   "assembly_order": [
@@ -469,15 +720,15 @@
     "VAT": 0.1,
     "cached_discount_applied": false,
     "source": "https://www.upstage.ai/pricing/api",
-    "checked_date": "2026-12-15",
+    "checked_date": "2026-12-19",
     "use_conservative_headline_not_discount": true,
     "note": "공식 headline 보수단가; 할인/캐시 미적용, 실행시 재확인"
   },
-  "project_cap_USD": 1.5,
+  "project_cap_USD": 2.0,
   "current_stage_allows_calls": false,
   "body_parrot_rule": "rank<=3 or route01 rank4; full60 preserved in CSV. Selection fixed before any new generation.",
   "semantic_limit": "Item presence/citation/slot table integrity can be tested offline. Free scientific meaning and source support require independent review; no keyword matching is scientific proof.",
-  "page_limit": 20,
+  "page_limit": null,
   "required_figure_count": 13,
   "word_budgets": {
     "S01": 1300,
@@ -485,6 +736,112 @@
     "S03": 650,
     "S04": 1600,
     "S05": 500,
-    "S06": 550
-  }
+    "S06": 1400
+  },
+  "fact_layout_contract": "fixed-facts-layout-v2",
+  "required_reference_ids": [
+    "1",
+    "18",
+    "19",
+    "2",
+    "D1",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "16",
+    "D11",
+    "D16",
+    "D13",
+    "D12",
+    "D14",
+    "8",
+    "21",
+    "B_H",
+    "22",
+    "17",
+    "D6",
+    "B_E",
+    "D5",
+    "D7",
+    "B_V",
+    "D8",
+    "P_STYLE",
+    "PHARM"
+  ],
+  "reference_number_map": {
+    "1": "1",
+    "18": "2",
+    "19": "3",
+    "2": "4",
+    "D1": "5",
+    "3": "6",
+    "4": "7",
+    "5": "8",
+    "6": "9",
+    "7": "10",
+    "16": "11",
+    "D11": "12",
+    "D16": "13",
+    "D13": "14",
+    "D12": "15",
+    "D14": "16",
+    "8": "17",
+    "21": "18",
+    "B_H": "19",
+    "22": "20",
+    "17": "21",
+    "D6": "22",
+    "B_E": "23",
+    "D5": "24",
+    "D7": "25",
+    "B_V": "26",
+    "D8": "27",
+    "P_STYLE": "28",
+    "PHARM": "29",
+    "9": "30",
+    "10": "31",
+    "11": "32",
+    "12": "33",
+    "13": "34",
+    "14": "35",
+    "15": "36",
+    "D2": "37",
+    "D3": "38",
+    "D4": "39",
+    "D9": "40",
+    "D10": "41",
+    "D15": "42",
+    "D18": "43",
+    "D19": "44",
+    "20": "45"
+  },
+  "display_titles": {
+    "EXECUTIVE": "핵심 결과와 권장 경로",
+    "INTRO": "물질과 분석 범위",
+    "SELECTION": "물질 선정 이유",
+    "ROUTES": "합성 경로 비교",
+    "MAPPING": "원자 매핑과 결합 변화",
+    "SLOTS": "조건 후보와 물질 식별",
+    "SUPPLY": "에탄올 공급 가지",
+    "Y_TIME": "실행과 검토의 구분",
+    "Y_METHOD": "수율 예측 방법",
+    "Y_STEPS": "단계별 적용 가능성",
+    "Y_INPUT": "입력과 실제 실행 설정",
+    "Y_EVAL": "모델 성능과 한계",
+    "L_PRIMARY": "직접 환원 문헌 비교",
+    "L_MCMASTER": "에스터화 실험 절차",
+    "L_COURSE": "강의와의 연결",
+    "A_EPI": "EPI 물성 추정",
+    "A_MOPAC": "MOPAC 배좌 분석",
+    "A_VISUAL": "Visualizer 실제 관찰",
+    "A_PHASE": "물질 상태와 문헌값 오차",
+    "A_EXPOSURE": "반응 중심의 정성적 노출",
+    "H_MATCH": "하네스 비교 조건",
+    "H_DIFF": "실제 실행 차이",
+    "H_RUBRIC": "16개 기준 비교",
+    "CONCLUSION": "종합 결론과 실험 확인 사항"
+  },
+  "authoring_protocol": "short-facts-v3"
 }

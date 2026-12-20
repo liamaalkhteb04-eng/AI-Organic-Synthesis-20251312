@@ -1,0 +1,44 @@
+{
+  "pass": true,
+  "checked": [
+    {
+      "file": "README.md",
+      "Git_filter_preserves_bytes": true
+    },
+    {
+      "file": "SKILL.md",
+      "Git_filter_preserves_bytes": true
+    },
+    {
+      "file": "authoring/pipeline.py",
+      "Git_filter_preserves_bytes": true
+    },
+    {
+      "file": "authoring/writer/fact_contract.py",
+      "Git_filter_preserves_bytes": true
+    },
+    {
+      "file": "authoring/writer/data/evidence-units.json",
+      "Git_filter_preserves_bytes": true
+    },
+    {
+      "file": "references/pharmaceutical-role.json",
+      "Git_filter_preserves_bytes": true
+    },
+    {
+      "file": "references/model-execution-status.json",
+      "Git_filter_preserves_bytes": true
+    },
+    {
+      "file": "report/20251312_리야마_벤조카인_최종보고서.docx",
+      "Git_filter_preserves_bytes": true
+    },
+    {
+      "file": "report/20251312_리야마_벤조카인_최종보고서.pdf",
+      "Git_filter_preserves_bytes": true
+    }
+  ],
+  "commit_created": false,
+  "remote_hash_verified": false,
+  "scope": "Read-only clean-filter equivalence; remote upload not performed."
+}

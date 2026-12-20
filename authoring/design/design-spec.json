@@ -1,0 +1,11 @@
+{
+  "scope": "Offline layout implementation; all new scientific prose/captions remain Solar-only.",
+  "theme": {"font": "Malgun Gothic", "body_pt": 11.5, "body_line_pt": 16.5, "caption_pt": 10.5, "caption_line_pt": 14, "table_pt": 10.5, "table_line_pt": 14, "title_pt": 20, "heading1_pt": 15, "heading2_pt": 13, "heading3_pt": 11.5, "ink": "17365D", "caption_color": "006C70", "table_header": "EEF2F4", "margins_cm": {"left": 2, "right": 2, "top": 1.6, "bottom": 1.6}},
+  "first_page": {"new_science_owner": "Solar", "slots": ["executive_summary", "recommended_route", "evidence_limit", "selection_rationale"], "rule": "No user instructions, API state, hashes, internal IDs or checkpoint paths in report prose."},
+  "citations": {"display": "numeric by first appearance", "full_internal_ids_and_source_hashes": "separate reproducibility materials", "meaning_links_preserved": true},
+  "tables": {"route_decision": "fixed facts from three-route matrix plus separately validated Solar interpretation cells", "no_split_rows": true, "repeat_headers": true, "numeric_cells_no_sign_wrap": true, "long_paths_and_full_precision": "reproducibility annex only", "raw_values_preserved": true},
+  "figures": {"original_count": 13, "original_bytes_preserved": true, "new_generated_molecular_images": false, "viewports": "image-layout.json", "annotations": "vector atom labels linked to existing GUI/SDF identity; not measurements", "new_graphs": "none: route decision table and existing3 scientific overview/plots sufficient"},
+  "page_policy": {"review_limit": null, "record_actual_pages": true, "assignment20_is_informational_only": true, "no_font_shrinking_to_fit": true},
+  "carry_from20page": ["Korean-first narrative", "three-route overview and structure detail", "blue/teal hierarchy", "graph-caption grouping", "conditional synthesis conclusion"],
+  "improve_from21page": ["remove user/task instructions through targeted Solar editing", "clinical and chemical selection rationale", "early recommendation", "source-linked evidence matrix", "no metadata in prose", "enlarged molecular viewports", "consistent typography and table widths"]
+}

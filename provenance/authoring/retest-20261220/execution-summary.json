@@ -1,0 +1,46 @@
+{
+  "binding": {
+    "writer_skill_SHA256": "7c5db835e3b5c81ef1dc159b27243d98bf306c6f17424b21fffd4b81f42aab6a",
+    "writer_bundle_SHA256": "f665cb342d51231bb656589eac22d331547b83d4141e2636554755f1447fe7f7",
+    "input_SHA256": "16162aeb47a6007c29f4b0d7dd8f96aeefca9acd9f2762662b3a417c6bca3086",
+    "requests": {
+      "S01.json": "380181c997525ff4ca22197e1ca610e62cb124d428b473e55f3ec04e94d44e15",
+      "S02.json": "81dd5e976b69235f6212ac9050a4bb7354282bcb15d4a460d644c1f877f09856",
+      "S03.json": "573499bfec8c99d1ce3c91e220b57f8027f65e5f2220c6c81d85c49e93a1d51a",
+      "S04.json": "cfd87350e090427dc369541cbb1b64c7c49766c8e9b5d5d38babf382995a04ba",
+      "S05.json": "e318af17baeee3c3917c8fa560290a2cc14725d1e81f9fc49325b3adb38eaeb7",
+      "S06.json": "4bb5ad715b7a6ea1244fdb1c7a446db23624d749721e632b08640dc011d75db1"
+    },
+    "responses": {
+      "S01.json": "0445b175d8806784a8e06a6703a00db592c9cfbe81867aaa80c87186f15e01fd",
+      "S02.json": "fa34e2c700ef83967d37025f64ad057831fccbd1cdb58fa344acd6017cf35136",
+      "S03.json": "33dee45c2d51c9aedcf7d32d8582d27b633851912edf8991b5634b5c4bc72d4c",
+      "S04.json": "e43c927e5664559690cc5f5099b753546053c4c69429c0be7acb3676e1537c56",
+      "S05.json": "a56ab6f37db15f37bdfc2a8fe04e525f49a13c35452e94e66bb9f9e87c3aa0cd",
+      "S06.json": "a8be5bc2a29cfb1a9516ec5339b52479b39474548769117b94fa2ed8d9c08e5d"
+    }
+  },
+  "summary": {
+    "reproduction_success": false,
+    "A_calls": 6,
+    "B_calls": 0,
+    "major_findings": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07"
+    ],
+    "trial_cost_USD_VAT_conservative": 0.0423159,
+    "project_cumulative_USD_conservative": 1.59411062,
+    "actual_Console_debit": null,
+    "new_DOCX_PDF": false,
+    "old_22_page_final_preserved": true,
+    "GitHub_pushes": 0
+  },
+  "raw_responses_location": "Preserved privately with the local reproduction trial. Failed draft prose is excluded from the submission package.",
+  "protocol": "six independent section requests; no retries; B held",
+  "source": "real recorded executions, not synthetic tests"
+}
