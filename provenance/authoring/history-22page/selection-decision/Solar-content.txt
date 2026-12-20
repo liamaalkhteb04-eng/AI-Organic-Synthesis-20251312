@@ -1,0 +1,63 @@
+{
+  "blocks": {
+    "SELECTION": {
+      "text": "벤조카인(Benzocaine, C9H11NO2) 선정은 이 보고서 실행에서 사용자가 표적을 지정한 사실에 기반하며 [cite: D1] [cite: D11], 그 대상은 벤조카인이다. 선정 이유를 개인적 동기와 혼동하지 않기 위해, 구조 비교와 세 경로 비교는 “왜 이 분자를 골랐는가”의 주관적 동기가 아니라, 기능기와 합성 전략을 대조할 수 있다는 분석 근거로만 다룬다. 표적은 파라 위치에 아미노기, 에스터 위치에 에틸기를 갖는 C9H11NO2 구조를 가지며 [cite: 1], 이 기능기 배치는 직접 환원 경로와 에스터화 경로에서 서로 다른 반응성 논점을 만든다. 직접 환원 경로는 니트로기를 아미노기로 바꾸는 단일 변환에 집중되고 [cite: 18] [cite: 19], 다른 경로는 아미노기 노출이나 에스터 형성 단계를 분리해 볼 수 있게 한다. 따라서 선정 근거는 사용자 지정 사실과, 구조·경로를 교육적으로 비교할 수 있다는 점에 한정되며, 그 외의 동기는 생성하지 않는다.",
+      "claim_sources": [
+        {"claim": "벤조카인(Benzocaine, C9H11NO2) 선정은 이 보고서 실행에서 사용자가 표적을 지정한 사실에 기반하며 [cite: D1] [cite: D11], 그 대상은 벤조카인이다.", "source": "D1", "location": "Route, condition and yield report-evidence output"},
+        {"claim": "선정 이유를 개인적 동기와 혼동하지 않기 위해, 구조 비교와 세 경로 비교는 “왜 이 분자를 골랐는가”의 주관적 동기가 아니라, 기능기와 합성 전략을 대조할 수 있다는 분석 근거로만 다룬다.", "source": "D11", "location": "User-provided target selection provenance for this report run; not a model inference."},
+        {"claim": "표적은 파라 위치에 아미노기, 에스터 위치에 에틸기를 갖는 C9H11NO2 구조를 가지며 [cite: 1], 이 기능기 배치는 직접 환원 경로와 에스터화 경로에서 서로 다른 반응성 논점을 만든다.", "source": "1", "location": "Benzocaine identity, formula and structure identifier"},
+        {"claim": "직접 환원 경로는 니트로기를 아미노기로 바꾸는 단일 변환에 집중되고 [cite: 18] [cite: 19], 다른 경로는 아미노기 노출이나 에스터 형성 단계를 분리해 볼 수 있게 한다.", "source": "18", "location": "Direct ethyl p-nitrobenzoate to benzocaine experiment, procedure, and reported isolated yield"},
+        {"claim": "직접 환원 경로는 니트로기를 아미노기로 바꾸는 단일 변환에 집중되고 [cite: 18] [cite: 19], 다른 경로는 아미노기 노출이나 에스터 형성 단계를 분리해 볼 수 있게 한다.", "source": "19", "location": "Direct hydrogenation experiment, patent Example IV conditions and reported yield"},
+        {"claim": "따라서 선정 근거는 사용자 지정 사실과, 구조·경로를 교육적으로 비교할 수 있다는 점에 한정되며, 그 외의 동기는 생성하지 않는다.", "source": "D11", "location": "User-provided target selection provenance for this report run; not a model inference."}
+      ]
+    },
+    "CONCLUSION": {
+      "text": "확인된 결과에서 우선적으로 검토할 수 있는 것은 직접 환원 실험 문헌이다. Org. Synth. Procedure 1은 ethyl p-nitrobenzoate를 출발물질로 수소화 촉매 환원을 통해 benzocaine을 얻는 절차를 제시하며, 보고된 분리 수율은 이론량의 약 91–100% 범위, 융점은 89–90 °C이다 [cite: 18]. US 3,037,046 Example IV는 Rh–alumina 촉매와 benzene 용매, 약 60 °C, 30 psig 조건에서 이론상 약 100%의 수율을 보고하고 융점은 86–87 °C로 기록한다 [cite: 19]. 두 문헌은 모두 직접 경로 [fact: reaction_route_01_step_01]과 같은 니트로→아미노 환원 골격을 공유하지만, 촉매·용매·온도·압력·작업법이 다르므로 하나의 절차로 합쳐 말할 수 없다. 반면 경로 탐색에서 제시된 [fact: reaction_route_01_step_01]의 예측 수율은 [fact: yield_route_01_step_01]로 기록되나, 이는 검증된 실험 수율이 아니라 예측값이며 조건도 입력에 없다 [cite: D16]. [fact: reaction_route_02_step_01]과 [fact: reaction_route_05_step_02] 역시 구조적으로는 각각 N-아세틸 탈보호와 에스터화 골격으로 읽히지만, 탈보호 선택성·에스터화 조건·스케일·분리 수율의 실험 검증은 확인되지 않았다 [cite: D16]. 따라서 조건부 우선 검토는 직접 실험 문헌에 두되, 예측 수율과 검색 경로를 그 실험 수율의 근거로 사용하지 않는 것이다. 한계는 문헌 간 조건 차이, Example IV의 수율 정의 불명확성, 그리고 모델·검색 결과의 미검증 상태에 있다. 추가 확인으로는 동일 촉매·용매·온도·압력에서의 독립 실험, 수율 정의(분리/분석/전환)의 명시, 그리고 탈아세틸화·에스터화 하위 변환의 조건별 검증이 필요하다 [cite: D16].",
+      "claim_sources": [
+        {"claim": "확인된 결과에서 우선적으로 검토할 수 있는 것은 직접 환원 실험 문헌이다.", "source": "18", "location": "Direct ethyl p-nitrobenzoate to benzocaine experiment, procedure, and reported isolated yield"},
+        {"claim": "Org. Synth. Procedure 1은 ethyl p-nitrobenzoate를 출발물질로 수소화 촉매 환원을 통해 benzocaine을 얻는 절차를 제시하며, 보고된 분리 수율은 이론량의 약 91–100% 범위, 융점은 89–90 °C이다 [cite: 18].", "source": "18", "location": "Direct ethyl p-nitrobenzoate to benzocaine experiment, procedure, and reported isolated yield"},
+        {"claim": "US 3,037,046 Example IV는 Rh–alumina 촉매와 benzene 용매, 약 60 °C, 30 psig 조건에서 이론상 약 100%의 수율을 보고하고 융점은 86–87 °C로 기록한다 [cite: 19].", "source": "19", "location": "Direct hydrogenation experiment, patent Example IV conditions and reported yield"},
+        {"claim": "두 문헌은 모두 직접 경로 [fact: reaction_route_01_step_01]과 같은 니트로→아미노 환원 골격을 공유하지만, 촉매·용매·온도·압력·작업법이 다르므로 하나의 절차로 합쳐 말할 수 없다.", "source": "18", "location": "Direct ethyl p-nitrobenzoate to benzocaine experiment, procedure, and reported isolated yield"},
+        {"claim": "두 문헌은 모두 직접 경로 [fact: reaction_route_01_step_01]과 같은 니트로→아미노 환원 골격을 공유하지만, 촉매·용매·온도·압력·작업법이 다르므로 하나의 절차로 합쳐 말할 수 없다.", "source": "19", "location": "Direct hydrogenation experiment, patent Example IV conditions and reported yield"},
+        {"claim": "반면 경로 탐색에서 제시된 [fact: reaction_route_01_step_01]의 예측 수율은 [fact: yield_route_01_step_01]로 기록되나, 이는 검증된 실험 수율이 아니라 예측값이며 조건도 입력에 없다 [cite: D16].", "source": "D16", "location": "수율 모델 적용성 검토와 원시 실행 대조"},
+        {"claim": "[fact: reaction_route_02_step_01]과 [fact: reaction_route_05_step_02] 역시 구조적으로는 각각 N-아세틸 탈보호와 에스터화 골격으로 읽히지만, 탈보호 선택성·에스터화 조건·스케일·분리 수율의 실험 검증은 확인되지 않았다 [cite: D16].", "source": "D16", "location": "수율 모델 적용성 검토와 원시 실행 대조"},
+        {"claim": "따라서 조건부 우선 검토는 직접 실험 문헌에 두되, 예측 수율과 검색 경로를 그 실험 수율의 근거로 사용하지 않는 것이다.", "source": "D16", "location": "수율 모델 적용성 검토와 원시 실행 대조"},
+        {"claim": "한계는 문헌 간 조건 차이, Example IV의 수율 정의 불명확성, 그리고 모델·검색 결과의 미검증 상태에 있다.", "source": "19", "location": "Direct hydrogenation experiment, patent Example IV conditions and reported yield"},
+        {"claim": "추가 확인으로는 동일 촉매·용매·온도·압력에서의 독립 실험, 수율 정의(분리/분석/전환)의 명시, 그리고 탈아세틸화·에스터화 하위 변환의 조건별 검증이 필요하다 [cite: D16].", "source": "D16", "location": "수율 모델 적용성 검토와 원시 실행 대조"}
+      ]
+    },
+    "EXECUTIVE": {
+      "text": "이 보고서의 표적은 사용자가 지정한 벤조카인(Benzocaine, C9H11NO2)이며 [cite: D1] [cite: D11] [cite: 1], 국소·구강 마취 용도로 사용되는 에틸 4-아미노벤조에이트이다 [cite: PHARM]. 세 경로(직접 환원 route-01, N-아세틸 탈보호 route-02, 에스터화 route-05)를 비교할 때, 실험 문헌이 확인된 경로는 route-01뿐이고, route-02와 route-05의 핵심 변환은 이 보고서에서 실험적으로 검증되지 않았다 [cite: D16]. 따라서 우선 검토 대상은 route-01의 직접 환원 실험 문헌이며, Org. Synth. Procedure 1은 91–100% 범위의 분리 수율과 89–90 °C 융점을, US 3,037,046 Example IV는 약 100% 이론 수율과 86–87 °C 융점을 보고한다 [cite: 18] [cite: 19]. 다만 두 문헌은 촉매·용매·온도·압력·작업법이 달라 하나의 절차로 합칠 수 없고, Example IV의 수율 정의도 분리 수율인지 분석 수율인지 명시되지 않았다 [cite: 19]. 경로 탐색에서 나온 예측 수율(예: route-01 step-01의 82.95%)은 검증된 실험값이 아니며 조건도 입력에 없으므로, 이를 실험 성공의 근거로 쓰지 않는다 [cite: D16]. 결론적으로, 현재 근거로 우선할 수 있는 것은 직접 환원 실험 문헌에 한정되며, 예측 수율과 검색 경로는 참고 정보로만 다룬다. 추가 확인으로는 동일 조건 독립 실험, 수율 정의 명시, 그리고 탈아세틸화·에스터화 하위 변환의 조건별 검증이 필요하다 [cite: D16].",
+      "claim_sources": [
+        {"claim": "이 보고서의 표적은 사용자가 지정한 벤조카인(Benzocaine, C9H11NO2)이며 [cite: D1] [cite: D11] [cite: 1], 국소·구강 마취 용도로 사용되는 에틸 4-아미노벤조에이트이다 [cite: PHARM].", "source": "D1", "location": "Route, condition and yield report-evidence output"},
+        {"claim": "이 보고서의 표적은 사용자가 지정한 벤조카인(Benzocaine, C9H11NO2)이며 [cite: D1] [cite: D11] [cite: 1], 국소·구강 마취 용도로 사용되는 에틸 4-아미노벤조에이트이다 [cite: PHARM].", "source": "D11", "location": "User-provided target selection provenance for this report run; not a model inference."},
+        {"claim": "이 보고서의 표적은 사용자가 지정한 벤조카인(Benzocaine, C9H11NO2)이며 [cite: D1] [cite: D11] [cite: 1], 국소·구강 마취 용도로 사용되는 에틸 4-아미노벤조에이트이다 [cite: PHARM].", "source": "1", "location": "Benzocaine identity, formula and structure identifier"},
+        {"claim": "이 보고서의 표적은 사용자가 지정한 벤조카인(Benzocaine, C9H11NO2)이며 [cite: D1] [cite: D11] [cite: 1], 국소·구강 마취 용도로 사용되는 에틸 4-아미노벤조에이트이다 [cite: PHARM].", "source": "PHARM", "location": "DailyMed benzocaine solution label, Active Ingredient / Purpose / Uses / Route, lines169–181: ingredient, purpose, uses; lines284–289: topical route"},
+        {"claim": "세 경로(직접 환원 route-01, N-아세틸 탈보호 route-02, 에스터화 route-05)를 비교할 때, 실험 문헌이 확인된 경로는 route-01뿐이고, route-02와 route-05의 핵심 변환은 이 보고서에서 실험적으로 검증되지 않았다 [cite: D16].", "source": "D16", "location": "수율 모델 적용성 검토와 원시 실행 대조"},
+        {"claim": "따라서 우선 검토 대상은 route-01의 직접 환원 실험 문헌이며, Org. Synth. Procedure 1은 91–100% 범위의 분리 수율과 89–90 °C 융점을, US 3,037,046 Example IV는 약 100% 이론 수율과 86–87 °C 융점을 보고한다 [cite: 18] [cite: 19].", "source": "18", "location": "Direct ethyl p-nitrobenzoate to benzocaine experiment, procedure, and reported isolated yield"},
+        {"claim": "따라서 우선 검토 대상은 route-01의 직접 환원 실험 문헌이며, Org. Synth. Procedure 1은 91–100% 범위의 분리 수율과 89–90 °C 융점을, US 3,037,046 Example IV는 약 100% 이론 수율과 86–87 °C 융점을 보고한다 [cite: 18] [cite: 19].", "source": "19", "location": "Direct hydrogenation experiment, patent Example IV conditions and reported yield"},
+        {"claim": "다만 두 문헌은 촉매·용매·온도·압력·작업법이 달라 하나의 절차로 합칠 수 없고, Example IV의 수율 정의도 분리 수율인지 분석 수율인지 명시되지 않았다 [cite: 19].", "source": "19", "location": "Direct hydrogenation experiment, patent Example IV conditions and reported yield"},
+        {"claim": "경로 탐색에서 나온 예측 수율(예: route-01 step-01의 82.95%)은 검증된 실험값이 아니며 조건도 입력에 없으므로, 이를 실험 성공의 근거로 쓰지 않는다 [cite: D16].", "source": "D16", "location": "수율 모델 적용성 검토와 원시 실행 대조"},
+        {"claim": "결론적으로, 현재 근거로 우선할 수 있는 것은 직접 환원 실험 문헌에 한정되며, 예측 수율과 검색 경로는 참고 정보로만 다룬다.", "source": "D16", "location": "수율 모델 적용성 검토와 원시 실행 대조"},
+        {"claim": "추가 확인으로는 동일 조건 독립 실험, 수율 정의 명시, 그리고 탈아세틸화·에스터화 하위 변환의 조건별 검증이 필요하다 [cite: D16].", "source": "D16", "location": "수율 모델 적용성 검토와 원시 실행 대조"}
+      ]
+    }
+  },
+  "relocated_metadata": [],
+  "unresolved": [],
+  "route_interpretation_rows": [
+    {
+      "route_id": "route-01",
+      "advantages": "직접 환원 경로(route-01)는 니트로→아미노 변환 하나로 벤조카인에 도달하므로 단계 수가 가장 적고, 실제 실험 문헌(Org. Synth. Procedure 1, US 3,037,046 Example IV)이 존재한다 [cite: 18] [cite: 19]. 이 때문에 세 경로 중 실험 근거 수준이 가장 높다.",
+      "limitations": "문헌 두 건은 촉매(PtO2 대 Rh–alumina), 용매(95% 알코올 대 benzene), 온도(미기재 대 약 60 °C), 압력(미기재 대 30 psig), 후처리법이 서로 달라 하나의 표준 절차로 합칠 수 없다 [cite: 18] [cite: 19]. 또한 Example IV의 수율은 약 100% 이론으로 표기되지만 분리 수율인지 분석 수율인지 명시되지 않아 해석이 제한된다 [cite: 19].",
+      "evidence_level": "실험 문헌이 있는 유일한 경로이므로, 세 경로 중 실험 근거 수준이 가장 높다. 다만 문헌 간 조건 차이와 Example IV의 수율 정의 불명확성은 남는다 [cite: 18] [cite: 19].",
+      "priority": "세 경로 중 우선 검토 대상으로 가장 적합하다. 이유는 실험 문헌 존재와 단계 수 최소화에 있으며, 예측 수율이나 모델 점수를 근거로 올린 것은 아니다 [cite: 18] [cite: 19] [cite: D16].",
+      "experimental_checks": "동일 촉매·용매·온도·압력에서의 독립 재현, 수율 정의(분리/분석/전환)의 명시, 그리고 Org. Synth. Procedure 1의 압력 표기(다이어그램의 3 atm 표기와 본문 미기재) 정리가 필요하다 [cite: 18] [cite: 19]."
+    },
+    {
+      "route_id": "route-02",
+      "advantages": "N-아세틸 탈보호 경로(route-02)는 아미노기 노출 단계를 다른 출발물질(에틸 4-아세타미도벤조에이트)에서 분리해 볼 수 있어, 보호기 전략과 탈보호 선택성을 교육적으로 비교하기 좋다 [cite: D1].",
+      "limitations": "이 보고서에서 동일한 에틸 에스터 골격을 가진 N-아세틸 탈보호 실험 문헌은 확인되지 않았고, 탈보호 선택성·조건·스케일·분리 수율의 검증도 없다 [cite: D16]. Parrot 조건 후보도 구조·역할이 불완전하여 실험 조건으로 바로 확정하지 못한다 [cite: D18].",
+      "evidence_level": "실험 문헌 검증이 없는 경로다. 구조적으로는 N-아세틸 탈보호 골격으로 읽히지만, 실제 실험 성공 근거로 사용할 수 없다 [cite: D16].",
+      "priority": "현재 근거만으로는 우선 실험 경로로 보기 어렵다. 교육적 비교나 조건 탐색의 참고 대상으로는 의미가 있으나, 실험 우선순위는 route-01보다 낮다 [cite: D16].",
+      "experimental_checks": "탈보호 시약·용매·온도·시간·당량과 분리 수율, 그리고 에스터 결합이 유지되는지 여부를 조건별로 확인해야 한다. 이 보고서의 예측

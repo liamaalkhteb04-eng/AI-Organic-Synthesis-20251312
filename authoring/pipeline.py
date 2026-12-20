@@ -14,7 +14,7 @@ class StageError(RuntimeError):pass
 def require(ok,message):
  if not ok:raise StageError(message)
 def code_hash():
- paths=[HERE/'pipeline.py',HERE/'render_fresh.py',HERE/'figure_layout.py',HERE/'word_export.ps1']+sorted((HERE/'design').glob('*.json'))
+ paths=[HERE/'pipeline.py',HERE/'render_fresh.py',HERE/'figure_layout.py',HERE/'word_export.ps1',HERE/'mopac_provenance.py',HERE/'history_audit.py']+sorted((HERE/'design').glob('*.json'))
  return hashlib.sha256(json.dumps({p.name:sha(p) for p in paths},sort_keys=True).encode()).hexdigest()
 def identity(path):
  v=load(path);reference=load(HERE.parent/'inputs/benzocaine.json')
@@ -24,6 +24,9 @@ def identity(path):
  require(v.get('name') in ['Benzocaine','benzocaine','벤조카인'],'IDENTITY: name mismatch')
  return v
 def model_source_check():
+ if writer._ACTIVE_OVERLAY:
+  writer.evidence_modes.verify_frozen(writer._ACTIVE_OVERLAY)
+  return {'source':'explicit frozen model-run overlay','source_hashes':writer._ACTIVE_OVERLAY['source_file_hashes'],'selected_step_count':4,'matched_to_writer_units':True,'stored_predictions_used':False,'supplements':writer._ACTIVE_OVERLAY['stored_supplements']}
  run=HERE/'writer/data/model-run';e=load(run/'report-evidence.json')
  require(load(run/'input.json')==e['target'],'MODEL_TARGET: evidence target mismatch')
  for name,expected in e['source_hashes'].items():
@@ -38,10 +41,12 @@ def model_source_check():
 def snapshot(run):
  files=[run/'bundle.json',run/'input.json',run/'table-manifest.json',run/'candidate.NOT-VERIFIED.md']
  files+=sorted((run/'requests').glob('*.json'))+sorted((run/'responses').glob('*.json'))
+ files += [run/'source-mode.json']+sorted((run/'frozen-evidence').glob('*.json'))
  files+=sorted((run/'tables').glob('*'))+sorted((run/'data/assets').glob('*'))
  return {'writer_bundle_SHA256':writer.bundle_hash(),'orchestrator_SHA256':code_hash(),
          'files':{p.relative_to(run).as_posix():sha(p) for p in files}}
 def verify_prepared(run):
+ configure_source(run)
  identity(run/'input.json')
  model_source_check()
  cost=load(run/'cost-and-limits.json')
@@ -59,13 +64,40 @@ def verify_prepared(run):
    if source.is_file():
     target=run/'provenance'/folder/source.relative_to(HERE/'writer/data'/folder)
     require(target.is_file() and sha(target)==sha(source),'REVIEW_SOURCE_CHANGED: '+str(target.relative_to(run)))
- units=load(HERE/'writer/data/evidence-units.json')
+ units=writer.context_data(load(HERE/'writer/config.json'))[0]
  for source in (run/'provenance/units').glob('*.json'):
   require(load(source)==units[source.stem],'REVIEW_UNIT_CHANGED: '+source.stem)
  return cost
-def prepare(inp,run):
- target=identity(inp);modelcheck=model_source_check();config=load(HERE/'writer/config.json')
+def configure_source(run):
+ writer.activate_overlay(None)
+ mode=load(run/'source-mode.json') if (run/'source-mode.json').exists() else {'mode':'stored-evidence'}
+ if mode['mode']=='model-run':
+  path=run/'frozen-evidence/overlay.json'
+  require(path.is_file() and sha(path)==mode['overlay_SHA256'],'MODEL_RUN_OVERLAY_CHANGED')
+  writer.activate_overlay(load(path))
+ elif mode['mode']!='stored-evidence':raise StageError('UNKNOWN_SOURCE_MODE')
+ from mopac_provenance import audit as audit_mopac
+ result=audit_mopac(HERE.parent);require(result['pass'],'MOPAC_PUBLIC_PROVENANCE: '+str(result['errors']))
+
+def prepare(inp,run,source_mode='stored-evidence',model_run=None):
+ writer.activate_overlay(None)
+ target=identity(inp);config=load(HERE/'writer/config.json')
+ require(source_mode in ['stored-evidence','model-run'],'UNKNOWN_SOURCE_MODE')
+ if source_mode=='model-run':
+  require(model_run is not None,'MODEL_RUN_PATH_REQUIRED_NO_FALLBACK')
+  source=Path(model_run).resolve();require(not run.resolve().is_relative_to(source) and not source.is_relative_to(run.resolve()),'MODEL_RUN_OUTPUT_MUST_BE_SEPARATE')
+  overlay=writer.evidence_modes.read_run(source,load(HERE/'writer/data/evidence-units.json'),load(HERE.parent/'configs/model-assets.lock.json'))
+  writer.activate_overlay(overlay)
+ else:require(model_run is None,'MODEL_RUN_PATH_WITH_STORED_MODE_REJECTED')
+ from mopac_provenance import audit as audit_mopac
+ reviewed=audit_mopac(HERE.parent);require(reviewed['pass'],'MOPAC_PUBLIC_PROVENANCE: '+str(reviewed['errors']))
+ modelcheck=model_source_check()
  cost=writer.prepare(run,config)
+ mode={'mode':source_mode,'inference_performed_by_authoring':False,'silent_prediction_fallback':False}
+ if writer._ACTIVE_OVERLAY:
+  save(run/'frozen-evidence/overlay.json',writer._ACTIVE_OVERLAY)
+  mode['overlay_SHA256']=sha(run/'frozen-evidence/overlay.json')
+ save(run/'source-mode.json',mode)
  save(run/'input.json',target);save(run/'orchestrator.json',{'code_SHA256':code_hash(),'mode':'OFFLINE_PREPARATION','calls':0})
  # The fixed evidence has a separate hash contract; do not overwrite mismatching historical runs.
  save(run/'fact-audit.json',{'source_bundle_SHA256':writer.bundle_hash(),'target':target,
@@ -89,7 +121,7 @@ def numeric_inventory(run):
   # JSON keys / short fact aliases are protocol, not numerical scientific claims.
   if text.lstrip().startswith('{'):
    decoded=json.loads(text)
-   text='\n'.join(str(value) for group in ['items','captions'] for value in decoded.get(group,{}).values())
+   text='\n'.join(str(value.get('text','') if isinstance(value,dict) else value) for group in ['items','captions'] for value in decoded.get(group,{}).values())
   for i,line in enumerate(text.splitlines(),1):
    # SMILES, IDs, references and table/figure markers are not numerical scientific assertions.
    no_code=re.sub(r'`[^`]+`|\[(?:fact|cite|table|figure):[^\]]+\]|\[\[.*?\]\]','',line)
@@ -170,6 +202,8 @@ def main():
  p=argparse.ArgumentParser(description=__doc__);sub=p.add_subparsers(dest='command',required=True)
  for name in ['prepare','run']:
   a=sub.add_parser(name);a.add_argument('--input',type=Path,required=True);a.add_argument('--out',type=Path,required=True)
+  a.add_argument('--source-mode',choices=['stored-evidence','model-run'],default='stored-evidence')
+  a.add_argument('--model-run',type=Path)
   if name=='run':a.add_argument('--execute',action='store_true');a.add_argument('--approval',type=Path);a.add_argument('--reviewer',type=Path)
  a=sub.add_parser('finish');a.add_argument('--out',type=Path,required=True);a.add_argument('--review',type=Path,required=True)
  a=sub.add_parser('audit');a.add_argument('--out',type=Path,required=True)
@@ -179,7 +213,7 @@ def main():
    if args.command=='run':require(args.execute and args.approval,'NETWORK_DISABLED: run requires explicit --execute and exact-bundle approval; use prepare offline')
    require(not run.exists(),'OUTPUT_EXISTS: choose a fresh output folder')
    require(not run.is_relative_to(HERE/'writer'),'OUTPUT_LOCATION: do not write inside fixed writer inputs')
-   cost=prepare(args.input,run)
+   cost=prepare(args.input,run,args.source_mode,args.model_run)
    if args.command=='prepare':print(json.dumps(cost,ensure_ascii=False));return
    live(run,args.approval)
    if args.reviewer:

@@ -1,0 +1,31 @@
+{
+  "blocks": {
+    "INTRO": "벤조카인[C9H11NO2, PubChem CID 2337]은 국소 마취제로 쓰이는 para-아미노·에틸 카복실레이트 에스터 화합물이다[cite:1]. 본 보고서는 저장된 실제 역합성 결과(AiZynthFinder), 저장된 조건 후보(Parrot), 저장된 Yield-BERT 예측(rxn_yields)을 문헌 실험과 구분하며, 미실행 시스템(SynthEx, ASKCOS)과 학습 회귀기 없이 지문 라이브러리로만 사용된 DRFP를 실행된 수율 모델로 취급하지 않는다[cite:2][cite:3][cite:4][cite:5][cite:6][cite:7]. EPI는 순물질 물성 추정, MOPAC은 고립분자 배좌 비교, Visualizer는 기존 관찰 유지로 한정한다[cite:D5][cite:D6][cite:D7].",
+    "SELECTION": "벤조카인의 국소 마취 용도와 para-아미노·에틸 에스터 구조를 교육적으로 비교하기 위해 세 경로를 선정한다[cite:1][cite:PHARM]. 니트로기 환원(route-01), N-아세틸 탈보호(route-02), 에스터화 및 에탄올 공급 가지(route-05)는 각각 작용기 변환의 출발점과 반응 유형을 대조한다[cite:D1].",
+    "EXECUTIVE": "실험 문헌이 확인된 직접 환원 경로(route-01)를 우선 검토 대상으로 본다. OrgSyn의 PtO2 수소화와 특허 Example IV의 Rh-벤젠 조건은 서로 다른 촉매·용매·압력·온도이며, 보고된 수율 정의도 분리해 읽어야 한다[cite:18][cite:19]. route-05의 에스터화 실험 절차는 존재하지만 아세트산→에탄올 공급 단계와 전체 수율은 검증되지 않았다[cite:22][cite:D16].",
+    "CONCLUSION": "세 경로 중 실험 문헌이 직접 연결된 route-01을 우선 검토 대상으로 본다. OrgSyn은 PtO2, 95% 알코올, 수소 3당량 흡수로 약 91–100%의 질량 수율을 보고했고, 특허 Example IV는 Rh-알루미나, 벤젠, 약 60°C, 30 psig에서 약 100%의 이론 수율을 언급한다[cite:18][cite:19]. 두 문헌은 촉매·용매·온도·압력·보고 기준이 다르므로 조건을 합치거나 단일 수율로 정리하지 않는다[cite:18][cite:19]. route-02는 N-아세틸 탈보호로 단계 수는 1이지만, 제공된 검토 범위 안에서 정확한 에틸 에스터 생성 실험 기록이 확인되지 않는다[cite:D16]. route-05는 에스터화 실험 절차가 존재하나 아세트산→에탄올 공급 단계의 실험 기록과 전체 수율 검증이 없어 전체 경로를 검증된 합성으로 단정하지 않는다[cite:22][cite:D1][cite:D16]. 예측 수율 순서(route-01 82.95%, route-02 77.70%, route-05 step-01 77.59%·step-02 79.80%)는 저장된 Yield-BERT 예측이며 실험 성공 순위로 단정하지 않는다[cite:D1][cite:D16]. Parrot 조건 후보와 AiZynthFinder 역합성 결과는 저장된 실제 출력이고, SynthEx·ASKCOS는 미실행, DRFP는 학습 회귀기 없는 지문 라이브러리로 수율 모델로 취급하지 않는다[cite:2][cite:3][cite:4][cite:5][cite:6][cite:7]. EPI 순물질 추정 녹는점은 벤조카인 66.17°C, ethyl 4-nitrobenzoate 80.66°C이며 문헌값(벤조카인 89–90°C, ethyl 4-nitrobenzoate 57°C)과 차이가 있다[cite:D6][cite:18]. MOPAC은 고립분자 배좌 비교만 수행했고 속도·장벽·수율 예측은 하지 않으며, Visualizer는 기존 두 문단과 내부 측정 4건을 유지하고 새 분자 간 구조·거리·각도·SAS·장벽은 없다[cite:D5][cite:D7]. 하네스는 과거 동일 스킬의 각 1회 실행과 16개 기준 비교이며 현재 스킬 성능평가가 아니다[cite:B_H].",
+    "route_rows": [
+      {
+        "route_id": "route-01",
+        "advantages": "실험 문헌이 직접 연결된 1단계 니트로기 환원 경로이다.",
+        "limitations": "OrgSyn과 특허는 촉매·용매·온도·압력·보고 기준이 달라 조건을 합칠 수 없다.",
+        "priority": "실험 문헌이 확인된 직접 환원 경로를 우선 검토한다.",
+        "experimental_checks": "PtO2/95% 알코올 수소화와 Rh-벤젠 수소화의 온도·압력·수소 당량·분리 기준을 각각 확인한다."
+      },
+      {
+        "route_id": "route-02",
+        "advantages": "N-아세틸 탈보호로 단계 수가 1인 개념적 경로이다.",
+        "limitations": "제공된 검토 범위에서 정확한 에틸 에스터 생성 실험 기록이 확인되지 않는다.",
+        "priority": "실험 확인이 부족하므로 우선 검토 대상에서 뒤로 둔다.",
+        "experimental_checks": "Ethyl 4-acetamidobenzoate 탈보호 후 벤조카인 분리·수율·순도를 문헌에서 재확인한다."
+      },
+      {
+        "route_id": "route-05",
+        "advantages": "McMaster 실험 절차가 존재하는 에스터화 단계를 포함한다.",
+        "limitations": "아세트산→에탄올 공급 단계와 전체 수율은 검증되지 않았다.",
+        "priority": "에스터화 절차는 참고하되 전체 공급 경로는 미검증으로 구분한다.",
+        "experimental_checks": "PABA 에탄올 에스터화 조건과 공급 단계 실험 기록을 별도로 확인한다."
+      }
+    ]
+  }
+}

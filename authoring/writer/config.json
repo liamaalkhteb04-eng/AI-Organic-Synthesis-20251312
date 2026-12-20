@@ -43,21 +43,21 @@
         },
         {
           "id": "MAPPING",
-          "question": "N10-C13 경계와 조각 내부 결합·수소1→2의 차이는? 그래프 차이와 전자이동 설명을 구분.",
+          "question": "전후 그래프에서 경계 부착 소실과 조각 내부 변화의 해석 범위는 무엇인가? 정확한 원자 표기는 코드의 매핑 표에 맡기고 메커니즘 관찰과 구분한다.",
           "required_cites": [
             "D13"
           ]
         },
         {
           "id": "SLOTS",
-          "question": "원시 후보 rank/slot, BF3 reagent2와 구조 이름·실험 역할은 어떻게 구분하는가?",
+          "question": "조건 후보 순위와 슬롯의 의미를 해석하고, 구조 정체성과 검증되지 않은 실험 역할을 구분한다. 정확한 토큰·슬롯 값은 코드 표에 맡긴다.",
           "required_cites": [
             "D12"
           ]
         },
         {
           "id": "SUPPLY",
-          "question": "route05 raw tree와 가공 precursor flag 및 미검증 공급 간선은 무엇을 뜻하는가?",
+          "question": "저장 재고 플래그와 경로의 공급 가지가 갖는 의미 및 한계를 해석한다. 코드가 고정한 재고 상태를 뒤집거나 미확인을 실패로 바꾸지 않는다.",
           "required_cites": [
             "D14"
           ]
@@ -66,7 +66,8 @@
       "tables": [
         "T_ROUTES",
         "T_PARROT",
-        "T_IDENTITIES"
+        "T_IDENTITIES",
+        "T_MAPPING"
       ],
       "format": {
         "fragment": "[[BEGIN:<fragment>]]\n...\n[[END:<fragment>]]",
@@ -90,6 +91,12 @@
           "type": "figure",
           "id": "SCI-ROUTES",
           "title": ""
+        },
+        {
+          "after_item": "MAPPING",
+          "type": "table",
+          "id": "T_MAPPING",
+          "title": "원시 매핑의 원소·원자 번호와 결합 차이"
         },
         {
           "after_item": "MAPPING",
@@ -127,7 +134,8 @@
           "id": "DETAIL-route-05-step-02",
           "title": ""
         }
-      ]
+      ],
+      "output_protocol": "structured-blocks-v4"
     },
     {
       "id": "S02",
@@ -185,14 +193,15 @@
         },
         {
           "id": "Y_INPUT",
-          "question": "input_truncated=false와 입력 토큰수, 현재 기본값과 당시 설정을 구분.",
+          "question": "코드 표가 보여주는 입력 길이, 잘림 여부, 저장 설정과 현재 기본값의 구분이 적용성 검토에 주는 의미를 설명한다. 수치나 설정값을 반복하지 않는다.",
           "required_cites": [
-            "D1"
+            "D1",
+            "D16"
           ]
         },
         {
           "id": "Y_EVAL",
-          "question": "저장 R2의 평가 대상과 벤조카인 단계별 검증의 차이는?",
+          "question": "저장된 회귀 평가의 대상과 벤조카인 단계별 검증의 차이, 평가값의 해석 한계를 설명한다. 지표 수치는 코드 표에 맡긴다.",
           "required_cites": [
             "21"
           ]
@@ -248,7 +257,8 @@
           "id": "T_REVIEW",
           "title": "단계별 적용 범위"
         }
-      ]
+      ],
+      "output_protocol": "structured-blocks-v4"
     },
     {
       "id": "S03",
@@ -318,7 +328,8 @@
           "id": "T_LITERATURE",
           "title": "문헌별 조건·수율 비교"
         }
-      ]
+      ],
+      "output_protocol": "structured-blocks-v4"
     },
     {
       "id": "S04",
@@ -487,7 +498,8 @@
           "id": "RESTORE-paba-edge",
           "title": ""
         }
-      ]
+      ],
+      "output_protocol": "structured-blocks-v4"
     },
     {
       "id": "S05",
@@ -511,21 +523,21 @@
       "items": [
         {
           "id": "H_MATCH",
-          "question": "OpenCode/Pi의 동일한 모델·설정과 각 실행 사례의 범위는?",
+          "question": "동일 과거 모델·설정에서 수행한 두 사례의 비교 범위를 설명한다. 요청 구성과 실제 응답은 서로 다른 대상이다. 세부 값은 코드 표에 맡긴다.",
           "required_cites": [
             "D8"
           ]
         },
         {
           "id": "H_DIFF",
-          "question": "요청 역할·컨테이너 및 문맥 구성 차이를 해석한다. request assistant context와 실제 response content는 별개다. 정확한 바이트 수는 코드 표에 맡긴다.",
+          "question": "요청 역할·컨테이너·문맥의 차이를 해석한다. 두 사례 모두 실제 응답이 존재한다. 요청 assistant 역할이 없는 경우를 실제 응답 부재로 바꾸지 않는다.",
           "required_cites": [
             "D8"
           ]
         },
         {
           "id": "H_RUBRIC",
-          "question": "동일 기준의 판정 차이, 오류·인용·문체 및 각 1회 사례의 한계를 해석한다. 정확한 기준별 판정·합계는 코드 표가, 과거 스킬 버전·해시는 재현 부록이 제공한다. 현재 스킬 성능으로 확대하지 않는다.",
+          "question": "고정 기준의 판정·인용·문체 차이와 각 한 번의 사례라는 한계를 해석한다. 합계는 코드 표에 맡기고 과거 스킬 비교를 현재 스킬 성능으로 확대하지 않는다.",
           "required_cites": [
             "B_H"
           ]
@@ -535,7 +547,8 @@
         "T_HARNESS",
         "T_HARNESS_SCORE",
         "T_HARNESS_COUNTS",
-        "T_HARNESS_STYLE"
+        "T_HARNESS_STYLE",
+        "T_HARNESS_ROLES"
       ],
       "format": {
         "fragment": "[[BEGIN:<fragment>]]\n...\n[[END:<fragment>]]",
@@ -555,6 +568,12 @@
           "title": "하네스 실제 요청 차이"
         },
         {
+          "after_item": "H_MATCH",
+          "type": "table",
+          "id": "T_HARNESS_ROLES",
+          "title": "하네스의 요청 역할과 컨테이너"
+        },
+        {
           "after_item": "H_RUBRIC",
           "type": "table",
           "id": "T_HARNESS_SCORE",
@@ -572,7 +591,8 @@
           "id": "T_HARNESS_STYLE",
           "title": "기존 실제 응답의 문체와 구성"
         }
-      ]
+      ],
+      "output_protocol": "structured-blocks-v4"
     },
     {
       "id": "S06",
@@ -609,9 +629,10 @@
         "5",
         "6",
         "7",
-        "PHARM"
+        "PHARM",
+        "16"
       ],
-      "max_output_tokens": 4200,
+      "max_output_tokens": 7000,
       "fragments": [
         "S06.INTRO",
         "S06.CONCLUSION"
@@ -650,11 +671,117 @@
             "18",
             "D16"
           ]
+        },
+        {
+          "id": "DEC_01_ADV",
+          "question": "지정 경로 route-01의 장점만 간결하게 해석한다. 수치·구조·원자 표시는 코드가 제공한다. 이 칸에 다른 경로의 반응 유형을 부여하지 않는다.",
+          "required_cites": [
+            "18",
+            "D16"
+          ],
+          "route_scope": "route-01"
+        },
+        {
+          "id": "DEC_01_LIMIT",
+          "question": "지정 경로 route-01의 한계만 간결하게 해석한다. 수치·구조·원자 표시는 코드가 제공한다. 이 칸에 다른 경로의 반응 유형을 부여하지 않는다.",
+          "required_cites": [
+            "18",
+            "D16"
+          ],
+          "route_scope": "route-01"
+        },
+        {
+          "id": "DEC_01_PRIORITY",
+          "question": "지정 경로 route-01의 실험 우선순위와 근거만 간결하게 해석한다. 수치·구조·원자 표시는 코드가 제공한다. 이 칸에 다른 경로의 반응 유형을 부여하지 않는다.",
+          "required_cites": [
+            "18",
+            "D16"
+          ],
+          "route_scope": "route-01"
+        },
+        {
+          "id": "DEC_01_CHECK",
+          "question": "지정 경로 route-01의 추가 확인 사항만 간결하게 해석한다. 수치·구조·원자 표시는 코드가 제공한다. 이 칸에 다른 경로의 반응 유형을 부여하지 않는다.",
+          "required_cites": [
+            "18",
+            "D16"
+          ],
+          "route_scope": "route-01"
+        },
+        {
+          "id": "DEC_02_ADV",
+          "question": "지정 경로 route-02의 장점만 간결하게 해석한다. 수치·구조·원자 표시는 코드가 제공한다. 이 칸에 다른 경로의 반응 유형을 부여하지 않는다.",
+          "required_cites": [
+            "D16"
+          ],
+          "route_scope": "route-02"
+        },
+        {
+          "id": "DEC_02_LIMIT",
+          "question": "지정 경로 route-02의 한계만 간결하게 해석한다. 수치·구조·원자 표시는 코드가 제공한다. 이 칸에 다른 경로의 반응 유형을 부여하지 않는다.",
+          "required_cites": [
+            "D16"
+          ],
+          "route_scope": "route-02"
+        },
+        {
+          "id": "DEC_02_PRIORITY",
+          "question": "지정 경로 route-02의 실험 우선순위와 근거만 간결하게 해석한다. 수치·구조·원자 표시는 코드가 제공한다. 이 칸에 다른 경로의 반응 유형을 부여하지 않는다.",
+          "required_cites": [
+            "D16"
+          ],
+          "route_scope": "route-02"
+        },
+        {
+          "id": "DEC_02_CHECK",
+          "question": "지정 경로 route-02의 추가 확인 사항만 간결하게 해석한다. 수치·구조·원자 표시는 코드가 제공한다. 이 칸에 다른 경로의 반응 유형을 부여하지 않는다.",
+          "required_cites": [
+            "D16"
+          ],
+          "route_scope": "route-02"
+        },
+        {
+          "id": "DEC_05_ADV",
+          "question": "지정 경로 route-05의 장점만 간결하게 해석한다. 수치·구조·원자 표시는 코드가 제공한다. 이 칸에 다른 경로의 반응 유형을 부여하지 않는다.",
+          "required_cites": [
+            "22",
+            "D16"
+          ],
+          "route_scope": "route-05"
+        },
+        {
+          "id": "DEC_05_LIMIT",
+          "question": "지정 경로 route-05의 한계만 간결하게 해석한다. 수치·구조·원자 표시는 코드가 제공한다. 이 칸에 다른 경로의 반응 유형을 부여하지 않는다.",
+          "required_cites": [
+            "22",
+            "D16"
+          ],
+          "route_scope": "route-05"
+        },
+        {
+          "id": "DEC_05_PRIORITY",
+          "question": "지정 경로 route-05의 실험 우선순위와 근거만 간결하게 해석한다. 수치·구조·원자 표시는 코드가 제공한다. 이 칸에 다른 경로의 반응 유형을 부여하지 않는다.",
+          "required_cites": [
+            "22",
+            "D16"
+          ],
+          "route_scope": "route-05"
+        },
+        {
+          "id": "DEC_05_CHECK",
+          "question": "지정 경로 route-05의 추가 확인 사항만 간결하게 해석한다. 수치·구조·원자 표시는 코드가 제공한다. 이 칸에 다른 경로의 반응 유형을 부여하지 않는다.",
+          "required_cites": [
+            "22",
+            "D16"
+          ],
+          "route_scope": "route-05"
         }
       ],
       "tables": [
         "T_TARGET",
-        "T_EXECUTION"
+        "T_EXECUTION",
+        "T_COMPARISON_FACTS",
+        "T_DECISION"
       ],
       "format": {
         "fragment": "[[BEGIN:<fragment>]]\n...\n[[END:<fragment>]]",
@@ -673,7 +800,19 @@
           "SELECTION"
         ],
         "S06.CONCLUSION": [
-          "CONCLUSION"
+          "CONCLUSION",
+          "DEC_01_ADV",
+          "DEC_01_LIMIT",
+          "DEC_01_PRIORITY",
+          "DEC_01_CHECK",
+          "DEC_02_ADV",
+          "DEC_02_LIMIT",
+          "DEC_02_PRIORITY",
+          "DEC_02_CHECK",
+          "DEC_05_ADV",
+          "DEC_05_LIMIT",
+          "DEC_05_PRIORITY",
+          "DEC_05_CHECK"
         ]
       },
       "layout_plan": [
@@ -694,7 +833,36 @@
           "type": "figure",
           "id": "old-target",
           "title": ""
+        },
+        {
+          "after_item": "CONCLUSION",
+          "position": "before",
+          "type": "table",
+          "id": "T_COMPARISON_FACTS",
+          "title": "세 경로의 검증된 사실 비교"
+        },
+        {
+          "after_item": "CONCLUSION",
+          "position": "before",
+          "type": "table",
+          "id": "T_DECISION",
+          "title": "장단점·실험 우선순위·추가 확인 사항"
         }
+      ],
+      "output_protocol": "structured-blocks-v4",
+      "table_only_items": [
+        "DEC_01_ADV",
+        "DEC_01_LIMIT",
+        "DEC_01_PRIORITY",
+        "DEC_01_CHECK",
+        "DEC_02_ADV",
+        "DEC_02_LIMIT",
+        "DEC_02_PRIORITY",
+        "DEC_02_CHECK",
+        "DEC_05_ADV",
+        "DEC_05_LIMIT",
+        "DEC_05_PRIORITY",
+        "DEC_05_CHECK"
       ]
     }
   ],
@@ -738,7 +906,7 @@
     "S05": 500,
     "S06": 1400
   },
-  "fact_layout_contract": "fixed-facts-layout-v2",
+  "fact_layout_contract": "linkage-v4",
   "required_reference_ids": [
     "1",
     "18",
@@ -843,5 +1011,5 @@
     "H_RUBRIC": "16개 기준 비교",
     "CONCLUSION": "종합 결론과 실험 확인 사항"
   },
-  "authoring_protocol": "short-facts-v3"
+  "authoring_protocol": "linkage-v4"
 }

@@ -1,0 +1,204 @@
+{
+  "structural_pass": false,
+  "errors": [
+    "LITERAL_NUMBER: values/atom IDs/route IDs/versions must use fact references",
+    "LITERAL_UNIT: recorded physical units are inserted by code"
+  ],
+  "review_flags": [],
+  "semantic_status": "PENDING_INDEPENDENT_REVIEW",
+  "fact_uses": [
+    {
+      "ref": "target#/name_ko",
+      "source": "target",
+      "pointer": "/name_ko",
+      "display": "벤조카인",
+      "unit": null,
+      "start": 44,
+      "end": 63
+    },
+    {
+      "ref": "additional_run_metadata#/mopac/method",
+      "source": "additional_run_metadata",
+      "pointer": "/mopac/method",
+      "display": "PM7",
+      "unit": null,
+      "start": 281,
+      "end": 302
+    },
+    {
+      "ref": "bonus_epi#/properties/2/순물질",
+      "source": "bonus_epi",
+      "pointer": "/properties/2/순물질",
+      "display": "PABA",
+      "unit": null,
+      "start": 1179,
+      "end": 1200
+    },
+    {
+      "ref": "bonus_epi#/properties/3/순물질",
+      "source": "bonus_epi",
+      "pointer": "/properties/3/순물질",
+      "display": "ethanol",
+      "unit": null,
+      "start": 1206,
+      "end": 1227
+    },
+    {
+      "ref": "target#/name_ko",
+      "source": "target",
+      "pointer": "/name_ko",
+      "display": "벤조카인",
+      "unit": null,
+      "start": 1322,
+      "end": 1341
+    },
+    {
+      "ref": "target#/name_ko",
+      "source": "target",
+      "pointer": "/name_ko",
+      "display": "벤조카인",
+      "unit": null,
+      "start": 2119,
+      "end": 2138
+    },
+    {
+      "ref": "additional_run_metadata#/mopac/method",
+      "source": "additional_run_metadata",
+      "pointer": "/mopac/method",
+      "display": "PM7",
+      "unit": null,
+      "start": 2212,
+      "end": 2233
+    },
+    {
+      "ref": "bonus_epi#/properties/2/순물질",
+      "source": "bonus_epi",
+      "pointer": "/properties/2/순물질",
+      "display": "PABA",
+      "unit": null,
+      "start": 2395,
+      "end": 2416
+    },
+    {
+      "ref": "bonus_epi#/properties/3/순물질",
+      "source": "bonus_epi",
+      "pointer": "/properties/3/순물질",
+      "display": "ethanol",
+      "unit": null,
+      "start": 2591,
+      "end": 2612
+    },
+    {
+      "ref": "bonus_epi#/properties/2/순물질",
+      "source": "bonus_epi",
+      "pointer": "/properties/2/순물질",
+      "display": "PABA",
+      "unit": null,
+      "start": 2694,
+      "end": 2715
+    },
+    {
+      "ref": "bonus_epi#/properties/2/순물질",
+      "source": "bonus_epi",
+      "pointer": "/properties/2/순물질",
+      "display": "PABA",
+      "unit": null,
+      "start": 3085,
+      "end": 3106
+    }
+  ],
+  "cited_IDs": [
+    "18",
+    "22",
+    "B_E",
+    "B_V",
+    "D5",
+    "D6",
+    "D7"
+  ],
+  "table_placement": "CODE_OWNED",
+  "contract_version": "linkage-v4",
+  "raw_response_text_SHA256": "415cedb990bc82385c9af96f08eb3e4dc6790d1acef80c4f7265fe7872740f33",
+  "scientific_errors": [],
+  "machine_normalization": [
+    {
+      "block": "A_EPI",
+      "operation": "verified_identity_reference",
+      "literal": "벤조카인",
+      "alias": "target_name",
+      "count": 1
+    },
+    {
+      "block": "A_MOPAC",
+      "operation": "verified_identity_reference",
+      "literal": "PM7",
+      "alias": "Fd5db3c626016",
+      "count": 1
+    },
+    {
+      "block": "A_PHASE",
+      "operation": "verified_identity_reference",
+      "literal": "ethanol",
+      "alias": "F2df6bc9f3294",
+      "count": 1
+    },
+    {
+      "block": "A_PHASE",
+      "operation": "verified_identity_reference",
+      "literal": "벤조카인",
+      "alias": "target_name",
+      "count": 1
+    },
+    {
+      "block": "A_PHASE",
+      "operation": "verified_identity_reference",
+      "literal": "PABA",
+      "alias": "Ff5a01cbab729",
+      "count": 1
+    },
+    {
+      "block": "SCI-EPI",
+      "operation": "verified_identity_reference",
+      "literal": "벤조카인",
+      "alias": "target_name",
+      "count": 1
+    },
+    {
+      "block": "SCI-MOPAC",
+      "operation": "verified_identity_reference",
+      "literal": "PM7",
+      "alias": "Fd5db3c626016",
+      "count": 1
+    },
+    {
+      "block": "home-19_paba_ball_and_stick",
+      "operation": "verified_identity_reference",
+      "literal": "PABA",
+      "alias": "Ff5a01cbab729",
+      "count": 1
+    },
+    {
+      "block": "home-13_ethanol_ball_and_stick",
+      "operation": "verified_identity_reference",
+      "literal": "ethanol",
+      "alias": "F2df6bc9f3294",
+      "count": 1
+    },
+    {
+      "block": "home-13_ethanol_ball_and_stick",
+      "operation": "verified_identity_reference",
+      "literal": "PABA",
+      "alias": "Ff5a01cbab729",
+      "count": 1
+    },
+    {
+      "block": "RESTORE-paba-edge",
+      "operation": "verified_identity_reference",
+      "literal": "PABA",
+      "alias": "Ff5a01cbab729",
+      "count": 1
+    }
+  ],
+  "protocol_raw_text_SHA256": "a45e37a643bbe14bb416ab59697ff2e8e1267bc2543f651ea3b3ecbb08ce59b9",
+  "public_scope": "Diagnostics only; failed prose fields omitted; full local record preserved"
+}

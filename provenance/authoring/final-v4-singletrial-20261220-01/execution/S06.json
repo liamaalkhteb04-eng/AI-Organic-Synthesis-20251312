@@ -1,0 +1,23 @@
+{
+  "http": 200,
+  "usage": {
+    "prompt_tokens": 14076,
+    "completion_tokens": 1879,
+    "total_tokens": 15955,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "usage_priced_USD_VAT": 0.00712536,
+  "accounted_USD_VAT": 0.00712536,
+  "error": null,
+  "POST_attempts": 1,
+  "retries": 0
+}

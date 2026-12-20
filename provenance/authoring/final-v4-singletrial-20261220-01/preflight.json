@@ -1,0 +1,42 @@
+{
+  "stage": "READY_FOR_SINGLE_AUTHORIZED_TRIAL",
+  "checked_UTC": "2026-12-20T14:37:43.167063+00:00",
+  "source_commit": "19261e2223d712d0fcdd2033c509b497faee717b",
+  "skill_version": "2026-12-20.linkage-v4",
+  "price_source": "https://www.upstage.ai/pricing/api",
+  "price_headline_USD_per_M": {
+    "input": 0.3,
+    "cached_input": 0.06,
+    "output": 1.2
+  },
+  "VAT": 0.1,
+  "discount_assumed": false,
+  "free_first_source": "https://www.upstage.ai/terms-of-service/update-november-30-2026",
+  "free_first_article": "15(3)",
+  "official_policy_rechecked": true,
+  "direct_Console_access": false,
+  "browser_access_failure": "Required browser extension unavailable; no installation performed",
+  "current_account_balance_verified": true,
+  "API_key_present_in_process_or_user_environment": false,
+  "prepared_call_count": 6,
+  "trial_cap_USD_VAT": 0.16,
+  "prepared_conservative_upper_USD_VAT": 0.15359256,
+  "project_prior_USD": 1.59411062,
+  "project_cap_USD": 2.0,
+  "actual_calls": 0,
+  "GitHub_push": false,
+  "report_replaced": false,
+  "balance_verification_source": "user current Console confirmation; not agent direct read",
+  "Console_confirmation": {
+    "source": "user Console confirmation on 2026-12-20 UTC",
+    "free_credit_sufficient": true,
+    "expiry_after_trial": true,
+    "auto_recharge_disabled": true,
+    "Postpaid_zero": true,
+    "specific_account_balances": "omitted from public copy"
+  },
+  "local_key_nonempty": true,
+  "credential_value_exposed": false,
+  "price_and_policy_rechecked": true,
+  "bundle_SHA256": "557f7a39836f3a6258b0e4b1c7b63ed1b2e5fa8b83aa5d0bdf7a38c3bcc80809"
+}

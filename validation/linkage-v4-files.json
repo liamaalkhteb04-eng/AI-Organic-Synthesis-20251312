@@ -1,0 +1,455 @@
+{
+  "base_commit": "19261e2223d712d0fcdd2033c509b497faee717b",
+  "status": "APPROVED_NORMAL_PUBLICATION_FINAL_LIVE_TRIAL_FAILED",
+  "changed_or_added_file_count": 111,
+  "files": [
+    {
+      "status": " M",
+      "file": "PACKAGE-MANIFEST.json"
+    },
+    {
+      "status": " M",
+      "file": "PACKAGE-MANIFEST.sha256"
+    },
+    {
+      "status": " M",
+      "file": "README.md"
+    },
+    {
+      "status": " M",
+      "file": "SKILL.md"
+    },
+    {
+      "status": " M",
+      "file": "authoring/pipeline.py"
+    },
+    {
+      "status": " M",
+      "file": "authoring/requirements-report.txt"
+    },
+    {
+      "status": " M",
+      "file": "authoring/writer/config.json"
+    },
+    {
+      "status": " M",
+      "file": "authoring/writer/data/evidence-units.json"
+    },
+    {
+      "status": " M",
+      "file": "authoring/writer/fact_contract.py"
+    },
+    {
+      "status": " M",
+      "file": "authoring/writer/report_pipeline.py"
+    },
+    {
+      "status": " M",
+      "file": "authoring/writer/skill/SKILL.md"
+    },
+    {
+      "status": " M",
+      "file": "configs/report-plan.json"
+    },
+    {
+      "status": " M",
+      "file": "provenance/authoring/README.md"
+    },
+    {
+      "status": " M",
+      "file": "scripts/validate_submission.py"
+    },
+    {
+      "status": " M",
+      "file": "tests/test_final_pipeline.py"
+    },
+    {
+      "status": " M",
+      "file": "validation/github-change-plan.md"
+    },
+    {
+      "status": " M",
+      "file": "validation/relocation-result.json"
+    },
+    {
+      "status": " M",
+      "file": "validation/reproduction-plan.md"
+    },
+    {
+      "status": " M",
+      "file": "validation/static-audit.json"
+    },
+    {
+      "status": "??",
+      "file": "analyses/mopac/public-conformer-index.csv"
+    },
+    {
+      "status": "??",
+      "file": "analyses/mopac/public-source-map.json"
+    },
+    {
+      "status": "??",
+      "file": "authoring/history_audit.py"
+    },
+    {
+      "status": "??",
+      "file": "authoring/mopac_provenance.py"
+    },
+    {
+      "status": "??",
+      "file": "authoring/writer/evidence_modes.py"
+    },
+    {
+      "status": "??",
+      "file": "authoring/writer/linkage.py"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/SKILL.used.md"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/archive-manifest.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/block-format-diagnostics.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/bundle.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/config.used.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/execution-summary.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/execution/S01.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/execution/S02.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/execution/S03.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/execution/S04.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/execution/S05.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/execution/S06.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/preflight.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/request-response-bindings.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/requests/S01.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/requests/S02.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/requests/S03.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/requests/S04.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/requests/S05.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/requests/S06.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/targeted-independent-findings.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/validation/S01.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/validation/S02.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/validation/S03.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/validation/S04.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/validation/S05.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/validation/S06.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/P01-narrative/Solar-content.txt"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/P01-narrative/api-request.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/P01-narrative/frozen-request.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/P01-narrative/receipt.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/P01-narrative/response.raw.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/P03-harness-method/Solar-content.txt"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/P03-harness-method/api-request.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/P03-harness-method/frozen-request.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/P03-harness-method/receipt.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/P03-harness-method/response.raw.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/P04-limits-style/Solar-content.txt"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/P04-limits-style/api-request.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/P04-limits-style/frozen-request.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/P04-limits-style/receipt.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/P04-limits-style/response.raw.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/archive-manifest.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/earlier-baseline-S04/api-request.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/earlier-baseline-S04/response.raw.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/language/Solar-content.txt"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/language/api-request.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/language/frozen-request.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/language/receipt.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/language/response.raw.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/process-map.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/process-sources/assemble_after_review.py.source.txt"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/process-sources/audit_reviewed_report.py.source.txt"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/process-sources/build_source_reviewed.py.source.txt"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/process-sources/close_reviewed_run.py.source.txt"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/review/data-formatting.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/review/excluded-or-relocated-units.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/review/independent-source-review.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/review/postrun-regression.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/review/reference-map.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/selection-decision/Solar-content.txt"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/selection-decision/api-request.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/selection-decision/frozen-request.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/selection-decision/receipt.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/selection-decision/response.raw.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/visualizer/Solar-content.txt"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/visualizer/api-request.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/visualizer/frozen-request.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/visualizer/receipt.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/authoring/history-22page/visualizer/response.raw.json"
+    },
+    {
+      "status": "??",
+      "file": "provenance/current-execution-state.json"
+    },
+    {
+      "status": "??",
+      "file": "references/linkage-contract.md"
+    },
+    {
+      "status": "??",
+      "file": "reports/final-v4-singletrial-20261220-01/cumulative-ledger-after.json"
+    },
+    {
+      "status": "??",
+      "file": "tests/fixtures/actual-failures.json"
+    },
+    {
+      "status": "??",
+      "file": "tests/test_linkage_v4.py"
+    },
+    {
+      "status": "??",
+      "file": "validation/final-v4-comparison-with-submission.csv"
+    },
+    {
+      "status": "??",
+      "file": "validation/final-v4-preservation.json"
+    },
+    {
+      "status": "??",
+      "file": "validation/final-v4-trial-results.md"
+    },
+    {
+      "status": "??",
+      "file": "validation/final-v4-trial-summary.json"
+    },
+    {
+      "status": "??",
+      "file": "validation/linkage-v4-cost.json"
+    },
+    {
+      "status": "??",
+      "file": "validation/linkage-v4-files.json"
+    },
+    {
+      "status": "??",
+      "file": "validation/linkage-v4-preservation.json"
+    },
+    {
+      "status": "??",
+      "file": "validation/linkage-v4-regression.json"
+    },
+    {
+      "status": "??",
+      "file": "validation/linkage-v4-results.md"
+    },
+    {
+      "status": "??",
+      "file": "validation/linkage-v4-summary.json"
+    },
+    {
+      "status": "??",
+      "file": "validation/publication-notes.json"
+    }
+  ],
+  "protected_existing_files": 210,
+  "source_report_and_raw_data_overwritten": false,
+  "full_failed_manuscripts_public": false,
+  "force_push_allowed": false
+}

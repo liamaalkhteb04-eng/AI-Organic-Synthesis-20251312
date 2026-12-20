@@ -1,0 +1,54 @@
+{
+  "pass": true,
+  "cases": [
+    {
+      "test": "all three raw response hashes remain bound to source review",
+      "pass": true
+    },
+    {
+      "test": "source unit hashes and no scientific rewriting",
+      "pass": true
+    },
+    {
+      "test": "nested route array recovered independently of prose",
+      "pass": true
+    },
+    {
+      "test": "excluded erroneous/editorial source unit INTRO1",
+      "pass": true
+    },
+    {
+      "test": "excluded erroneous/editorial source unit EXECUTIVE1",
+      "pass": true
+    },
+    {
+      "test": "excluded erroneous/editorial source unit CONCLUSION2",
+      "pass": true
+    },
+    {
+      "test": "excluded erroneous/editorial source unit CONCLUSION8",
+      "pass": true
+    },
+    {
+      "test": "misassigned P04 Y_TIME not selected",
+      "pass": true
+    },
+    {
+      "test": "strict raw protocol failures remain visible",
+      "pass": true
+    },
+    {
+      "test": "sentence splitting does not split decimal MP values",
+      "pass": true
+    },
+    {
+      "test": "numeric display comes from exact source",
+      "pass": true
+    },
+    {
+      "test": "changed numerical source is rejected",
+      "pass": true
+    }
+  ],
+  "network_calls": 0
+}

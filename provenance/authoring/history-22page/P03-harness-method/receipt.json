@@ -1,0 +1,30 @@
+{
+  "name": "P03-harness-method",
+  "started_UTC": "2026-12-19T10:10:19.996645+00:00",
+  "attempts": 1,
+  "retries": 0,
+  "request_SHA256": "2d4f6d0016531beb68f7af51eecc1cc3852d3768e15a8ebd5c4e63e09386caf3",
+  "free_credit_only": true,
+  "status": "RECEIVED",
+  "accounted_USD_VAT": 0.00126159,
+  "HTTP_status": 200,
+  "usage": {
+    "prompt_tokens": 1859,
+    "completion_tokens": 491,
+    "total_tokens": 2350,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "response_SHA256": "7b3fa155ced1f13a078c08883789d07140153b39014b0f339ca34dc41c1e459c",
+  "provider_model": "solar-pro4-260806",
+  "ended_UTC": "2026-12-19T10:10:24.763526+00:00"
+}

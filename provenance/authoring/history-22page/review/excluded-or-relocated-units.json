@@ -1,0 +1,30 @@
+{
+  "decisions": {
+    "P01/INTRO/1": "DRFP wording could falsely imply actual library execution. Excluded; actual6model status facts supplied in code table.",
+    "P01/INTRO/2": "Editorial existing-observation maintenance wording, excluded; actual analysis limits retained in protected sections and selected conclusion sentences.",
+    "P01/EXECUTIVE/1": "Asserts different pressure/temperature although OrgSyn temperature is unreported and pressure bases differ. Excluded without rewriting.",
+    "P01/CONCLUSION/2": "Same unsupported pressure/temperature difference assertion. Excluded.",
+    "P01/CONCLUSION/8": "Includes existing-two-paragraph maintenance directive. Excluded; verified prior Solar MOPAC/Visualizer sentences selected instead.",
+    "P01/route_rows/route-01/limitations": "Same unsupported pressure/temperature distinction. Entire cell replaced by a complete source-supported prior Solar limitations sentence.",
+    "P03/H_RUBRIC/4": "Style comparison mixed with internal P_STYLE instruction; style observations represented by original fact-table fields.",
+    "P03/H_RUBRIC/5": "Publishing instruction, not scientific report content.",
+    "P03/Y_METHOD/4": "Detailed implementation record moved to source appendix.",
+    "P04/Y_TIME/all": "Wrong section; unprovided drug-role claim cited to course17 and motivation-generation meta. Excluded. Correct temporal sentences selected from same response MODEL_FAILURES.",
+    "P04/Y_EVAL/3": "Detailed training setting identifiers relocated; raw source record preserved.",
+    "P04/MODEL_FAILURES/9": "Instruction to preserve content, not a scientific assertion.",
+    "P04/L_COURSE/1": "Page/task metadata retained in original course record; not claimed as directly inspected PDF.",
+    "P04/L_COURSE/3": "Mixed mechanism limit with unsupported causal explanation for original-PDF access; original_pdf_provided=false and evidence scope displayed as source facts instead."
+  },
+  "trailing_control_annotations_not_report_prose": {
+    "P01-narrative": {},
+    "P03-harness-method": {},
+    "P04-limits-style": {
+      "Y_TIME": "[cite:17]",
+      "Y_EVAL": "[F:yield.evaluation] [F:yield.defaults] [cite:21] [cite:8]",
+      "MODEL_FAILURES": "[F:yield.failures] [F:yield.failure_classes] [F:yield.review] [cite:D16] [cite:B_H] [cite:D1]",
+      "L_COURSE": "[F:course] [cite:17]"
+    }
+  },
+  "raw_responses_preserved": true,
+  "no_instruction_or_rejected_science_reworded_into_main_text": true
+}

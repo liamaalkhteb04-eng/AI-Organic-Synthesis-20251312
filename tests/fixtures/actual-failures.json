@@ -1,0 +1,139 @@
+[
+  {
+    "run": "first",
+    "section": "S01",
+    "original_response_SHA256": "f5011e9461e8ee9fdbe69137146bd31f7f37c5400b0729ead2ebacae1b0ae0ca",
+    "items": {
+      "ROUTES": "[fact: target_name]은 [fact: target_formula]의 국소마취제이며, [cite: D1]로 정리된 합성 경로 검토에서 세 경로가 선택되었다."
+    },
+    "captions": {},
+    "source": "Exact diagnostic excerpts from a saved failed Solar response; not a complete manuscript or a new writing input",
+    "excerpt_SHA256": "bb70b9720ed6c63c30187776049a48a746f09de525b7d8e1f31f4a5c9f7051c8"
+  },
+  {
+    "run": "first",
+    "section": "S02",
+    "original_response_SHA256": "6d3439aba28edd59fb7c511a25455f1d07a8faae6f32602ab081601ca25586db",
+    "items": {
+      "Y_INPUT": "input_truncated=false는 네 단계 모두에서 입력 토큰이 최대 입력 토큰 수보다 짧아 잘리지 않았음을 뜻한다 [fact: table.T_YIELDS#/rows/0/input_truncated] [fact: table.T_YIELDS#/rows/1/input_truncated] [fact: table.T_YIELDS#/rows/2/input_truncated] [fact: table.T_YIELDS#/rows/3/input_truncated]. 실제 입력 토큰 수는 route-01 step-01이 46, route-02 step-01이 47, route-05 step-01이 13, route-05 step-02가 43이며, 최대 입력 토큰 수는 모두 300이다 [fact: table.T_YIELDS#/rows/0/input_tokens] [fact: table.T_YIELDS#/rows/0/max_input_tokens] [fact: table.T_YIELDS#/rows/1/input_tokens] [fact: table.T_YIELDS#/rows/1/max_input_tokens] [fact: table.T_YIELDS#/rows/2/input_tokens] [fact: table.T_YIELDS#/rows/2/max_input_tokens] [fact: table.T_YIELDS#/rows/3/input_tokens] [fact: table.T_YIELDS#/rows/3/max_input_tokens]. 현재 기본값과 당시 설정을 구분하면, 저장 체크포인트의 저장 인수는 max_seq_length가 300이고 num_train_epochs가 2이며 evaluate_during_training이 true였다 [fact: table.T_MODEL#/rows/1/value] [fact: table.T_MODEL#/rows/7/value] [fact: table.T_MODEL#/rows/8/value]. 반면 현재 훈련 기본값은 num_train_epochs가 15이고 evaluate_during_training이 false로, 당시 저장 실행 설정과 다르다 [fact: table.T_MODEL#/rows/8/value]. 따라서 input_truncated=false와 입력 토큰 수는 실제 추론 입력의 길이를 말하며, 현재 기본값과 당시 저장 체크포인트 설정은 별도로 구분해야 한다 [fact: D1]."
+    },
+    "captions": {},
+    "source": "Exact diagnostic excerpts from a saved failed Solar response; not a complete manuscript or a new writing input",
+    "excerpt_SHA256": "3c700091fa3aa20699bd6d32069e700d7ecafddfe9477e205c334d8ad4d4edd1"
+  },
+  {
+    "run": "first",
+    "section": "S03",
+    "original_response_SHA256": "c91b87695dfea0b0ba3171f48f35cc8cb34fc6b565971570ab7c74a034967bca",
+    "items": {
+      "L_PRIMARY": "[fact: target_name]은 [fact: target_formula] 조성의 국소 마취제로, [fact: target_smiles]로 표기된다."
+    },
+    "captions": {},
+    "source": "Exact diagnostic excerpts from a saved failed Solar response; not a complete manuscript or a new writing input",
+    "excerpt_SHA256": "156b372439b020f0174e72ab3b909f2dbb16098e4be52e150e63840b34ed0d6d"
+  },
+  {
+    "run": "first",
+    "section": "S04",
+    "original_response_SHA256": "a7c6d77a3680bb85ec279fff6a3bb5980f1157d1ff484a0377e278953a9e0b6c",
+    "items": {
+      "A_EPI": "[fact: D6]은 이번 절의 EPI 자료가 EPA EPI Suite의 MPBPWIN 추정값과 웹 응답의 DB 참조값, 그리고 출처 분류로 구성됨을 보여준다. 추정값은 스크리닝 수준의 모델 결과이며, DB 참조는 직접 실험 측정으로 확인되지 않은 유도·유사체 항목이나 provenance가 불충분한 항목을 포함한다. 따라서 EPI 수치는 순물질 물성의 확정값이 아니라 추정·참조 분류로 읽어야 하며, 반응 혼합물이나 후처리 상태의 물성과 직접 동일시할 수 없다. 서비스 제한 측면에서는 [fact: additional_run_metadata#/epi/service_health/requestHandling.healthy]가 false로 기록되어 있어 개별 EPI 요청 처리 상태에 문제가 있었음을 나타내지만, 이것이 개별 물성 값 자체의 과학적 오류를 뜻하지는 않는다. 판단 범위는 모델 추정, DB 참조 분류, 문헌 비교의 구분을 유지하는 데까지이며, 문헌이 주지 않은 온도·압력을 EPI 값으로 채우지 않는다."
+    },
+    "captions": {},
+    "source": "Exact diagnostic excerpts from a saved failed Solar response; not a complete manuscript or a new writing input",
+    "excerpt_SHA256": "3a182f5e9e000904a9f37bcef199c784582d62354130308913b9b5f7c49351a7"
+  },
+  {
+    "run": "first",
+    "section": "S05",
+    "original_response_SHA256": "040013ff6064c87529d34ecbb441de22c768448a5735a859d4785ad837f0219b",
+    "items": {
+      "H_DIFF": "두 사례의 차이는 시스템·사용자 메시지 바이트와 역할·컨테이너·어시스턴트 출력에서 나타난다. OpenCode는 시스템 [fact: table.T_HARNESS#/rows/0/system_bytes]바이트, 사용자 [fact: table.T_HARNESS#/rows/0/user_bytes]바이트이며 어시스턴트 출력은 [fact: table.T_HARNESS#/rows/0/assistant_bytes]바이트이고 [fact: table.T_HARNESS#/rows/0/tools_key_present]이다. Pi는 시스템 [fact: table.T_HARNESS#/rows/1/system_bytes]바이트, 사용자 [fact: table.T_HARNESS#/rows/1/user_bytes]바이트이며 어시스턴트 출력은 [fact: table.T_HARNESS#/rows/1/assistant_bytes]바이트이고 [fact: table.T_HARNESS#/rows/1/tools_key_present]이다. 역할 순서는 OpenCode가 [fact: table.T_HARNESS#/rows/0/roles], Pi가 [fact: table.T_HARNESS#/rows/1/roles]이며, 컨테이너 유형은 각각 [fact: table.T_HARNESS#/rows/0/containers]와 [fact: table.T_HARNESS#/rows/1/containers]이다. 이 차이는 하네스가 동일한 모델·설정을 쓰더라도 요청 구성 방식이 다를 수 있음을 보여주지만, 이 사실만으로 각 응답의 과학적 정확성이나 현재 스킬의 성능을 판단할 수는 없다."
+    },
+    "captions": {},
+    "source": "Exact diagnostic excerpts from a saved failed Solar response; not a complete manuscript or a new writing input",
+    "excerpt_SHA256": "ac04e3bca51212ef39039eece68f34702531feb7c3d03e7acebf2d1989029bcb"
+  },
+  {
+    "run": "first",
+    "section": "S06",
+    "original_response_SHA256": "746c020733b0928d506398347e83e75390a8cc69f01865b60bb00996485003dc",
+    "items": {
+      "INTRO": "벤조카인[fact: target_name]은 파라 위치에 아미노기, 에스터 위치에 에틸기를 갖는 [fact: target_formula] 구조의 국소 마취 성분이다[fact: target_name_en][fact: target_smiles]. 공식 제품 라벨은 이 성분을 구강·국소 마취 용도로 기재하고 있다[cite: PHARM]. 본 보고서에서 이 물질을 선정한 이유는 약학적 용도, 파라 아미노/에틸 에스터 구조, 그리고 환원·N-아세틸 탈보호·에스터화라는 서로 다른 합성 전략을 비교할 수 있는 교육적 가치에 있다[cite: 1][cite: PHARM][cite: D1]. 선정 경위나 개인적 동기는 과학 본문에 포함하지 않는다. 구조 식별은 PubChem CID [fact: target_cid] 기반 정보를 참고했다[cite: 1].",
+      "SELECTION": "국소 마취 용도[cite: PHARM]와 파라 아미노·에틸 에스터 구조[fact: target_formula]는 이 물질을 합성 비교 대상으로 삼는 근거가 된다. route-01은 에틸 p-니트로벤조에이트를 출발물질로 하여 니트로기를 아미노기로 환원하는 단일 단계이며, 에틸 에스터는 보존된다[fact: reaction_route_01_step_01]. route-02는 N-아세틸 보호기를 제거해 아미노기를 노출하는 단일 단계로, 출발물질과 생성물에 이미 존재하는 에틸 에스터 골격이 유지되는 변환이다[fact: reaction_route_02_step_01]. route-05는 2단계 경로로, 첫 단계는 아세트산 관련 검색 간선 형태이고 둘째 단계는 4-아미노벤조산과 에탄올을 이용한 에스터화 골격이다[fact: reaction_route_05_step_01][fact: reaction_route_05_step_02]. 세 전략을 함께 보는 이유는 환원, 탈보호, 에스터화라는 서로 다른 반응 유형을 비교할 수 있기 때문이다[cite: 1][cite: PHARM][cite: D1]. 이 선택은 사용자 지정 경위나 작성 지시가 아니라, 구조의 교육적 비교 가능성에 근거한다."
+    },
+    "captions": {},
+    "source": "Exact diagnostic excerpts from a saved failed Solar response; not a complete manuscript or a new writing input",
+    "excerpt_SHA256": "68c2e8d47e79a265d62528da287a2f8679d978e6ae8bfde855675318567bae37"
+  },
+  {
+    "run": "retest",
+    "section": "S01",
+    "original_response_SHA256": "0445b175d8806784a8e06a6703a00db592c9cfbe81867aaa80c87186f15e01fd",
+    "items": {
+      "MAPPING": "N10-C13 경계와 조각 내부 결합의 차이는 그래프상 결합 존재 여부의 차이로 기록되며, 이를 곧바로 관측된 기본 결합 절단 사건으로 읽지 않는다 [cite: D13]. route-01 step-01에서는 N10과 N13, N10과 N14 사이의 결합이 반응 전후 그래프에서 사라지는 경계 부착 소실로 나타나고, 질소 원자 자체의 전하와 수소 수 변화가 함께 기록된다. route-02 step-01은 이와 달리 N10-C13 경계뿐 아니라 C13-C14, C13-C15 같은 조각 내부 결합도 소실되는 것으로 기록되어, 아세틸기 제거가 더 넓은 결합 재배치로 표현된다. route-05 step-01은 탄소 중심 변화가 두드러지고, step-02에서는 O3-C4 결합 형성과 C4-O13 소실이 함께 나타난다. 여기서 중요한 구분은 ‘그래프 차이’와 ‘전자이동 설명’을 섞지 않는 것이다. 기록된 차이는 구조 그래프의 전후 대조이며, 메커니즘상의 전자 흐름이나 중간체까지 확정하는 근거는 아니다."
+    },
+    "captions": {},
+    "source": "Exact diagnostic excerpts from a saved failed Solar response; not a complete manuscript or a new writing input",
+    "excerpt_SHA256": "c83055a634e85f994b4544840b6d567f7c8f29113457af41c9d8cbb5645ed839"
+  },
+  {
+    "run": "retest",
+    "section": "S02",
+    "original_response_SHA256": "fa34e2c700ef83967d37025f64ad057831fccbd1cdb58fa344acd6017cf35136",
+    "items": {
+      "Y_METHOD": "공식 입력 구성은 반응 SMILES를 두 쪽 문자열로 재구성한 뒤 rxnfp 계열 토크나이저로 처리하는 방식이며, 학습 라벨은 특허에서 추출된 수율을 분수로 스케일링한 값이다[cite: 8]. 실제 프로젝트 입력도 동일한 두 쪽 문자열 형식을 사용했고, 네 문자열 모두 파싱되어 토큰 수가 300 미만임을 확인하였다[cite: D16]. 그러나 입력 성분의 성격은 완전히 같지 않다. 공식 학습 데이터의 왼쪽 열에는 기록된 모든 분자 성분이 포함될 수 있어, 원자 기여 전구체 외의 물질도 남을 수 있다[cite: 8]. 실제 프로젝트는 역합성 전구체 문자열을 사용했고, 별도의 Parrot 후보 필드를 덧붙이지 않았으며, 생략된 작용제는 재구성하지 않았다[cite: D16]. 수치 조건도 양쪽 모두 명시적인 온도·시간·압력·농도·스케일 필드를 갖지 않는다는 점에서는 일치하지만, 이 공통의 부재가 실험 조건과의 일치를 보장하지는 않는다[cite: D16]. 수율 라벨 처리도 형식은 맞는다. 실제 원시 z값은 학습 평균과 표준편차로 역정규화되어 백분위로 복원되었고, 이 상수는 공개된 학습 통계와 부합한다[cite: 8][cite: D16]. 다만 학습/검증 분할은 공개된 unsmoothed gram random_split 플래그에 기반하며, 벤조카인 네 입력은 선언된 exact/canonical 검색에서 해당 표에 존재하지 않았다[cite: D16]. 추론 구현도 표면적 유사성과 내부 차이가 함께 있다. 공식 래퍼는 rxnfp SmilesClassificationModel을 경유하고, 실제 작업은 트랜스포머 회귀 헤드를 직접 호출하는 방식으로 진행되었다[cite: D16]. 따라서 입력 문자열 형식과 역정규화 산술은 일치 범위가 넓지만, 왼쪽 성분의 의미, 생략된 물질의 처리, 분할 소속, 그리고 추론 호출 경로는 완전히 동일하다고 볼 수 없다[cite: 8][cite: D16].",
+      "Y_INPUT": "input_truncated=false는 네 단계 입력 모두 최대 토큰 수보다 짧게 들어갔음을 뜻하며, 실제 입력 토큰 수는 각각 46, 47, 13, 43으로 기록되었다[cite: D1]. 최대 입력 토큰 수는 300으로 설정되어 있었고, 네 입력 모두 이 한도 안에서 잘렸다[cite: D1]. 현재 기본값과 당시 설정은 이 지점에서 구분해야 한다. 저장된 체크포인트의 저장 인수에는 max_seq_length가 300으로 남아 있고, 당시 실행도 이 값을 기준으로 입력을 처리했다[cite: D1]. 반면 현재 훈련 기본값은 num_train_epochs가 15이고 evaluate_during_training이 false로 되어 있어, 저장된 체크포인트의 저장 인수였던 num_train_epochs 2, evaluate_during_training true와 다르다[cite: D1]. 즉 입력 길이 제한은 당시 실행과 저장 체크포인트 설명에서 300으로 일치하지만, 훈련 반복 횟수와 평가 시점 설정은 저장 상태와 현재 기본값이 서로 다른 역할을 가진다[cite: D1]. 이 차이는 입력 토큰 처리 자체보다 훈련/평가 구성 해석의 혼동을 막기 위해 중요하다[cite: D1]."
+    },
+    "captions": {},
+    "source": "Exact diagnostic excerpts from a saved failed Solar response; not a complete manuscript or a new writing input",
+    "excerpt_SHA256": "ec2062c2867556a97f623270860dc3e958aa69f6333e46a0b4866968b8be29c8"
+  },
+  {
+    "run": "retest",
+    "section": "S03",
+    "original_response_SHA256": "33dee45c2d51c9aedcf7d32d8582d27b633851912edf8991b5634b5c4bc72d4c",
+    "items": {
+      "L_PRIMARY": "OrgSyn과 US3037046A Example IV는 모두 ethyl p-nitrobenzoate에서 ethyl p-aminobzoate([fact: Fce0808e9bbd4])로 가는 직접 수소화 경로를 다루지만, 조건·시간·수율의 정의 방식이 다르다. OrgSyn은 platinum oxide 촉매와 95% alcohol 용매에서 수소 3분자 당량을 흡수하는 데 약 7분이 걸렸다고 서술하며, 온도는 보고하지 않고 압력은 도표의 H2 (3 atm) 표기와 본문 수치 부재가 함께 나타난다[cite: 18]. 수율은 여과·알코올 증류·ether 재결정 뒤 질량 기준으로 15–16.5 g, 이론 대비 91–100%로 제시되어, 전환율과 분석 수율이 분리되지 않은 분리수율 성격을 띤다[cite: 18]. 반면 특허 Example IV는 rhodium-alumina oxide 촉매, benzene 용매, 약 60 °C, 30 psig 조건에서 진행하며, 시간은 Example IV 자체에 명시되지 않고 Example I의 압력 감소로 완료 판단을 언급하는 방식으로만 연결된다[cite: 19]. 수율은 약 100% of theory로 적히지만, Example IV가 Example I의 냉각·침전·여과 후처리를 교차 참조할 뿐 분리수율과 분석 수율을 명시적으로 구분하지 않는다[cite: 19]. 따라서 두 문헌은 같은 목표 분자를 같은 반응 유형으로 얻더라도, 촉매·용매·온도·압력·시간 기재의 밀도와 수율의 의미 범위가 서로 다르며, 모델 변환에서 이 차이를 하나의 ‘동일 조건’으로 합치면 안 된다. 모델이 생성한 경로들은 nitro기 환원을 단일 단계로 두는 방향([fact: reaction_route_01_step_01], [fact: reaction_route_02_step_01])과, PABA 쪽 에스터화를 별도로 두는 방향([fact: reaction_route_05_step_01], [fact: reaction_route_05_step_02])으로 나뉘는데, 문헌의 실제 실험은 전자처럼 nitro기 환원과 에스터 골격 보존이 한 조작 안에 묶여 있는 경우와 더 가깝다. 다만 모델의 수율은 예측·미검증 값이므로 문헌의 분리수율과 직접 동등하게 비교할 수 없고, 조건 부재(온도·시간 미기재)와 수율 정의 차이를 함께 봐야 한다.",
+      "L_COURSE": "제공된 강의 쪽수 메모는 PABA와 ethanol을 재료로 하는 acid-catalysed Fischer esterification을 benzocaine 교육적 역합성의 예로 다루고, 다른 쪽에서는 new bond, 작용기, 전자쌍의 출발/도착, 형식 전하, 시약·촉매·용매의 역할을 과제 필드로 제시한다[cite: 17]. 같은 자료의 다른 예에서는 methanol과 acetic acid를 써서 carbonyl-O 양성자화, alcohol-O 비공유 전자쌍의 carbonyl-C 공격, carbonyl π 전자 이동, 양성자 이동, 물 이탈, C=O 재형성, 촉매 재생성 같은 메커니즘 단계를 설명한다[cite: 17]. 이 설명은 작용기 변환과 전자쌍 이동의 교육적 틀을 제공하지만, 실제 모델 조건과는 성격이 다르다. 모델은 nitro기 환원([fact: reaction_route_01_step_01], [fact: reaction_route_02_step_01])이나 PABA의 에스터화([fact: reaction_route_05_step_02])를 개별 반응 단계로 다루며, 촉매·용매·온도·시간·수율의 구체적 설정은 문헌과 모델 기록에서 각각 따로 확인된다. 강의 쪽수의 메커니즘 설명은 ‘어떤 결합이 생기고 전자쌍이 어디로 이동하는지’를 이해하는 데 유용하지만, 그 자체가 특정 온도·압력·시간·분리수율을 주는 실험 조건은 아니다. 따라서 강의 내용과 실제 모델 조건을 비교할 때는, 작용기·전자쌍 이동 설명과 조건·수율 정보를 같은 층위로 섞지 말고, 전자는 반응 이해의 틀로, 후자는 문헌·모델 기록의 개별 사실로 구분해야 한다[cite: 17]."
+    },
+    "captions": {},
+    "source": "Exact diagnostic excerpts from a saved failed Solar response; not a complete manuscript or a new writing input",
+    "excerpt_SHA256": "0a077e54be99f72055be14b1291dcc88d0e98a3f9c13a0a0268b5751a33cb4e7"
+  },
+  {
+    "run": "retest",
+    "section": "S04",
+    "original_response_SHA256": "e43c927e5664559690cc5f5099b753546053c4c69429c0be7acb3676e1537c56",
+    "items": {
+      "A_EPI": "EPI 추정은 MPBPWIN 모델값과 EPI Suite DB 참조값을 함께 사용했으나, 이 요청의 물질들에 대해 DB에서 직접 측정값을 반환하지 않은 경우가 많아 모델 추정만 남거나 유도·유사체 기반 참조값만 확보되었다[cite: D6]. 서비스 측면에서는 당시 EPI 요청 처리가 정상 상태가 아니었고, 로컬 EPI Suite를 새로 실행하지 않은 채 기존 EPI 응답과 메타데이터를 근거로 삼았다[cite: D6]. 따라서 이 절의 EPI 수치는 반응 조건이나 수율을 결정하는 정량 근거가 아니라, 순물질 물성의 개략적 분류와 문헌·DB 출처의 한계를 정리하는 데만 쓸 수 있다. 모델 추정값과 DB 참조값의 출처 분류가 서로 다르다는 점, 그리고 일부 값은 직접 실험 provenance가 불충분하다는 점을 함께 유지해야 한다[cite: D6].",
+      "A_MOPAC": "PM7 계산은 기체상 고립 화학종, 전하 0, 단일점 MS 0 조건에서 수행했고, GNORM 0.5 기준으로 25개 작업이 모두 수렴했다[cite: D5]. 이 결과로 같은 분자 안의 여러 배좌를 상대 생성열로 비교할 수는 있지만, 서로 다른 분자 사이의 절대 생성열을 반응열이나 수율로 바로 연결할 수는 없다[cite: D5]. 선택된 배좌는 각 종에서 가장 낮은 PM7 생성열을 보인 배좌이며, 기울기(gradient) 값도 함께 기록되어 수렴 상태를 뒷받침한다[cite: D5]. 결합 길이와 원자 전하 분포는 PM7가 내놓은 동일 화학종의 내부 구조 정보일 뿐, 실험 수율이나 반응 장벽을 대체하지 않는다[cite: D5].",
+      "A_PHASE": "각 문헌은 반응 혼합물과 후처리 상태를 서로 다른 조건으로 기술하고 있어, 순물질 물성과 반응 중 상태를 같은 척도로 쓰면 안 된다[cite: B_E][cite: 18][cite: 22]. L1은 출발물질을 용액으로 명시하고 수소 흡수 시간을 약 7분으로 적었지만 온도와 압력을 수치로 주지 않았고, 후처리에서 얻은 분리 생성물의 MP는 89–90°C로 보고되었다[cite: 18]. L2는 benzene 용매에서 약 60°C, 30 psig 조건으로 기술했으나 기질이 benzene에 용해된 상태라는 점이 순물질 용융과 다르다[cite: B_E]. L3은 얼음욕 후 환류, 95% ethanol과 농축 황산을 사용한 절차를 명시했지만 환류 온도와 압력을 수치로 주지 않았고, 초기 미용해 고체와 산 첨가 시 석출, 환류 중 용해 및 마지막 맑음 같은 상태 변화가 절차에 남아 있다[cite: 22]. 벤조카인의 MP 차이 22.83–23.83°C는 모델 추정값과 문헌 분리 생성물 MP 사이의 간격으로 볼 수 있으나, 이 차이 자체가 반응 조건이나 순도를 직접 결정하지는 않는다[cite: B_E][cite: 18][cite: 22]. 문헌별 조건과 수율 정의가 다르고, 환류온도·압력이 미기재이므로 이를 수치로 만들어 반응 온도로 사용할 수 없다[cite: B_E][cite: 18][cite: 22]."
+    },
+    "captions": {},
+    "source": "Exact diagnostic excerpts from a saved failed Solar response; not a complete manuscript or a new writing input",
+    "excerpt_SHA256": "fce44378e2be7f4b6410729a7cdeffeb33afa4353982cdfa354002a9b10fd22f"
+  },
+  {
+    "run": "retest",
+    "section": "S05",
+    "original_response_SHA256": "a56ab6f37db15f37bdfc2a8fe04e525f49a13c35452e94e66bb9f9e87c3aa0cd",
+    "items": {
+      "H_MATCH": "두 실행 사례(opencode-trial-02, pi-trial-02)는 동일한 모델(solar-pro4-260806)과 동일한 설정(temperature 0, reasoning_effort none, max_tokens 10000, n 1, stream false)을 공유한다. 차이는 요청 구성과 응답 컨테이너에서 나타난다. OpenCode 사례는 system·user·assistant의 3역할 메시지 순서를 가지며, assistant 응답이 문자열(str)로 반환되었다. Pi 사례는 system·user의 2역할 순서이고, assistant 응답 키가 없으며 사용자 메시지 컨테이너가 문자열과 목록(list)으로 구성된다. 즉 같은 모델과 설정이라도 요청 역할 수, 문맥에 포함된 내용, 그리고 응답이 어떤 컨테이너로 담겼는지가 서로 다르다. 이 차이는 두 사례가 같은 조건에서 같은 출력을 낸 것이 아니라, 요청 구조와 응답 전달 방식이 다른 별개의 실행임을 보여준다. [cite: D8]"
+    },
+    "captions": {},
+    "source": "Exact diagnostic excerpts from a saved failed Solar response; not a complete manuscript or a new writing input",
+    "excerpt_SHA256": "1255e756ec2e460f614c82383dbf0ca9c14f117950e0729fd6ac26cb9846df5f"
+  },
+  {
+    "run": "retest",
+    "section": "S06",
+    "original_response_SHA256": "a8be5bc2a29cfb1a9516ec5339b52479b39474548769117b94fa2ed8d9c08e5d",
+    "items": {
+      "SELECTION": "벤조카인의 국소 마취 용도와 파라 아미노기·에틸 에스터 구조는 환원, N-아세틸 탈보호, 에스터화라는 세 변환 유형을 교육적으로 비교하기에 적합하다 [cite: 1], [cite: PHARM]. route-01은 방향족 니트로기를 아미노기로 환원하면서 에틸 에스터를 보존하는 변환이고, route-02는 N-아세틸기를 제거해 아미노기를 노출시키는 변환으로 기존 에틸 에스터 골격을 유지한다 [cite: D1]. route-05는 에스터화 골격을 포함하는 경로로, 출발물질과 생성물 관계는 명시되지만 실제 공급 단계와 실험 절차는 별도로 검토해야 한다 [cite: D1]. 이러한 비교 가치는 개인 사유나 사용자 지정 경위가 아니라, 변환 유형과 조건 정의의 차이에서 나온다."
+    },
+    "captions": {},
+    "source": "Exact diagnostic excerpts from a saved failed Solar response; not a complete manuscript or a new writing input",
+    "excerpt_SHA256": "2c804dac4443a6611db779a07d39edc326744baa20f242769993a9d0c44ba6c9"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "status": "APPROVED_FOR_NORMAL_COMMIT_AND_PUSH",
+  "existing_report_replaced": false,
+  "new_Solar_calls": 0,
+  "new_scientific_calculations": 0,
+  "failed_full_manuscripts_excluded": 6,
+  "local_source_records_preserved": true,
+  "negative_fixtures": "Exact failure-diagnostic blocks only; no complete failed report",
+  "included": "v4 offline-verified repairs, unchanged 22-page report, sources, provenance, honest final trial failure",
+  "force_push_allowed": false
+}

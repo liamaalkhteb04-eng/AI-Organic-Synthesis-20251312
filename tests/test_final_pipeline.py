@@ -11,7 +11,9 @@ from render_fresh import render,check_docx
 C=w.load(ROOT/'authoring/writer/config.json');U,R,F,T=w.context_data(C)
 FC=Contract(C,U,R,F,T)
 def fixture(s):
-    return json.dumps({'items':{i['id']:'형식 회귀 검사에만 사용하는 설명이며 과학적 결과를 주장하지 않는다. '+i['id']+' [fact: target_name] '+''.join('[cite: '+x+']' for x in i['required_cites']) for i in s['items']},'captions':{f:'형식 검사에만 사용하는 캡션이며 과학적 관찰을 뜻하지 않는다. [fact: target_name]' for f in s['figures']}},ensure_ascii=False)
+    prose='형식 회귀 검사에만 사용하는 설명이며 과학적 결과를 주장하지 않는 합성 시험 문자열이다. '
+    return json.dumps({'items':{i['id']:{'text':prose+re.sub(r'\d','X',i['id'])+' [fact: target_name]','sources':i['required_cites']} for i in s['items']},'captions':{f:{'text':prose+' [fact: target_name]','sources':[]} for f in s['figures']}},ensure_ascii=False)
+
 def check(s,t):return w.validate(s,t,C,U,R,F,T)
 class FinalPipelineTests(unittest.TestCase):
     def test_actual_model_sources_and_four_yields(self):
@@ -26,17 +28,19 @@ class FinalPipelineTests(unittest.TestCase):
         anchors=re.findall(r'<a id="([^"]+)"',text)
         self.assertEqual(len(anchors),len(set(anchors)))
         self.assertFalse(set(re.findall(r'\]\(#([^\)]+)\)',text))-set(anchors))
-    def test_correct_literal_is_format_failure_wrong_structure_not_repaired(self):
-        s=C['sections'][0]
-        for value in ['벤조카인','COC(=O)c1ccc(N)cc1']:
-            t=fixture(s).replace('[fact: target_name]',value,1)
-            self.assertFalse(check(s,t)['structural_pass'])
-            self.assertIn(value,t)
-        # Correct values can be separately source-reviewed; strict new-output contract is retained.
+    def test_verified_identity_format_normalization_and_wrong_structure_block(self):
+        section=C['sections'][0]
+        text=fixture(section).replace('[fact: target_name]','벤조카인',1)
+        result=check(section,text)
+        self.assertTrue(result['structural_pass'],result['errors'])
+        self.assertTrue(result['machine_normalization'])
+        wrong=fixture(section).replace('[fact: target_name]','COC(=O)c1ccc(N)cc1',1)
+        self.assertFalse(check(section,wrong)['structural_pass'])
+        self.assertIn('COC(=O)c1ccc(N)cc1',wrong)
     def test_unknown_fact_and_citation_rejected(self):
         s=C['sections'][0]
         self.assertFalse(check(s,fixture(s).replace('[fact: target_name]','[fact: no_such_field]'))['structural_pass'])
-        self.assertFalse(check(s,fixture(s).replace('[cite: D1]','[cite: NOT_A_SOURCE]'))['structural_pass'])
+        obj=json.loads(fixture(s));obj['items']['ROUTES']['sources']=['NOT_A_SOURCE'];self.assertFalse(check(s,json.dumps(obj,ensure_ascii=False))['structural_pass'])
     def test_s05_registry_only_typed_harness_fields(self):
         s=C['sections'][4]
         text=fixture(s)
@@ -55,7 +59,7 @@ class FinalPipelineTests(unittest.TestCase):
     def test_saved_report_not_new_generation_input_and_requests_immutable(self):
         original_open=Path.open
         def guard(path,*args,**kwargs):
-            if path.resolve().is_relative_to(ROOT/'report') or path.resolve().is_relative_to(ROOT/'provenance/authoring'):
+            if path.resolve().is_relative_to(ROOT/'report') or path.resolve().is_relative_to(ROOT/'provenance/authoring') or path.resolve().is_relative_to(ROOT/'tests/fixtures'):
                 raise AssertionError('Prior report/accepted sentence read during fresh preparation')
             return original_open(path,*args,**kwargs)
         with tempfile.TemporaryDirectory() as td,patch.object(socket.socket,'connect',side_effect=AssertionError('Network forbidden')),patch.object(Path,'open',guard):

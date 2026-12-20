@@ -1,0 +1,587 @@
+[
+  {
+    "section": "S01",
+    "kind": "item",
+    "id": "ROUTES",
+    "literal_and_reference_errors": [
+      "LITERAL_STRUCTURE: SMILES"
+    ],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": false,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S01",
+    "kind": "item",
+    "id": "MAPPING",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S01",
+    "kind": "item",
+    "id": "SLOTS",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S01",
+    "kind": "item",
+    "id": "SUPPLY",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S01",
+    "kind": "caption",
+    "id": "SCI-ROUTES",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S01",
+    "kind": "caption",
+    "id": "DETAIL-route-01-step-01",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S01",
+    "kind": "caption",
+    "id": "DETAIL-route-02-step-01",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S01",
+    "kind": "caption",
+    "id": "DETAIL-route-05-step-02",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S01",
+    "kind": "caption",
+    "id": "RESTORE-supply",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S02",
+    "kind": "item",
+    "id": "Y_TIME",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S02",
+    "kind": "item",
+    "id": "Y_METHOD",
+    "literal_and_reference_errors": [
+      "LITERAL_STRUCTURE: SMILES"
+    ],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": false,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S02",
+    "kind": "item",
+    "id": "Y_STEPS",
+    "literal_and_reference_errors": [
+      "LITERAL_NUMBER: values/atom IDs/route IDs/versions must use fact references"
+    ],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": false,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S02",
+    "kind": "item",
+    "id": "Y_INPUT",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S02",
+    "kind": "item",
+    "id": "Y_EVAL",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S02",
+    "kind": "item",
+    "id": "MODEL_FAILURES",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S03",
+    "kind": "item",
+    "id": "L_PRIMARY",
+    "literal_and_reference_errors": [
+      "LITERAL_NUMBER: values/atom IDs/route IDs/versions must use fact references",
+      "LITERAL_STRUCTURE: SMILES",
+      "LITERAL_UNIT: recorded physical units are inserted by code"
+    ],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": false,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S03",
+    "kind": "item",
+    "id": "L_MCMASTER",
+    "literal_and_reference_errors": [
+      "LITERAL_NUMBER: values/atom IDs/route IDs/versions must use fact references",
+      "LITERAL_UNIT: recorded physical units are inserted by code"
+    ],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": false,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S03",
+    "kind": "item",
+    "id": "L_COURSE",
+    "literal_and_reference_errors": [
+      "LITERAL_STRUCTURE: SMILES"
+    ],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": false,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S04",
+    "kind": "item",
+    "id": "A_EPI",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S04",
+    "kind": "item",
+    "id": "A_MOPAC",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S04",
+    "kind": "item",
+    "id": "A_VISUAL",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S04",
+    "kind": "item",
+    "id": "A_PHASE",
+    "literal_and_reference_errors": [
+      "LITERAL_NUMBER: values/atom IDs/route IDs/versions must use fact references",
+      "LITERAL_UNIT: recorded physical units are inserted by code"
+    ],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": false,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S04",
+    "kind": "item",
+    "id": "A_EXPOSURE",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S04",
+    "kind": "caption",
+    "id": "SCI-EPI",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S04",
+    "kind": "caption",
+    "id": "SCI-MOPAC",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S04",
+    "kind": "caption",
+    "id": "home-19_paba_ball_and_stick",
+    "literal_and_reference_errors": [
+      "LITERAL_NUMBER: values/atom IDs/route IDs/versions must use fact references"
+    ],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": false,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S04",
+    "kind": "caption",
+    "id": "home-13_ethanol_ball_and_stick",
+    "literal_and_reference_errors": [
+      "LITERAL_NUMBER: values/atom IDs/route IDs/versions must use fact references"
+    ],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": false,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S04",
+    "kind": "caption",
+    "id": "RESTORE-distance",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S04",
+    "kind": "caption",
+    "id": "RESTORE-angle",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S04",
+    "kind": "caption",
+    "id": "RESTORE-paba-edge",
+    "literal_and_reference_errors": [
+      "LITERAL_NUMBER: values/atom IDs/route IDs/versions must use fact references"
+    ],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": false,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S05",
+    "kind": "item",
+    "id": "H_MATCH",
+    "literal_and_reference_errors": [
+      "LITERAL_NUMBER: values/atom IDs/route IDs/versions must use fact references",
+      "LITERAL_STRUCTURE: CCOC(=O)c1ccc(N)cc1",
+      "RAW_STRUCTURE_TOKEN: CCOC(=O)c1ccc(N)cc1"
+    ],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": false,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S05",
+    "kind": "item",
+    "id": "H_DIFF",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S05",
+    "kind": "item",
+    "id": "H_RUBRIC",
+    "literal_and_reference_errors": [
+      "LITERAL_STRUCTURE: SMILES"
+    ],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": false,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": false
+  },
+  {
+    "section": "S06",
+    "kind": "item",
+    "id": "EXECUTIVE",
+    "literal_and_reference_errors": [
+      "LITERAL_NUMBER: values/atom IDs/route IDs/versions must use fact references",
+      "LITERAL_UNIT: recorded physical units are inserted by code"
+    ],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": false,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": true
+  },
+  {
+    "section": "S06",
+    "kind": "item",
+    "id": "INTRO",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": true
+  },
+  {
+    "section": "S06",
+    "kind": "item",
+    "id": "SELECTION",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": true
+  },
+  {
+    "section": "S06",
+    "kind": "item",
+    "id": "CONCLUSION",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": true
+  },
+  {
+    "section": "S06",
+    "kind": "item",
+    "id": "DEC_01_ADV",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": true
+  },
+  {
+    "section": "S06",
+    "kind": "item",
+    "id": "DEC_01_LIMIT",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": true
+  },
+  {
+    "section": "S06",
+    "kind": "item",
+    "id": "DEC_01_PRIORITY",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": true
+  },
+  {
+    "section": "S06",
+    "kind": "item",
+    "id": "DEC_01_CHECK",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": true
+  },
+  {
+    "section": "S06",
+    "kind": "item",
+    "id": "DEC_02_ADV",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": true
+  },
+  {
+    "section": "S06",
+    "kind": "item",
+    "id": "DEC_02_LIMIT",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": true
+  },
+  {
+    "section": "S06",
+    "kind": "item",
+    "id": "DEC_02_PRIORITY",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": true
+  },
+  {
+    "section": "S06",
+    "kind": "item",
+    "id": "DEC_02_CHECK",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": true
+  },
+  {
+    "section": "S06",
+    "kind": "item",
+    "id": "DEC_05_ADV",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": true
+  },
+  {
+    "section": "S06",
+    "kind": "item",
+    "id": "DEC_05_LIMIT",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": true
+  },
+  {
+    "section": "S06",
+    "kind": "item",
+    "id": "DEC_05_PRIORITY",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": true
+  },
+  {
+    "section": "S06",
+    "kind": "item",
+    "id": "DEC_05_CHECK",
+    "literal_and_reference_errors": [],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": true,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": true
+  },
+  {
+    "section": "S06",
+    "kind": "caption",
+    "id": "old-target",
+    "literal_and_reference_errors": [
+      "RAW_STRUCTURE_TOKEN: ()"
+    ],
+    "missing_required_sources": [],
+    "foreign_sources": [],
+    "block_format_checks_pass": false,
+    "semantic_verdict": "NOT_CERTIFIED; see targeted independent findings",
+    "diagnostic_flat_schema_read": true
+  }
+]

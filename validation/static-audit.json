@@ -9,7 +9,429 @@
   "manifest_missing_or_changed": [],
   "missing_source_units": [],
   "report_figure_errors": [],
+  "mopac_public_provenance": {
+    "pass": true,
+    "errors": [],
+    "execution_artifacts": 75,
+    "conformer_rows": 25,
+    "numeric_data_changed": false
+  },
+  "selected_authoring_history": {
+    "pass": true,
+    "errors": [],
+    "last_three_request_systems_checked": 3,
+    "selected_response_sets": 7,
+    "accepted_unit_records_checked": 58,
+    "accepted_unit_raw_matches": [
+      {
+        "source_text_SHA256": "45c8548a8d24989d5154d1027f0dd07a80507698f2eebcaa681e1ccf2eab68cd",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/INTRO"
+        ]
+      },
+      {
+        "source_text_SHA256": "a4f802ccf830573b612faa58cd23b0d78ae6d69be4d81c05e8f76e6a6fac6e65",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/SELECTION"
+        ]
+      },
+      {
+        "source_text_SHA256": "b5c164f022d1ec1c3d269739972ec66f4fd103e79ff18a69f4d744ae054de3cf",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/SELECTION"
+        ]
+      },
+      {
+        "source_text_SHA256": "71d3b4df0276671bb5383d236318898b04a56dcb53110b32c4b5c342214df756",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/EXECUTIVE"
+        ]
+      },
+      {
+        "source_text_SHA256": "89aa7a89e659b1ad05e5d01e32349aa7fde38beae9a5cb870591555d49c48119",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/CONCLUSION"
+        ]
+      },
+      {
+        "source_text_SHA256": "9922b7c1bf3fc32b5ab156a35255325f7d82b6c11f1385a3e6c232dfdb2bca54",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/EXECUTIVE"
+        ]
+      },
+      {
+        "source_text_SHA256": "370803e8c37bf12dda9e7d0563fdff049c3d89700f2bd36e0ad2136814e89781",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/CONCLUSION"
+        ]
+      },
+      {
+        "source_text_SHA256": "89aa7a89e659b1ad05e5d01e32349aa7fde38beae9a5cb870591555d49c48119",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/CONCLUSION"
+        ]
+      },
+      {
+        "source_text_SHA256": "d01725fa4075d7e102afc71094d2bbb42d1e31f289f0fb59dbd5f8eec6a9eedd",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/CONCLUSION"
+        ]
+      },
+      {
+        "source_text_SHA256": "34e26ab86892f66eddf41c7c83dfce023d1c8df199cf697f66791643a9e22cdb",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/CONCLUSION"
+        ]
+      },
+      {
+        "source_text_SHA256": "fe8364215e38334be8cbabec813fd00b7a4afd892dd5e0271c37254adfd0041a",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/CONCLUSION"
+        ]
+      },
+      {
+        "source_text_SHA256": "59d347854da3d5e77e5f763297e43df0d7257048387ff474ebae746622c6cbb9",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/CONCLUSION"
+        ]
+      },
+      {
+        "source_text_SHA256": "df832dbf78c62386458148605395dd33970da8facfef1f1ec381dd23fd967635",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/CONCLUSION"
+        ]
+      },
+      {
+        "source_text_SHA256": "810c56d04641ccf5dd4015924c416ba59fd68114a752b2951e634361040ff818",
+        "raw_locations": [
+          "earlier-baseline-S04"
+        ]
+      },
+      {
+        "source_text_SHA256": "b75e2e705a2604f58210d7acdffb71fb3142b8aebeae273c354b4073107aef8e",
+        "raw_locations": [
+          "earlier-baseline-S04"
+        ]
+      },
+      {
+        "source_text_SHA256": "26c5bd3f55e0683075a3b8d98c70b7fd091f1bda613e38c84d5b7e6acdd2d02a",
+        "raw_locations": [
+          "visualizer",
+          "visualizer#json/blocks/A_VISUAL/text",
+          "visualizer#json/blocks/A_VISUAL/claim_sources/0/claim"
+        ]
+      },
+      {
+        "source_text_SHA256": "2692d2808b4ba536b90f1985de5d57edad2c5f11103f1a7be0e55193a2578410",
+        "raw_locations": [
+          "earlier-baseline-S04",
+          "visualizer",
+          "visualizer#json/blocks/A_EXPOSURE/text",
+          "visualizer#json/blocks/A_EXPOSURE/claim_sources/0/claim"
+        ]
+      },
+      {
+        "source_text_SHA256": "02e910062832a11017a95f6ef682f8928677a75297c163d0d54d32bc95910b08",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/CONCLUSION"
+        ]
+      },
+      {
+        "source_text_SHA256": "9413cb9f1f1ded6fac77380250d7d587cfbfa2b513fb63141ffe6d629e458346",
+        "raw_locations": [
+          "selection-decision"
+        ]
+      },
+      {
+        "source_text_SHA256": "775079e1eaa182af9abffa9a4a54b0ad3876e24f75bb7df5eaed81245969ce25",
+        "raw_locations": [
+          "P03-harness-method",
+          "P03-harness-method#json/H_RUBRIC"
+        ]
+      },
+      {
+        "source_text_SHA256": "58bf778a9a246d06f5d6992401acbb9d62b91663048d63f71c63f998cafb4d48",
+        "raw_locations": [
+          "P03-harness-method",
+          "P03-harness-method#json/H_RUBRIC"
+        ]
+      },
+      {
+        "source_text_SHA256": "e6f61ea84cfd5bfd88ac1862f89d5454a929ece1ed5f6e3a4a879e79adeed0ed",
+        "raw_locations": [
+          "P03-harness-method",
+          "P03-harness-method#json/H_RUBRIC"
+        ]
+      },
+      {
+        "source_text_SHA256": "4433bd261142671187c4ebeeafe363746826baa11bdca4e7005fcaec5364042a",
+        "raw_locations": [
+          "P03-harness-method",
+          "P03-harness-method#json/H_RUBRIC"
+        ]
+      },
+      {
+        "source_text_SHA256": "f1cf963f66cd6cd3d5c7271135e7223bdcdfd3fa130a02f4169c1002308c44b2",
+        "raw_locations": [
+          "P03-harness-method",
+          "P03-harness-method#json/Y_METHOD"
+        ]
+      },
+      {
+        "source_text_SHA256": "754369d40f222108b9f1a691e2739b53b0767cfe8236352da9a350ff4d4ab3e5",
+        "raw_locations": [
+          "language"
+        ]
+      },
+      {
+        "source_text_SHA256": "c35b1c47961c5d095778c6e2a124444524dc207ccd8c10031f24cde3a79d695a",
+        "raw_locations": [
+          "language"
+        ]
+      },
+      {
+        "source_text_SHA256": "73d11dbedaa6510929e3bb595c4291f2a71c4aeb8327511ad730e4f8812eb588",
+        "raw_locations": [
+          "P03-harness-method",
+          "P03-harness-method#json/Y_METHOD"
+        ]
+      },
+      {
+        "source_text_SHA256": "f0b6994945abded42afa51b566437355d1baeec318681306b0d25f64aa473ccb",
+        "raw_locations": [
+          "P03-harness-method",
+          "P03-harness-method#json/Y_METHOD"
+        ]
+      },
+      {
+        "source_text_SHA256": "0bb191f9f92c11fba77a2abbd88a08deeb6c18e3741fcdc5e2d009a0ab03e118",
+        "raw_locations": [
+          "P03-harness-method",
+          "P03-harness-method#json/Y_METHOD"
+        ]
+      },
+      {
+        "source_text_SHA256": "6660efa70d1b7ffc6b04b10b47cae2ac8a929c9d277448ec69f79ce4f3c9f101",
+        "raw_locations": [
+          "P03-harness-method",
+          "P03-harness-method#json/Y_METHOD"
+        ]
+      },
+      {
+        "source_text_SHA256": "377bc024312c98aaf3952b1847cb9089c380e8a9836d9f7a74b2e41c5ac63ee5",
+        "raw_locations": [
+          "P03-harness-method",
+          "P03-harness-method#json/Y_METHOD"
+        ]
+      },
+      {
+        "source_text_SHA256": "9b82501bf2590ccee85ac89a0e596b9159ee80d8855e8c60792c64f9d3199c80",
+        "raw_locations": [
+          "P03-harness-method",
+          "P03-harness-method#json/Y_METHOD"
+        ]
+      },
+      {
+        "source_text_SHA256": "a71b30d8c6743156af348503cbb9b880a345fef8f7f272810250269fb5debe93",
+        "raw_locations": [
+          "P04-limits-style",
+          "P04-limits-style#json/MODEL_FAILURES"
+        ]
+      },
+      {
+        "source_text_SHA256": "45b4b1bc50ba9b950dbdbb6d40cbf2c0c9be85f314944e4a1d0af942430858a7",
+        "raw_locations": [
+          "P04-limits-style",
+          "P04-limits-style#json/MODEL_FAILURES"
+        ]
+      },
+      {
+        "source_text_SHA256": "de2d991e86af6efef686022cdbf956d17cfdb495d2f8544dfee27a77191c9dd8",
+        "raw_locations": [
+          "P04-limits-style",
+          "P04-limits-style#json/Y_EVAL"
+        ]
+      },
+      {
+        "source_text_SHA256": "9a22cc7ea8ee76363ed7d84cdf55ae6f6fc1237fc7cf2fe12c6791d0ef734232",
+        "raw_locations": [
+          "P04-limits-style",
+          "P04-limits-style#json/Y_EVAL"
+        ]
+      },
+      {
+        "source_text_SHA256": "3361ebcbf818c11e188ad7351c10a89b57927fa57e448b5bd4da237b1bf43f70",
+        "raw_locations": [
+          "P04-limits-style",
+          "P04-limits-style#json/Y_EVAL"
+        ]
+      },
+      {
+        "source_text_SHA256": "fc4dae883fa79854653911e6f8c7643c1d0c68b00d2057be1c0ec8932f7f7da2",
+        "raw_locations": [
+          "P04-limits-style",
+          "P04-limits-style#json/MODEL_FAILURES"
+        ]
+      },
+      {
+        "source_text_SHA256": "72e9596b4f3b56e1448718dca2c8b858e7b75a8fc4bbdd2a3779b6541590b24c",
+        "raw_locations": [
+          "P04-limits-style",
+          "P04-limits-style#json/MODEL_FAILURES"
+        ]
+      },
+      {
+        "source_text_SHA256": "2defa4e9f513ee502324f9acfef6b454b2c4260256bb170e223fe35a1d140848",
+        "raw_locations": [
+          "P04-limits-style",
+          "P04-limits-style#json/MODEL_FAILURES"
+        ]
+      },
+      {
+        "source_text_SHA256": "49494a47d6838bc3dfe808d9216595d511f0d616bc4c58cb924ea9337adde69f",
+        "raw_locations": [
+          "P04-limits-style",
+          "P04-limits-style#json/MODEL_FAILURES"
+        ]
+      },
+      {
+        "source_text_SHA256": "2c7fc7b99435a95e0ff7a9c0285e9f97f5e363adc2ce2f009ae94f105fae691a",
+        "raw_locations": [
+          "P04-limits-style",
+          "P04-limits-style#json/MODEL_FAILURES"
+        ]
+      },
+      {
+        "source_text_SHA256": "682bd752fed9f0f04ea59d57b748e402c2c94e7de8a322e9c3dbe004988cbba5",
+        "raw_locations": [
+          "P04-limits-style",
+          "P04-limits-style#json/MODEL_FAILURES"
+        ]
+      },
+      {
+        "source_text_SHA256": "fd74fe384f19a0c80f4dbe063896be91ef47817c3bda7257b728af2acac97dbd",
+        "raw_locations": [
+          "P04-limits-style",
+          "P04-limits-style#json/MODEL_FAILURES"
+        ]
+      },
+      {
+        "source_text_SHA256": "cefbd4e63b16a528dfb94da0243db8b78432bd32c35b1e1fd30641ecb9508855",
+        "raw_locations": [
+          "P04-limits-style",
+          "P04-limits-style#json/L_COURSE"
+        ]
+      },
+      {
+        "source_text_SHA256": "419fda038e112341901f73e52fa47a6441392ff4a44db52f6eadb421631bfd7f",
+        "raw_locations": [
+          "P04-limits-style",
+          "P04-limits-style#json/L_COURSE"
+        ]
+      },
+      {
+        "source_text_SHA256": "623a98c35aa21a19b3a181e50cdb5c3403a4f8e580c129fd60b5d025c3c51e57",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/route_rows/0/advantages"
+        ]
+      },
+      {
+        "source_text_SHA256": "fc627ad1abf3572c86d2b3710214bb39c17dadc6a291434fbbf3d8c49f344a2f",
+        "raw_locations": [
+          "selection-decision"
+        ]
+      },
+      {
+        "source_text_SHA256": "4e1e1504df411c6849b981317324bb5b74f0c07276448fe340e2fd390f6a4b07",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/route_rows/0/priority"
+        ]
+      },
+      {
+        "source_text_SHA256": "8520d5766da2b4708ce1b744a90add3c11a7ae8a96a654ce5d9959ecee83424c",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/route_rows/0/experimental_checks"
+        ]
+      },
+      {
+        "source_text_SHA256": "99ed1a30e072342ffe4c26be9e83696cede6b6f5456d631734b4c513fe3d8315",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/route_rows/1/advantages"
+        ]
+      },
+      {
+        "source_text_SHA256": "2a6a617af1a716f34e66a05df9f1ef6de854b9b3320be2aacc136e59401d6599",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/route_rows/1/limitations"
+        ]
+      },
+      {
+        "source_text_SHA256": "1ea7062fdd9f6cb5acf69f742127bf117d035babb3a741c0668f43337f82814c",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/route_rows/1/priority"
+        ]
+      },
+      {
+        "source_text_SHA256": "26e45b4a0670c68829bf6135f4b3a04e9dbf74e4008989935b90feedc6fd8211",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/route_rows/1/experimental_checks"
+        ]
+      },
+      {
+        "source_text_SHA256": "6b35d66b34a99402844fb3eb9da00b41224902d2d2894373aead45444a581021",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/route_rows/2/advantages"
+        ]
+      },
+      {
+        "source_text_SHA256": "27980af67687d0e39ac3c4ad0f033cf99c10a16b4487202e656513f51b357de7",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/route_rows/2/limitations"
+        ]
+      },
+      {
+        "source_text_SHA256": "68123ca1f1752aff40736daf6087d67a5233b6b2a3c95db24ab3cffd04b88f50",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/route_rows/2/priority"
+        ]
+      },
+      {
+        "source_text_SHA256": "ee4de6493c541f5dafc9f2183b40fcd51a1c4f659e45ef42dd17ab6808ed7e9f",
+        "raw_locations": [
+          "P01-narrative",
+          "P01-narrative#json/blocks/route_rows/2/experimental_checks"
+        ]
+      }
+    ],
+    "route02_override_checked": true,
+    "new_calls": 0,
+    "coverage": "Final correction and selected prior responses, not every historical call"
+  },
   "remote_URL_availability": "not checked offline",
-  "scope": "text, JSON/source syntax, DOCX XML/links, PDF text/links/metadata; raster privacy not OCR-classified",
+  "scope": "text, JSON/source syntax, DOCX XML/links, PDF text/links/metadata, MOPAC paths/EOL/hashes, selected authoring history; raster privacy not OCR-classified",
   "pass": true
 }

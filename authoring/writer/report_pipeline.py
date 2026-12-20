@@ -7,6 +7,12 @@ from datetime import datetime,timezone
 from collections import Counter
 import argparse,csv,hashlib,io,json,re,os,sys,urllib.request,urllib.error,html,shutil
 from fact_contract import Contract, VERSION as CONTRACT_VERSION
+import linkage,evidence_modes
+_ACTIVE_OVERLAY=None
+def activate_overlay(value=None):
+ global _ACTIVE_OVERLAY
+ if value is not None:evidence_modes.verify_frozen(value)
+ _ACTIVE_OVERLAY=value
 
 HERE=Path(__file__).resolve().parent
 def load(p):return json.loads(Path(p).read_text(encoding='utf-8-sig'))
@@ -17,12 +23,16 @@ def save(p,x):
  p.write_text(x if isinstance(x,str) else dumps(x),encoding='utf-8',newline='\n')
 def clean(s):return re.sub(r'<!--.*?-->','',s,flags=re.S)
 def markdown_table(columns,rows):
- def cell(x):return str(x if x is not None else '미확인').replace('|','\\|').replace('\n','<br>')
+ def cell(x):
+  value=str(x if x is not None else '미확인').replace('|','\\|').replace('\n','<br>')
+  # Recover only known range/unit encoding, not any scientific wording/value.
+  value=re.sub(r'(?<=\d)\?(?=\d)','–',value).replace(' ?C',' °C')
+  return value
  return '\n'.join(['| '+' | '.join(columns)+' |','| '+' | '.join('---' for _ in columns)+' |']+['| '+' | '.join(cell(r.get(k,'')) for k in columns)+' |' for r in rows])
 def table_record(id,owner,columns,rows,cites,body_rows=None):
  stream=io.StringIO(newline='');writer=csv.DictWriter(stream,fieldnames=columns,lineterminator='\n');writer.writeheader();writer.writerows([{c:r.get(c,'') for c in columns} for r in rows])
  csvtext=stream.getvalue();body=markdown_table(columns,body_rows if body_rows is not None else rows)
- return {'id':id,'owner':owner,'columns':columns,'rows':rows,'CSV':csvtext,'csv_SHA256':hashlib.sha256(csvtext.encode()).hexdigest(),'markdown':body,'markdown_SHA256':hashlib.sha256(body.encode()).hexdigest(),'cites':cites,'body_row_count':len(body_rows if body_rows is not None else rows)}
+ return {'id':id,'owner':owner,'columns':columns,'rows':rows,'CSV':csvtext,'csv_SHA256':hashlib.sha256(csvtext.encode()).hexdigest(),'markdown':body,'markdown_SHA256':hashlib.sha256(body.encode()).hexdigest(),'cites':cites,'raw_row_count':len(rows),'raw_columns':list(columns),'body_row_count':len(body_rows if body_rows is not None else rows)}
 
 def make_tables(units):
  """No inferred experimental facts. Raw CSVs remain lossless; display formatting separate."""
@@ -49,7 +59,7 @@ def make_tables(units):
    if key in c[scope]:stats.append({'field':scope+'.'+key,'value':c[scope][key]})
  tables.append(table_record('T_MODEL','S02',['field','value'],stats,['8','21','D16']))
  tables.append(table_record('T_REVIEW','S02',['route_id','step_id','support','limitations','correctness_verdict'],d['yield_review_steps'],['D16']))
- timeline=[{'object':'historical_execution','date':'2026-10-31','recorded_status':d['routes_and_steps']['steps'][0]['yield_record']['applicability']},
+ timeline=[{'object':'historical_execution','date':d['routes_and_steps']['steps'][0]['yield_record'].get('record_date','2026-10-31'),'recorded_status':d['routes_and_steps']['steps'][0]['yield_record']['applicability']},
            {'object':'official_method_review','date':c['method_source_review_completed_date'],'recorded_status':'completed'},
            {'object':'new_benzocaine_experimental_validation_records','date':'','recorded_status':len(c['new_benzocaine_experimental_validation_records'])}]
  tables.append(table_record('T_TIMELINE','S02',['object','date','recorded_status'],timeline,['D1','D16']))
@@ -70,11 +80,17 @@ def make_tables(units):
   raw=load(HERE/f'data/review-only/bonus/sources/H_{tag}_response.raw.json/response.raw.json')
   content=raw['choices'][0]['message']['content']
   row['response_content_UTF8_bytes_public_snapshot']=len(content.encode('utf-8'))
+  row['response_present']=bool(content)
+  row['request_bytes_basis']='historical original request metadata'
+  row['response_bytes_basis']='published response content UTF-8 snapshot'
  tables.append(table_record('T_HARNESS','S05',list(hr[0]),hr,['D8']))
  return {t['id']:t for t in tables}
 
 def context_data(config):
- units=load(HERE/'data/evidence-units.json');registry=load(HERE/'data/citation-registry.json');figures=load(HERE/'data/figure-manifest.json')
+ units=json.loads(dumps(_ACTIVE_OVERLAY['units'])) if _ACTIVE_OVERLAY else load(HERE/'data/evidence-units.json')
+ registry=load(HERE/'data/citation-registry.json');figures=load(HERE/'data/figure-manifest.json')
+ if _ACTIVE_OVERLAY:
+  registry['D1']={**registry['D1'],'title':'명시적으로 지정한 모델 실행 결과와 원시 출력','source_unit_ids':['routes_and_steps','parrot_candidates']}
  for relative,expected in load(HERE/'data/bonus-lock.json').items():
   if digest(HERE/relative)!=expected:raise ValueError('Bonus source snapshot changed: '+relative)
  tables=make_tables(units)
@@ -111,8 +127,15 @@ def context_data(config):
  tables['T_HARNESS_SCORE']['body_row_count']=len(display)
  hr=[]
  for row in tables['T_HARNESS']['rows']:
-  hr.append({'실행':row['run'],'메시지 역할':row['roles'],'내용 컨테이너':row['containers']})
+  hr.append({'실행':row['run'],'원본 요청 system bytes':row['system_bytes'],'원본 요청 user bytes':row['user_bytes'],'원본 요청 assistant 문맥 bytes':row['request_assistant_context_bytes'],'공개 응답 UTF-8 bytes':row['response_content_UTF8_bytes_public_snapshot'],'실제 응답 존재':row['response_present']})
  tables['T_HARNESS']['markdown']=markdown_table(list(hr[0]),hr)
+ roles=[{'실행':row['run'],'요청 메시지 역할':row['roles'],'요청 내용 컨테이너':row['containers']} for row in tables['T_HARNESS']['rows']]
+ tables['T_HARNESS_ROLES']=table_record('T_HARNESS_ROLES','S05',list(roles[0]),roles,['D8'])
+ tables['T_MAPPING']=linkage.mapping_table(units,table_record)
+ tables['T_COMPARISON_FACTS']=linkage.fact_comparison(units,table_record)
+ decision=[{'경로':route,**{title:'' for title in linkage.CELL_FIELDS.values()}} for route in linkage.ROUTES]
+ tables['T_DECISION']=linkage.transpose(table_record,table_record('T_DECISION','S06',list(decision[0]),decision,[]))
+ tables['T_DECISION']['requires_Solar_cells']=True
  selected=units['mopac_selected']['data']
  # Keep all25 values in raw CSV; selected records are already represented in the graph.
  tables['T_MOPAC']['markdown']=markdown_table(tables['T_MOPAC']['columns'],[r for r in tables['T_MOPAC']['rows'] if float(r['relative_heat_kcal_mol'])==0])
@@ -128,6 +151,9 @@ def context_data(config):
  headers={'route_id':'경로','step_id':'단계','rank':'후보 순위','sequence_score':'순서 생성 점수','smiles':'구조 SMILES','rdkit_formula':'분자식','identity':'물질 식별','pubchem_cid':'PubChem CID','raw_value':'원시 출력','yield_percent':'예측 수율 %','input_tokens':'입력 토큰','max_input_tokens':'입력 한도','input_truncated':'입력 잘림','conditions_in_input':'조건 입력 여부','field':'필드','value':'값','support':'지지 근거','limitations':'한계','correctness_verdict':'정확도 판단','object':'검토 대상','date':'날짜','recorded_status':'기록 상태','record':'문헌','substrate':'기질','catalyst':'촉매','solvent':'용매','temperature':'온도','time':'시간','yield':'수율','yield_basis':'수율 정의','species_id':'물질','conformer_index':'배좌','energy_quantity':'물리량','raw_heat_kcal_mol':'생성열 kcal/mol','relative_heat_kcal_mol':'동일물질 상대값','energy_unit':'단위','comparison_eligible':'비교 범위','measurement_id':'측정ID','atoms_visualizer_names':'원자','measurement':'측정 종류','unit':'단위'}
  for t in tables.values():
   lines=t['markdown'].splitlines();cells=lines[0].strip('| ').split(' | ');lines[0]='| '+' | '.join(headers.get(x,x) for x in cells)+' |';t['markdown']='\n'.join(lines)
+  t['raw_row_count']=len(t['rows'])
+  t['body_row_count']=len(t['markdown'].splitlines())-2
+  t['body_columns']=t['markdown'].splitlines()[0].strip('| ').split(' | ')
   t['markdown_SHA256']=hashlib.sha256(t['markdown'].encode()).hexdigest()
  return units,registry,figures,tables
 def writer_projection(value):
@@ -137,8 +163,10 @@ def writer_projection(value):
  if isinstance(value,list):return [writer_projection(v) for v in value]
  return value
 def bundle_hash():
- paths=[HERE/'config.json',HERE/'skill/SKILL.md',HERE/'report_pipeline.py',HERE/'fact_contract.py']+sorted((HERE/'data').rglob('*'))
- return hashlib.sha256(dumps({str(p.relative_to(HERE)):digest(p) for p in paths if p.is_file()}).encode()).hexdigest()
+ paths=[HERE/'config.json',HERE/'skill/SKILL.md']+sorted(HERE.glob('*.py'))+sorted((HERE/'data').rglob('*'))
+ repository=(HERE/'../..').resolve()
+ external=['analyses/mopac/analysis-summary.json','analyses/mopac/run-manifest.json','analyses/mopac/public-source-map.json','analyses/mopac/public-conformer-index.csv']
+ return hashlib.sha256(dumps({'files':{str(p.relative_to(HERE)):digest(p) for p in paths if p.is_file()},'external_sources':{name:digest(repository/name) for name in external},'model_run_overlay':_ACTIVE_OVERLAY}).encode()).hexdigest()
 def latest_cumulative(config,out=None):
  repo=(HERE/config['repository_relative']).resolve()
  candidates=[load(HERE/'data/ledger-baseline.json')['project_cumulative_conservative_USD']]
@@ -181,28 +209,39 @@ def prepare(out,config):
   for key in section['source_units']:
    datum=json.loads(dumps(units[key]['data']))
    if key=='additional_run_metadata':datum={'harness':datum['harness']} if section['id']=='S05' else {k:datum[k] for k in ['mopac','epi']}
+   if key=='additional_run_metadata' and section['id']=='S04':
+    # Service-health bookkeeping is retained in provenance, not used as a
+    # scientific claim about individual EPI requests.
+    datum['epi']={k:v for k,v in datum['epi'].items() if k!='service_health'}
+    summary=load((HERE/config['repository_relative'])/'analyses/mopac/analysis-summary.json')
+    datum['mopac']['recorded_calculation_type']=summary['method']
+   if key=='bonus_epi':datum['conditions-and-phase']=tables['T_PHASE']['rows']
    data[key]=writer_projection(datum)
   # Avoid repeating the exact same raw rows as CSV table evidence.
   for tid in section['tables']:
    key=config['table_source_units'].get(tid)
    if key:data.pop(key,None)
+  if section['id']=='S05':data.pop('additional_run_metadata',None)
   fixed={tid:{k:tables[tid][k] for k in ['id','CSV','csv_SHA256','body_row_count','cites']} for tid in section['tables']}
   # Positions are a code-only contract, not model output responsibilities.
   model_contract={k:v for k,v in section.items() if k not in ['layout_plan','format']}
   # Exact source identifiers are source links, not model-authored reference numbers.
   # Their claim-level adequacy is still a mandatory independent review.
   model_contract['citation_rule']='Use only [cite: ID] from allowed_citations and only for supported claims. Do not use a fact tag for a source ID.'
-  model_contract['format']={'protocol':'json-section-v1','output_schema':{'items':{x['id']:'Solar-written prose with exact fact/cite refs' for x in section['items']},'captions':{fid:'Solar-written caption text only' for fid in section['figures']}},'rule':'Return one JSON object only. Code adds fragment/item/caption boundaries; no control markers or tables in values.'}
+  model_contract['format']={'protocol':'structured-blocks-v4','output_schema':{'items':{x['id']:{'text':'Solar scientific interpretation; use short facts only when essential','sources':x.get('required_cites',[])} for x in section['items']},'captions':{fid:{'text':'Solar caption from documented observations','sources':[]} for fid in section['figures']}},'rule':'Return one JSON object. Every block has text and sources. Source IDs are selected only when they support that block. Code formats citation numbers, facts and placement.'}
   user={'section_contract':model_contract,'evidence_data':data,'fixed_tables':fixed,
         'allowed_citations':{k:{field:registry[k][field] for field in ['title','url','supports'] if field in registry[k]} for k in section['allowed_citations']},
         'owned_figures':[f for f in figures if f['figure_id'] in section['figures']],
+        'source_mode':'model-run' if _ACTIVE_OVERLAY else 'stored-evidence',
         'figure_pixels_sent':False,'data_keys_are_not_citations':True,
         'no_prior_manuscripts_or_Solar_sentences':True}
   user['fact_contract']={'version':CONTRACT_VERSION,'syntax':'[fact: short_alias] only; use aliases from this request',
        'aliases':contract.request_catalog(section),'source_scope':section['source_units']+['target'],
        'rules':'Write scientific interpretation. Code supplies exact numerical facts, settings, scores and structures in fixed tables. Do not repeat numerical table rows in prose. Use only listed short aliases when a name/value is essential. Never invent pointers, literals, placement markers or extra units. Captions describe only documented observations.'}
-  user['fixed_tables']={tid:{**v,'placement':'automatic; do not emit a table marker','fact_source':'code-owned factual table; do not refer to row numbers in output'} for tid,v in fixed.items()}
+  user['fixed_tables']={tid:{**v,'placement':'automatic; do not emit a table marker','fact_source':'code-owned factual table; do not refer to row numbers in output'} for tid,v in fixed.items() if tid!='T_DECISION'}
+  if 'T_DECISION' in fixed:user['interpretation_cells']={'table':'T_DECISION','source':'Only the designated DEC item texts are inserted. No empty cells or copied prior manuscript.','route_keys':list(linkage.ROUTES)}
   user['global_target']={key:units['target']['data'][key] for key in ['name','name_ko','formula','smiles','pubchem_cid']}
+  if section['id']=='S05':user['harness_io_contract']=[{'run':row['run'],'request_assistant_role_present':'assistant' in row['roles'].split(','),'actual_response_present':row['response_present'],'request_byte_scope':row['request_bytes_basis'],'response_byte_scope':row['response_bytes_basis']} for row in tables['T_HARNESS']['rows']]
   req={'model':config['model'],'messages':[{'role':'system','content':system},{'role':'user','content':json.dumps(user,ensure_ascii=False,separators=(',',':'))}],
        'temperature':0,'reasoning_effort':'none','max_tokens':section['max_output_tokens'],'n':1,'stream':False}
   save(out/f'requests/{section["id"]}.json',req)
@@ -228,8 +267,15 @@ def decode_section_output(section,text):
  data=json.loads(text,object_pairs_hook=unique)
  if set(data)!={'items','captions'} or not isinstance(data['items'],dict) or not isinstance(data['captions'],dict):raise ValueError('SECTION_JSON_SCHEMA')
  if set(data['items'])!={x['id'] for x in section['items']} or set(data['captions'])!=set(section['figures']):raise ValueError('SECTION_JSON_IDS')
- for value in list(data['items'].values())+list(data['captions'].values()):
-  if not isinstance(value,str) or re.search(r'\[\[|\[(?:/?caption|figure|table):?',value):raise ValueError('SECTION_JSON_NESTED_CONTROL')
+ for group in ['items','captions']:
+  for key,value in list(data[group].items()):
+   if section.get('output_protocol')=='structured-blocks-v4':
+    if not isinstance(value,dict) or set(value)!={'text','sources'} or not isinstance(value['text'],str) or not isinstance(value['sources'],list) or any(not isinstance(x,str) for x in value['sources']):raise ValueError('SECTION_TYPED_BLOCK: '+key)
+    if len(value['sources'])!=len(set(value['sources'])) or set(value['sources'])-set(section['allowed_citations']):raise ValueError('SECTION_SOURCE_IDS: '+key)
+    if re.search(r'\[cite:',value['text']):raise ValueError('INLINE_CITATION_NOT_TYPED: '+key)
+    data[group][key]=value['text']+' '+ ' '.join('[cite: '+x+']' for x in value['sources'])
+   value=data[group][key]
+   if not isinstance(value,str) or re.search(r'\[\[|\[(?:/?caption|figure|table):?',value):raise ValueError('SECTION_JSON_NESTED_CONTROL')
  fragments=[]
  for i,tag in enumerate(section['fragments']):
   ids=section.get('fragment_item_ownership',{}).get(tag,[x['id'] for x in section['items']])
@@ -240,15 +286,47 @@ def decode_section_output(section,text):
 
 def validate(section,text,config,units,registry,figures,tables):
  contract=Contract(config,units,registry,figures,tables)
- try:canonical=decode_section_output(section,text)
- except (ValueError,TypeError) as error:
+ machine_events=[];source_errors=[]
+ try:
+  def unique(pairs):
+   obj={}
+   for key,value in pairs:
+    if key in obj:raise ValueError('DUPLICATE_JSON_KEY: '+key)
+    obj[key]=value
+   return obj
+  payload=json.loads(text,object_pairs_hook=unique)
+  rawitems={k:(v.get('text','') if isinstance(v,dict) else v) for k,v in payload.get('items',{}).items()}
+  rawcaps={k:(v.get('text','') if isinstance(v,dict) else v) for k,v in payload.get('captions',{}).items()}
+  source_errors=linkage.semantic_issues(section,rawitems,rawcaps,contract)
+  # Preserve response bytes; normalize only exact verified identity lexemes.
+  for group in ['items','captions']:
+   for key,value in payload.get(group,{}).items():
+    original=value.get('text','') if isinstance(value,dict) else value
+    normalized,events=linkage.normalize_surface(section,original,contract)
+    machine_events += [{'block':key,**event} for event in events]
+    if isinstance(value,dict):value['text']=normalized
+    else:payload[group][key]=normalized
+  canonical=decode_section_output(section,json.dumps(payload,ensure_ascii=False))
+ except (ValueError,TypeError,AttributeError) as error:
   result=contract.validate(section,'');result['errors'].append('SECTION_PROTOCOL: '+str(error));result['structural_pass']=False
  else:result=contract.validate(section,canonical)
+ result['scientific_errors']=source_errors
+ result['machine_normalization']=machine_events
+ if source_errors:
+  result['errors'] += ['SOURCE_CONTRADICTION: '+x['item']+':'+x['code'] for x in source_errors]
+  result['review_flags']=source_errors;result['structural_pass']=False
  result['protocol_raw_text_SHA256']=hashlib.sha256(text.encode()).hexdigest()
  return result
 
 def assemble(results,config,units,registry,figures,tables):
- return Contract(config,units,registry,figures,tables).assemble(results)
+ tables=json.loads(dumps(tables));contract=Contract(config,units,registry,figures,tables)
+ if any(not r['structural_pass'] for r in results.values()):raise ValueError('Failed response: no dynamic table or document assembly')
+ section=next(s for s in config['sections'] if s['id']=='S06')
+ dynamic,trace=linkage.render_decisions(results,section,contract,table_record)
+ tables['T_DECISION']=dynamic
+ text,record=Contract(config,units,registry,figures,tables).assemble(results)
+ record['dynamic_Solar_cells']=len(section['table_only_items']);record['dynamic_cell_fact_insertions']=trace
+ return text,record
 
 def audit_run(out,config):
  if load(Path(out)/'bundle.json')['bundle_SHA256']!=bundle_hash():raise ValueError('Bundle changed since request preparation')

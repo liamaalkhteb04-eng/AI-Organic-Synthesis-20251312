@@ -1854,9 +1854,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.42802",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/ethyl-4-nitrobenzoate/conformer-01/ethyl-4-nitrobenzoate-conf-01.mop",
+        "input_file": "analyses/mopac/ethyl-4-nitrobenzoate/conformer-01/ethyl-4-nitrobenzoate-conf-01.mop",
         "input_sha256": "985f241124e0a4dcea5fe63b2be5f52fbdee44a94bb335b2b3d5f4183c4653ba",
-        "raw_file": "inputs/raw_analyses/mopac/ethyl-4-nitrobenzoate/conformer-01/ethyl-4-nitrobenzoate-conf-01.out",
+        "raw_file": "analyses/mopac/ethyl-4-nitrobenzoate/conformer-01/ethyl-4-nitrobenzoate-conf-01.out",
         "raw_sha256": "2d00add4d7a4dd6c601d66c7a1f0c916bbdd20b680e91969028d5c56df7cde08",
         "raw_heat_line": "261",
         "relative_heat_kcal_mol": "0.0025600000000025602",
@@ -1865,7 +1865,11 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/ethyl-4-nitrobenzoate/conformer-01/ethyl-4-nitrobenzoate-conf-01.out",
+        "execution_raw_sha256": "3659c9248d51036e9fbb0f613923e23af7ffa59d56031f76e1fe565fa25297ce",
+        "historical_input_file": "inputs/raw_analyses/mopac/ethyl-4-nitrobenzoate/conformer-01/ethyl-4-nitrobenzoate-conf-01.mop",
+        "execution_input_sha256": "ca0e4b87cabd46e429435fdc4cdb9f4aedd5637f43b1ca238ba7f9fef13a489f"
       },
       {
         "species_id": "ethyl-4-nitrobenzoate",
@@ -1883,9 +1887,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.32084",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/ethyl-4-nitrobenzoate/conformer-02/ethyl-4-nitrobenzoate-conf-02.mop",
+        "input_file": "analyses/mopac/ethyl-4-nitrobenzoate/conformer-02/ethyl-4-nitrobenzoate-conf-02.mop",
         "input_sha256": "ad12dc20703237adad2fe64480c300cce71a33077a1347acc0e1825e6d968035",
-        "raw_file": "inputs/raw_analyses/mopac/ethyl-4-nitrobenzoate/conformer-02/ethyl-4-nitrobenzoate-conf-02.out",
+        "raw_file": "analyses/mopac/ethyl-4-nitrobenzoate/conformer-02/ethyl-4-nitrobenzoate-conf-02.out",
         "raw_sha256": "7ed804a6d3a6d9e8a2a8afe0ac3bfbb3e376e513f08a3c55d01f21a6812b61e9",
         "raw_heat_line": "257",
         "relative_heat_kcal_mol": "0.5198900000000037",
@@ -1894,7 +1898,11 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/ethyl-4-nitrobenzoate/conformer-02/ethyl-4-nitrobenzoate-conf-02.out",
+        "execution_raw_sha256": "0caf23f2bd4bcb6086926c0ae648235721b811c2ee25bc1075067e5f45adb9ae",
+        "historical_input_file": "inputs/raw_analyses/mopac/ethyl-4-nitrobenzoate/conformer-02/ethyl-4-nitrobenzoate-conf-02.mop",
+        "execution_input_sha256": "e1bc7cf0c726fd5fb4ff52ba860b9c27a03bb0cc53907950f76e43ea6bbb87a5"
       },
       {
         "species_id": "ethyl-4-nitrobenzoate",
@@ -1912,9 +1920,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.4251",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/ethyl-4-nitrobenzoate/conformer-03/ethyl-4-nitrobenzoate-conf-03.mop",
+        "input_file": "analyses/mopac/ethyl-4-nitrobenzoate/conformer-03/ethyl-4-nitrobenzoate-conf-03.mop",
         "input_sha256": "a293d8443832b0139933d8a333170fd0fdb6595b28b98274ec11992bdb7b9dc5",
-        "raw_file": "inputs/raw_analyses/mopac/ethyl-4-nitrobenzoate/conformer-03/ethyl-4-nitrobenzoate-conf-03.out",
+        "raw_file": "analyses/mopac/ethyl-4-nitrobenzoate/conformer-03/ethyl-4-nitrobenzoate-conf-03.out",
         "raw_sha256": "dcb1f7483fa3475cea2c80aacb550d7e58c0abbe4fa45d71fd2815cfc782e90b",
         "raw_heat_line": "262",
         "relative_heat_kcal_mol": "0.0009000000000014552",
@@ -1923,7 +1931,11 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/ethyl-4-nitrobenzoate/conformer-03/ethyl-4-nitrobenzoate-conf-03.out",
+        "execution_raw_sha256": "602ab9d344cc19845282ef29bba88aaef0dce8c798f0da9ecd290eebf581775e",
+        "historical_input_file": "inputs/raw_analyses/mopac/ethyl-4-nitrobenzoate/conformer-03/ethyl-4-nitrobenzoate-conf-03.mop",
+        "execution_input_sha256": "8ca16a3b5201e1187dbbe745e42d58f2b4472213bd3ee5c41c09fdce5d90b951"
       },
       {
         "species_id": "ethyl-4-nitrobenzoate",
@@ -1941,9 +1953,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.42843",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/ethyl-4-nitrobenzoate/conformer-04/ethyl-4-nitrobenzoate-conf-04.mop",
+        "input_file": "analyses/mopac/ethyl-4-nitrobenzoate/conformer-04/ethyl-4-nitrobenzoate-conf-04.mop",
         "input_sha256": "fc7df934952a22f6242ee49dfe77fcdd6188ef6aae821ef77c766cb2468537c8",
-        "raw_file": "inputs/raw_analyses/mopac/ethyl-4-nitrobenzoate/conformer-04/ethyl-4-nitrobenzoate-conf-04.out",
+        "raw_file": "analyses/mopac/ethyl-4-nitrobenzoate/conformer-04/ethyl-4-nitrobenzoate-conf-04.out",
         "raw_sha256": "889546d4192fdd2f78cc75a0f70f558c6a7f70ac7c85874340dc9479c852fe13",
         "raw_heat_line": "261",
         "relative_heat_kcal_mol": "0.0",
@@ -1952,7 +1964,11 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/ethyl-4-nitrobenzoate/conformer-04/ethyl-4-nitrobenzoate-conf-04.out",
+        "execution_raw_sha256": "bd872222e031df25b167b8dfdfb4b5ea24d4cd81a3d44cfba2cf000cffbcd0ee",
+        "historical_input_file": "inputs/raw_analyses/mopac/ethyl-4-nitrobenzoate/conformer-04/ethyl-4-nitrobenzoate-conf-04.mop",
+        "execution_input_sha256": "c4a6e819c15da5dd80b4f41044afe5951634be94cd37ed8a316b3ce8eafb5b23"
       },
       {
         "species_id": "ethyl-4-nitrobenzoate",
@@ -1970,9 +1986,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.41889",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/ethyl-4-nitrobenzoate/conformer-05/ethyl-4-nitrobenzoate-conf-05.mop",
+        "input_file": "analyses/mopac/ethyl-4-nitrobenzoate/conformer-05/ethyl-4-nitrobenzoate-conf-05.mop",
         "input_sha256": "62440b28d88c9ae4562ed069f66c40eccc2a0f59b1b6f5ae8e8e52b04246a298",
-        "raw_file": "inputs/raw_analyses/mopac/ethyl-4-nitrobenzoate/conformer-05/ethyl-4-nitrobenzoate-conf-05.out",
+        "raw_file": "analyses/mopac/ethyl-4-nitrobenzoate/conformer-05/ethyl-4-nitrobenzoate-conf-05.out",
         "raw_sha256": "8155c8251829fafbe0fca4ac4112657dd8dde72415fd1150da161f8452819831",
         "raw_heat_line": "262",
         "relative_heat_kcal_mol": "0.0019200000000125783",
@@ -1981,7 +1997,11 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/ethyl-4-nitrobenzoate/conformer-05/ethyl-4-nitrobenzoate-conf-05.out",
+        "execution_raw_sha256": "dfaa16f577a0f7d6e70c2459da7b18aecca7282b015b6b9e1016ab1bc90ce43b",
+        "historical_input_file": "inputs/raw_analyses/mopac/ethyl-4-nitrobenzoate/conformer-05/ethyl-4-nitrobenzoate-conf-05.mop",
+        "execution_input_sha256": "aea19adfde0111b0bada9b8031cfbfee163c1f86afae1822d99ee04334d37cd3"
       },
       {
         "species_id": "benzocaine",
@@ -1999,9 +2019,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.39984",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/benzocaine/conformer-01/benzocaine-conf-01.mop",
+        "input_file": "analyses/mopac/benzocaine/conformer-01/benzocaine-conf-01.mop",
         "input_sha256": "63ecd295c286d3ac841d455ff552238b5a9199154d184b1d55696efc97dbda96",
-        "raw_file": "inputs/raw_analyses/mopac/benzocaine/conformer-01/benzocaine-conf-01.out",
+        "raw_file": "analyses/mopac/benzocaine/conformer-01/benzocaine-conf-01.out",
         "raw_sha256": "f15be553c9441be962632385af72ce3824c94d139b23843f3b1e8d5edbbbb5c9",
         "raw_heat_line": "261",
         "relative_heat_kcal_mol": "0.0",
@@ -2010,7 +2030,11 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/benzocaine/conformer-01/benzocaine-conf-01.out",
+        "execution_raw_sha256": "db314dae12dd5b7655b5b7534978f512cec4e954741424d86e1d54673315284e",
+        "historical_input_file": "inputs/raw_analyses/mopac/benzocaine/conformer-01/benzocaine-conf-01.mop",
+        "execution_input_sha256": "28fc8ebe69bccbbad9f09046a15b65520289acf127691ab2422df7f32cd400ea"
       },
       {
         "species_id": "benzocaine",
@@ -2028,9 +2052,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.43396",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/benzocaine/conformer-02/benzocaine-conf-02.mop",
+        "input_file": "analyses/mopac/benzocaine/conformer-02/benzocaine-conf-02.mop",
         "input_sha256": "d339663feca2639089580ac09686d20498ec3b69edf32a2f0178c880bb313aa3",
-        "raw_file": "inputs/raw_analyses/mopac/benzocaine/conformer-02/benzocaine-conf-02.out",
+        "raw_file": "analyses/mopac/benzocaine/conformer-02/benzocaine-conf-02.out",
         "raw_sha256": "2b82c2ee6eff166818d3311f601d22c1a5d212036307df5e95edfddae3f24590",
         "raw_heat_line": "254",
         "relative_heat_kcal_mol": "0.49849999999999284",
@@ -2039,7 +2063,11 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/benzocaine/conformer-02/benzocaine-conf-02.out",
+        "execution_raw_sha256": "c839848b4846ed7696fd0244ec4317097d5f5043fe820c339c486dc8c76bf896",
+        "historical_input_file": "inputs/raw_analyses/mopac/benzocaine/conformer-02/benzocaine-conf-02.mop",
+        "execution_input_sha256": "e091ecb185a91742c3a4095be67aa2f8997e6828f5918972cce5ce347d43d569"
       },
       {
         "species_id": "benzocaine",
@@ -2057,9 +2085,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.49444",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/benzocaine/conformer-03/benzocaine-conf-03.mop",
+        "input_file": "analyses/mopac/benzocaine/conformer-03/benzocaine-conf-03.mop",
         "input_sha256": "5c8c881e54bfd77fae84ce57b063ba6d071834d827f778fe5870b2ba6ca50c64",
-        "raw_file": "inputs/raw_analyses/mopac/benzocaine/conformer-03/benzocaine-conf-03.out",
+        "raw_file": "analyses/mopac/benzocaine/conformer-03/benzocaine-conf-03.out",
         "raw_sha256": "1f538aa0d13396511c3a5161874ec6600c8b5b30d37465f958992fea5ecd96ac",
         "raw_heat_line": "262",
         "relative_heat_kcal_mol": "0.0012299999999925149",
@@ -2068,7 +2096,11 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/benzocaine/conformer-03/benzocaine-conf-03.out",
+        "execution_raw_sha256": "8b7dab0f5b88acf4ac40692410d2d8709378a15456df8b2398ea2428f5b8396e",
+        "historical_input_file": "inputs/raw_analyses/mopac/benzocaine/conformer-03/benzocaine-conf-03.mop",
+        "execution_input_sha256": "33cf31d85492430f5fbd6290503f8f75ad300c8aa920696dc2b947108d957214"
       },
       {
         "species_id": "benzocaine",
@@ -2086,9 +2118,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.47306",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/benzocaine/conformer-04/benzocaine-conf-04.mop",
+        "input_file": "analyses/mopac/benzocaine/conformer-04/benzocaine-conf-04.mop",
         "input_sha256": "ccd7eda6b2e50aa25d43d3e8001d582f3953ffc492cc8412549045081181b164",
-        "raw_file": "inputs/raw_analyses/mopac/benzocaine/conformer-04/benzocaine-conf-04.out",
+        "raw_file": "analyses/mopac/benzocaine/conformer-04/benzocaine-conf-04.out",
         "raw_sha256": "a364806171cd22bdd132254948cfd07e670c44120eaa70a9892e5e10b140d934",
         "raw_heat_line": "251",
         "relative_heat_kcal_mol": "0.012169999999997572",
@@ -2097,7 +2129,11 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/benzocaine/conformer-04/benzocaine-conf-04.out",
+        "execution_raw_sha256": "472308eb795a16a50cf0aa18b79eea6082e0d3de798fc2a6a5a7928902ef799b",
+        "historical_input_file": "inputs/raw_analyses/mopac/benzocaine/conformer-04/benzocaine-conf-04.mop",
+        "execution_input_sha256": "99f4d72359acdd7a7c0f7e2b8f6255e8c299bc9c2f7def2de2d55734812d3aa8"
       },
       {
         "species_id": "benzocaine",
@@ -2115,9 +2151,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.36414",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/benzocaine/conformer-05/benzocaine-conf-05.mop",
+        "input_file": "analyses/mopac/benzocaine/conformer-05/benzocaine-conf-05.mop",
         "input_sha256": "cc3b97cfa09b6020696a657b9ddb6701dcf2779e21b8832974a40383010cc40c",
-        "raw_file": "inputs/raw_analyses/mopac/benzocaine/conformer-05/benzocaine-conf-05.out",
+        "raw_file": "analyses/mopac/benzocaine/conformer-05/benzocaine-conf-05.out",
         "raw_sha256": "1139ec5713c3ff80da1f364a07df91d63dcc0e09d80bd9c7a93051c257a33e61",
         "raw_heat_line": "256",
         "relative_heat_kcal_mol": "0.49824999999999875",
@@ -2126,7 +2162,11 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/benzocaine/conformer-05/benzocaine-conf-05.out",
+        "execution_raw_sha256": "cad312ba844d47d56beece173af4670e28845a125951681b87b4f6237a78ccc9",
+        "historical_input_file": "inputs/raw_analyses/mopac/benzocaine/conformer-05/benzocaine-conf-05.mop",
+        "execution_input_sha256": "fd69d60b3a1996fd9ee1cfde9e915de4272048770598e5c73ff46c1217c762ae"
       },
       {
         "species_id": "p-aminobenzoic-acid",
@@ -2144,9 +2184,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.49524",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/p-aminobenzoic-acid/conformer-01/p-aminobenzoic-acid-conf-01.mop",
+        "input_file": "analyses/mopac/p-aminobenzoic-acid/conformer-01/p-aminobenzoic-acid-conf-01.mop",
         "input_sha256": "8bc91652727b1104734b2fd4cc2259f1ff8b2ee3eea8a17a2384bea28a943bb0",
-        "raw_file": "inputs/raw_analyses/mopac/p-aminobenzoic-acid/conformer-01/p-aminobenzoic-acid-conf-01.out",
+        "raw_file": "analyses/mopac/p-aminobenzoic-acid/conformer-01/p-aminobenzoic-acid-conf-01.out",
         "raw_sha256": "4be10efb23614541fa230b9f3a583aca8c8c6bc568361bb690fb2f4699122896",
         "raw_heat_line": "200",
         "relative_heat_kcal_mol": "0.002250000000003638",
@@ -2155,7 +2195,11 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/p-aminobenzoic-acid/conformer-01/p-aminobenzoic-acid-conf-01.out",
+        "execution_raw_sha256": "c72c04054345695f9e6888f1f8c84efd2892b72690c683c597b97711797777c8",
+        "historical_input_file": "inputs/raw_analyses/mopac/p-aminobenzoic-acid/conformer-01/p-aminobenzoic-acid-conf-01.mop",
+        "execution_input_sha256": "6583c33fab0bf98954aec017667586b0f17ed27f1d8725816b547d1f57393aa4"
       },
       {
         "species_id": "p-aminobenzoic-acid",
@@ -2173,9 +2217,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.37966",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/p-aminobenzoic-acid/conformer-02/p-aminobenzoic-acid-conf-02.mop",
+        "input_file": "analyses/mopac/p-aminobenzoic-acid/conformer-02/p-aminobenzoic-acid-conf-02.mop",
         "input_sha256": "6244c8932970867737a4db26c6e4e57dcb13bb505e2ea01ccafe511cf8b8a9ce",
-        "raw_file": "inputs/raw_analyses/mopac/p-aminobenzoic-acid/conformer-02/p-aminobenzoic-acid-conf-02.out",
+        "raw_file": "analyses/mopac/p-aminobenzoic-acid/conformer-02/p-aminobenzoic-acid-conf-02.out",
         "raw_sha256": "928e34c089de6aff4066edf9afb1dccb53fd1781bc0503300d463ca1133b9179",
         "raw_heat_line": "201",
         "relative_heat_kcal_mol": "0.00042000000000541604",
@@ -2184,7 +2228,11 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/p-aminobenzoic-acid/conformer-02/p-aminobenzoic-acid-conf-02.out",
+        "execution_raw_sha256": "8c4ce3b0530e0f1f2a8567040f05fa89db5549b8b5e8beb6c36a836793612590",
+        "historical_input_file": "inputs/raw_analyses/mopac/p-aminobenzoic-acid/conformer-02/p-aminobenzoic-acid-conf-02.mop",
+        "execution_input_sha256": "892e4406c2fad7844d940bc891a943ca0dfc97910e2c3322404bcee6811d7ba1"
       },
       {
         "species_id": "p-aminobenzoic-acid",
@@ -2202,9 +2250,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.32518",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/p-aminobenzoic-acid/conformer-03/p-aminobenzoic-acid-conf-03.mop",
+        "input_file": "analyses/mopac/p-aminobenzoic-acid/conformer-03/p-aminobenzoic-acid-conf-03.mop",
         "input_sha256": "505c43ab72021883e91ff34639329aa3e8ce5440a32e9a54aa4c679a421cf61e",
-        "raw_file": "inputs/raw_analyses/mopac/p-aminobenzoic-acid/conformer-03/p-aminobenzoic-acid-conf-03.out",
+        "raw_file": "analyses/mopac/p-aminobenzoic-acid/conformer-03/p-aminobenzoic-acid-conf-03.out",
         "raw_sha256": "1d523fcefbb9008419322f8e415c4d4207ae67cf5e9054ef617cffc9d1e631f3",
         "raw_heat_line": "201",
         "relative_heat_kcal_mol": "0.0007300000000043383",
@@ -2213,7 +2261,11 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/p-aminobenzoic-acid/conformer-03/p-aminobenzoic-acid-conf-03.out",
+        "execution_raw_sha256": "0a641cb16266dfb024554aac8ff5b93e383770398a26b24fa38deb53fa4c3207",
+        "historical_input_file": "inputs/raw_analyses/mopac/p-aminobenzoic-acid/conformer-03/p-aminobenzoic-acid-conf-03.mop",
+        "execution_input_sha256": "ca11f4c23641b0ca104e841ffe1b69963786e3643149267373f67286d56239aa"
       },
       {
         "species_id": "p-aminobenzoic-acid",
@@ -2231,9 +2283,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.48101",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/p-aminobenzoic-acid/conformer-04/p-aminobenzoic-acid-conf-04.mop",
+        "input_file": "analyses/mopac/p-aminobenzoic-acid/conformer-04/p-aminobenzoic-acid-conf-04.mop",
         "input_sha256": "8e3759bf6e630d1a85c4cc4e32a3a724635fdce45230e58ecb6eaf1f7f6f8bbc",
-        "raw_file": "inputs/raw_analyses/mopac/p-aminobenzoic-acid/conformer-04/p-aminobenzoic-acid-conf-04.out",
+        "raw_file": "analyses/mopac/p-aminobenzoic-acid/conformer-04/p-aminobenzoic-acid-conf-04.out",
         "raw_sha256": "183d712d2ac91c4b4735514996b66febd7f7c0dab4956fa16fc0819164fa4ea8",
         "raw_heat_line": "199",
         "relative_heat_kcal_mol": "0.0",
@@ -2242,7 +2294,11 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/p-aminobenzoic-acid/conformer-04/p-aminobenzoic-acid-conf-04.out",
+        "execution_raw_sha256": "2d1c6ff179c6b859cdb66eae9e65125e0708c0738d9c5eed94a7a6c252df9cef",
+        "historical_input_file": "inputs/raw_analyses/mopac/p-aminobenzoic-acid/conformer-04/p-aminobenzoic-acid-conf-04.mop",
+        "execution_input_sha256": "b14efaf6ecb0168467b4e24360692e1659af3f0354d3caea46b0635eede99b0c"
       },
       {
         "species_id": "p-aminobenzoic-acid",
@@ -2260,9 +2316,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.49866",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/p-aminobenzoic-acid/conformer-05/p-aminobenzoic-acid-conf-05.mop",
+        "input_file": "analyses/mopac/p-aminobenzoic-acid/conformer-05/p-aminobenzoic-acid-conf-05.mop",
         "input_sha256": "c70eb002cc79f1075dfe33cf15d1f2116c93828d912918b008fdf76b9b5c6b12",
-        "raw_file": "inputs/raw_analyses/mopac/p-aminobenzoic-acid/conformer-05/p-aminobenzoic-acid-conf-05.out",
+        "raw_file": "analyses/mopac/p-aminobenzoic-acid/conformer-05/p-aminobenzoic-acid-conf-05.out",
         "raw_sha256": "c336846e062b05bf21828a780aa33632d1734f646123c34d91a3783d0b2a28f8",
         "raw_heat_line": "199",
         "relative_heat_kcal_mol": "0.001840000000001396",
@@ -2271,7 +2327,11 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/p-aminobenzoic-acid/conformer-05/p-aminobenzoic-acid-conf-05.out",
+        "execution_raw_sha256": "289f410ce8e40e9c3d144438a82dd74463e7785f09dfe75398ff789f75740f33",
+        "historical_input_file": "inputs/raw_analyses/mopac/p-aminobenzoic-acid/conformer-05/p-aminobenzoic-acid-conf-05.mop",
+        "execution_input_sha256": "9b8f428d3395158d0b84bfe14ca880de2c48442858d50463578a2c517ac1f79a"
       },
       {
         "species_id": "ethanol",
@@ -2289,9 +2349,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.4275",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/ethanol/conformer-01/ethanol-conf-01.mop",
+        "input_file": "analyses/mopac/ethanol/conformer-01/ethanol-conf-01.mop",
         "input_sha256": "599f5f1cbb942db6b99f69ac1d43f24bdc5768455b66a19ad117f91f224aba29",
-        "raw_file": "inputs/raw_analyses/mopac/ethanol/conformer-01/ethanol-conf-01.out",
+        "raw_file": "analyses/mopac/ethanol/conformer-01/ethanol-conf-01.out",
         "raw_sha256": "dbf2947f85627bd2f8fa17c850a11475abdbb59032c362e5af39002592d3dde9",
         "raw_heat_line": "146",
         "relative_heat_kcal_mol": "1.9863100000000031",
@@ -2300,7 +2360,11 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/ethanol/conformer-01/ethanol-conf-01.out",
+        "execution_raw_sha256": "04885a8925c09f88fc0ca49f55e5bcfe7354995a443226a0857cf9b18d00a194",
+        "historical_input_file": "inputs/raw_analyses/mopac/ethanol/conformer-01/ethanol-conf-01.mop",
+        "execution_input_sha256": "b3c2014c107589106ca79a10fc1c05c9364ea94d66eb63e736e028382d2a2eba"
       },
       {
         "species_id": "ethanol",
@@ -2318,9 +2382,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.3844",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/ethanol/conformer-02/ethanol-conf-02.mop",
+        "input_file": "analyses/mopac/ethanol/conformer-02/ethanol-conf-02.mop",
         "input_sha256": "17c6f852c3506c576edaeedc12ee5aa6fe1de994247cd4fd54d8442fdb46f6ee",
-        "raw_file": "inputs/raw_analyses/mopac/ethanol/conformer-02/ethanol-conf-02.out",
+        "raw_file": "analyses/mopac/ethanol/conformer-02/ethanol-conf-02.out",
         "raw_sha256": "ed1a0acda7063000474901ad5f0ea8372757164f82064b71f1837a4d53626f7f",
         "raw_heat_line": "158",
         "relative_heat_kcal_mol": "0.0",
@@ -2329,7 +2393,11 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/ethanol/conformer-02/ethanol-conf-02.out",
+        "execution_raw_sha256": "c22b91c9e6aced5ff4ab7438a5ecffb2738cd511a79a1899c6d7324181d2314e",
+        "historical_input_file": "inputs/raw_analyses/mopac/ethanol/conformer-02/ethanol-conf-02.mop",
+        "execution_input_sha256": "f720ab6d91d43b5302df64e372d411146d67dbd4aa2d5dd7b63a89b2a0b70bef"
       },
       {
         "species_id": "ethanol",
@@ -2347,9 +2415,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.41663",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/ethanol/conformer-03/ethanol-conf-03.mop",
+        "input_file": "analyses/mopac/ethanol/conformer-03/ethanol-conf-03.mop",
         "input_sha256": "06b89865a266cd6011d871a2fa5c3747d449ffc249c44dde13bea22281e02fde",
-        "raw_file": "inputs/raw_analyses/mopac/ethanol/conformer-03/ethanol-conf-03.out",
+        "raw_file": "analyses/mopac/ethanol/conformer-03/ethanol-conf-03.out",
         "raw_sha256": "2e6f178616971507965e271ba66067f3a1a7874d90e1c6b33e606b2bccf96b70",
         "raw_heat_line": "158",
         "relative_heat_kcal_mol": "0.0014900000000039881",
@@ -2358,7 +2426,11 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/ethanol/conformer-03/ethanol-conf-03.out",
+        "execution_raw_sha256": "82a5876a676bff5b5d702c7bdb56a6da277830c348281c201dfc7cd1f9ae56ac",
+        "historical_input_file": "inputs/raw_analyses/mopac/ethanol/conformer-03/ethanol-conf-03.mop",
+        "execution_input_sha256": "37e0683808314edaf77c1e850327d1f899e9de35c5913b903488ee76ee6a66f6"
       },
       {
         "species_id": "ethanol",
@@ -2376,9 +2448,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.44413",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/ethanol/conformer-04/ethanol-conf-04.mop",
+        "input_file": "analyses/mopac/ethanol/conformer-04/ethanol-conf-04.mop",
         "input_sha256": "52f763e9f9dec5837596f97cc3196b188c608626f3ffb61c4f5592b3d90df11d",
-        "raw_file": "inputs/raw_analyses/mopac/ethanol/conformer-04/ethanol-conf-04.out",
+        "raw_file": "analyses/mopac/ethanol/conformer-04/ethanol-conf-04.out",
         "raw_sha256": "2a5c8f2dc10bd9c54c712fcc5531604b2bbf964e3a392b4e352a140123e3e6db",
         "raw_heat_line": "157",
         "relative_heat_kcal_mol": "0.0007100000000050954",
@@ -2387,7 +2459,11 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/ethanol/conformer-04/ethanol-conf-04.out",
+        "execution_raw_sha256": "9cbeab5e4cb1e37757c8b7f1f2450ce2f2e0c50956979a72f794bd896172d1a9",
+        "historical_input_file": "inputs/raw_analyses/mopac/ethanol/conformer-04/ethanol-conf-04.mop",
+        "execution_input_sha256": "6b7060c0f21a7e23e4a2f3db2a1a6b86d0587c8f86f3da06b4c0833a75e56647"
       },
       {
         "species_id": "ethanol",
@@ -2405,9 +2481,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.32343",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/ethanol/conformer-05/ethanol-conf-05.mop",
+        "input_file": "analyses/mopac/ethanol/conformer-05/ethanol-conf-05.mop",
         "input_sha256": "cd68b1624beae5b80339f1ffadcd1904f32f1b7d202bb906051c7de549d2cad9",
-        "raw_file": "inputs/raw_analyses/mopac/ethanol/conformer-05/ethanol-conf-05.out",
+        "raw_file": "analyses/mopac/ethanol/conformer-05/ethanol-conf-05.out",
         "raw_sha256": "66c39e9771ad8d4b91b31ea7f4fdb1133bc201aab2e76b5ee22c5843dee3cf69",
         "raw_heat_line": "147",
         "relative_heat_kcal_mol": "1.9871800000000022",
@@ -2416,7 +2492,11 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/ethanol/conformer-05/ethanol-conf-05.out",
+        "execution_raw_sha256": "e37c87a299a30cbce8ba5f9d023d6d18212ef8b0d97f51b895e5faecb80c6af0",
+        "historical_input_file": "inputs/raw_analyses/mopac/ethanol/conformer-05/ethanol-conf-05.mop",
+        "execution_input_sha256": "27480b9572e7bf09b3a14fa749e9ea384fab33091820818b761fa6830ce1c311"
       },
       {
         "species_id": "acetic-acid",
@@ -2434,9 +2514,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.42092",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/acetic-acid/conformer-01/acetic-acid-conf-01.mop",
+        "input_file": "analyses/mopac/acetic-acid/conformer-01/acetic-acid-conf-01.mop",
         "input_sha256": "c784fed1df96c79aac6efed1d9e4a7815b632250125c6ab12e0df4a9dd058af8",
-        "raw_file": "inputs/raw_analyses/mopac/acetic-acid/conformer-01/acetic-acid-conf-01.out",
+        "raw_file": "analyses/mopac/acetic-acid/conformer-01/acetic-acid-conf-01.out",
         "raw_sha256": "ba948e332401d4573ebe28d3116ecab96e426ee1f9aad23cb635398b4ce23a0a",
         "raw_heat_line": "144",
         "relative_heat_kcal_mol": "0.00047000000000707587",
@@ -2445,7 +2525,11 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/acetic-acid/conformer-01/acetic-acid-conf-01.out",
+        "execution_raw_sha256": "810824292db02d3f2545605dcdf15cf25a8a67c3b89f7663f57802053fb0edb6",
+        "historical_input_file": "inputs/raw_analyses/mopac/acetic-acid/conformer-01/acetic-acid-conf-01.mop",
+        "execution_input_sha256": "931ab901c365a172ccfb7af34f2e17051ceeae7fca6d413d1a358449f61bd80b"
       },
       {
         "species_id": "acetic-acid",
@@ -2463,9 +2547,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.29806",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/acetic-acid/conformer-02/acetic-acid-conf-02.mop",
+        "input_file": "analyses/mopac/acetic-acid/conformer-02/acetic-acid-conf-02.mop",
         "input_sha256": "83c9a53f85ba36bbb04abb50ed631c09d010fd71f237109457eb8539181c37dc",
-        "raw_file": "inputs/raw_analyses/mopac/acetic-acid/conformer-02/acetic-acid-conf-02.out",
+        "raw_file": "analyses/mopac/acetic-acid/conformer-02/acetic-acid-conf-02.out",
         "raw_sha256": "9d11bbf04a332ada2907624b44f98927af6664721be7d767b9b5c68758680f6f",
         "raw_heat_line": "144",
         "relative_heat_kcal_mol": "3.999999999848569e-05",
@@ -2474,7 +2558,11 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/acetic-acid/conformer-02/acetic-acid-conf-02.out",
+        "execution_raw_sha256": "b163a4da21e8c93e92d5fc368ab2b3c3f5769feb742a02a2ea89d1f05a7d6a5b",
+        "historical_input_file": "inputs/raw_analyses/mopac/acetic-acid/conformer-02/acetic-acid-conf-02.mop",
+        "execution_input_sha256": "3d7a55ce1924de41998867c019230ca1d793ab398cc86bce24f16c0bc778571d"
       },
       {
         "species_id": "acetic-acid",
@@ -2492,9 +2580,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.31766",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/acetic-acid/conformer-03/acetic-acid-conf-03.mop",
+        "input_file": "analyses/mopac/acetic-acid/conformer-03/acetic-acid-conf-03.mop",
         "input_sha256": "c9f3d7cffbb5ee1b0edf6a285be85b6ffa23eac8181571e7ad13028e6adcde84",
-        "raw_file": "inputs/raw_analyses/mopac/acetic-acid/conformer-03/acetic-acid-conf-03.out",
+        "raw_file": "analyses/mopac/acetic-acid/conformer-03/acetic-acid-conf-03.out",
         "raw_sha256": "3b4907389134b311626b7d4ec0474c5b57089dbeb8d82da26c6b5d752db15588",
         "raw_heat_line": "144",
         "relative_heat_kcal_mol": "0.0",
@@ -2503,7 +2591,11 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/acetic-acid/conformer-03/acetic-acid-conf-03.out",
+        "execution_raw_sha256": "beb88494d6f70ed12f878fd88ddd50fb9eee3beeb9019a9c36667846c92bd78a",
+        "historical_input_file": "inputs/raw_analyses/mopac/acetic-acid/conformer-03/acetic-acid-conf-03.mop",
+        "execution_input_sha256": "a88354df2a07c576056ff1987f72b70fdaf48e4ba4ab89cbae3bc8a1ca9296cb"
       },
       {
         "species_id": "acetic-acid",
@@ -2521,9 +2613,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.3901",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/acetic-acid/conformer-04/acetic-acid-conf-04.mop",
+        "input_file": "analyses/mopac/acetic-acid/conformer-04/acetic-acid-conf-04.mop",
         "input_sha256": "68fb9404c507c07856cd6c5dd400d3d538b50f92580bda8e65aa6274a4de7dc4",
-        "raw_file": "inputs/raw_analyses/mopac/acetic-acid/conformer-04/acetic-acid-conf-04.out",
+        "raw_file": "analyses/mopac/acetic-acid/conformer-04/acetic-acid-conf-04.out",
         "raw_sha256": "4148ad0e8b0e5286c0b2b50fd18698f570dc04916b95f7bc337f5df0dfec0d95",
         "raw_heat_line": "143",
         "relative_heat_kcal_mol": "0.00042000000000541604",
@@ -2532,7 +2624,11 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/acetic-acid/conformer-04/acetic-acid-conf-04.out",
+        "execution_raw_sha256": "a2555717d63789c173e909b07f96bb08dc337d14244dae0bc0b061d83eef8ed4",
+        "historical_input_file": "inputs/raw_analyses/mopac/acetic-acid/conformer-04/acetic-acid-conf-04.mop",
+        "execution_input_sha256": "02f7b0be401daaf1b18f7b378504bd0ea4e70f60595ef3cfe2dddc20bd7a8de7"
       },
       {
         "species_id": "acetic-acid",
@@ -2550,9 +2646,9 @@
         "energy_unit": "kcal/mol",
         "gradient_kcal_mol_A": "0.41189",
         "recorded_convergence_verified": "True",
-        "input_file": "inputs/raw_analyses/mopac/acetic-acid/conformer-05/acetic-acid-conf-05.mop",
+        "input_file": "analyses/mopac/acetic-acid/conformer-05/acetic-acid-conf-05.mop",
         "input_sha256": "fe11135b012cae6402b6f081e03be15601904f69eb9bd944808d60776ddd7784",
-        "raw_file": "inputs/raw_analyses/mopac/acetic-acid/conformer-05/acetic-acid-conf-05.out",
+        "raw_file": "analyses/mopac/acetic-acid/conformer-05/acetic-acid-conf-05.out",
         "raw_sha256": "40240330a7d38570f170817be7e1227f50a971dfede19fb5763911df32011809",
         "raw_heat_line": "143",
         "relative_heat_kcal_mol": "0.0003200000000020964",
@@ -2561,15 +2657,25 @@
         "comparison_eligible": "True",
         "comparison_reason": "same species/formula/charge/spin/method/version/keywords; all recorded convergence criteria passed",
         "raw_origin": "original MOPAC output",
-        "relative_origin": "arithmetic from saved output; no model calculation"
+        "relative_origin": "arithmetic from saved output; no model calculation",
+        "historical_raw_file": "inputs/raw_analyses/mopac/acetic-acid/conformer-05/acetic-acid-conf-05.out",
+        "execution_raw_sha256": "0630ab2a5ecf6bf4910ec9cdc300cebe4114eb20bb9940a6dc57ea49c9475671",
+        "historical_input_file": "inputs/raw_analyses/mopac/acetic-acid/conformer-05/acetic-acid-conf-05.mop",
+        "execution_input_sha256": "158249859093807086fb395685cfd3c14362983f7dc7f50484e7ec363324a9ba"
       }
     ],
     "provenance": {
-      "source_file": "references/evidence/files/S30__mopac_conformer_data.csv",
-      "source_sha256": "529a83f8a22a1dd37d5ff3f3f84b7676df51e06abac68e409034e2e46343a23b",
-      "pointer_or_columns": "25 recorded PM7 rows",
-      "extraction": "Raw and already-computed relative heat data, preserve value_origin; no new calculation.",
-      "upstream_source_sha256": "5673f7cb946e4b68419ba7752ef9c6702652b6c24634321a2e553acdec92f7ac"
+      "source_file": "analyses/mopac/public-conformer-index.csv",
+      "source_sha256": "c82f4be177c6ff14d78975aff99f6aa1e1f40e99e20dc27b19740ffc93cc03c5",
+      "extraction": "Existing numeric records; public path resolution only, no new calculation.",
+      "historical_provenance": {
+        "source_file": "references/evidence/files/S30__mopac_conformer_data.csv",
+        "source_sha256": "529a83f8a22a1dd37d5ff3f3f84b7676df51e06abac68e409034e2e46343a23b",
+        "pointer_or_columns": "25 recorded PM7 rows",
+        "extraction": "Raw and already-computed relative heat data, preserve value_origin; no new calculation.",
+        "upstream_source_sha256": "5673f7cb946e4b68419ba7752ef9c6702652b6c24634321a2e553acdec92f7ac"
+      },
+      "resolution_map": "analyses/mopac/public-source-map.json"
     }
   },
   "mopac_selected": {
@@ -2583,8 +2689,9 @@
         "heat_kcal_mol": "-72.22692",
         "gradient_kcal_mol_A": "0.42843",
         "dipole_D": "4.508",
-        "out": "analyses\\mopac\\ethyl-4-nitrobenzoate\\conformer-04\\ethyl-4-nitrobenzoate-conf-04.out",
-        "heat_line": "261"
+        "out": "analyses/mopac/ethyl-4-nitrobenzoate/conformer-04/ethyl-4-nitrobenzoate-conf-04.out",
+        "heat_line": "261",
+        "historical_out": "analyses\\mopac\\ethyl-4-nitrobenzoate\\conformer-04\\ethyl-4-nitrobenzoate-conf-04.out"
       },
       {
         "species": "benzocaine",
@@ -2594,8 +2701,9 @@
         "heat_kcal_mol": "-73.05519",
         "gradient_kcal_mol_A": "0.39984",
         "dipole_D": "4.1",
-        "out": "analyses\\mopac\\benzocaine\\conformer-01\\benzocaine-conf-01.out",
-        "heat_line": "261"
+        "out": "analyses/mopac/benzocaine/conformer-01/benzocaine-conf-01.out",
+        "heat_line": "261",
+        "historical_out": "analyses\\mopac\\benzocaine\\conformer-01\\benzocaine-conf-01.out"
       },
       {
         "species": "p-aminobenzoic-acid",
@@ -2605,8 +2713,9 @@
         "heat_kcal_mol": "-70.47009",
         "gradient_kcal_mol_A": "0.48101",
         "dipole_D": "4.785",
-        "out": "analyses\\mopac\\p-aminobenzoic-acid\\conformer-04\\p-aminobenzoic-acid-conf-04.out",
-        "heat_line": "199"
+        "out": "analyses/mopac/p-aminobenzoic-acid/conformer-04/p-aminobenzoic-acid-conf-04.out",
+        "heat_line": "199",
+        "historical_out": "analyses\\mopac\\p-aminobenzoic-acid\\conformer-04\\p-aminobenzoic-acid-conf-04.out"
       },
       {
         "species": "ethanol",
@@ -2616,8 +2725,9 @@
         "heat_kcal_mol": "-57.85665",
         "gradient_kcal_mol_A": "0.3844",
         "dipole_D": "2.064",
-        "out": "analyses\\mopac\\ethanol\\conformer-02\\ethanol-conf-02.out",
-        "heat_line": "158"
+        "out": "analyses/mopac/ethanol/conformer-02/ethanol-conf-02.out",
+        "heat_line": "158",
+        "historical_out": "analyses\\mopac\\ethanol\\conformer-02\\ethanol-conf-02.out"
       },
       {
         "species": "acetic-acid",
@@ -2627,8 +2737,9 @@
         "heat_kcal_mol": "-102.19677",
         "gradient_kcal_mol_A": "0.31766",
         "dipole_D": "1.99",
-        "out": "analyses\\mopac\\acetic-acid\\conformer-03\\acetic-acid-conf-03.out",
-        "heat_line": "144"
+        "out": "analyses/mopac/acetic-acid/conformer-03/acetic-acid-conf-03.out",
+        "heat_line": "144",
+        "historical_out": "analyses\\mopac\\acetic-acid\\conformer-03\\acetic-acid-conf-03.out"
       }
     ],
     "provenance": {

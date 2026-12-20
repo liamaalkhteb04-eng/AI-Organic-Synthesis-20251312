@@ -1,0 +1,255 @@
+{
+  "files": [
+    {
+      "public_file": "provenance/authoring/history-22page/P01-narrative/api-request.json",
+      "original_SHA256": "4064c953c5ed92b2e9b659a34dd2d2d2578c9a18a288e28c486340ee15f2e22c",
+      "public_SHA256": "4064c953c5ed92b2e9b659a34dd2d2d2578c9a18a288e28c486340ee15f2e22c",
+      "redacted": false,
+      "source_record": "P01-narrative/api-request.json"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/P01-narrative/frozen-request.json",
+      "original_SHA256": "8d4169ac110075dadaa66656fe305049ec90535d9c42734f5375a517262a3121",
+      "public_SHA256": "8d4169ac110075dadaa66656fe305049ec90535d9c42734f5375a517262a3121",
+      "redacted": false,
+      "source_record": "P01-narrative/frozen-request.json"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/P01-narrative/response.raw.json",
+      "original_SHA256": "6fadcb390eefcd8a57a8111247e31c0b7fda0da785b20385550eb9e8cf6e5af6",
+      "public_SHA256": "6fadcb390eefcd8a57a8111247e31c0b7fda0da785b20385550eb9e8cf6e5af6",
+      "redacted": false,
+      "source_record": "P01-narrative/response.raw.json"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/P01-narrative/receipt.json",
+      "original_SHA256": "43e90c2cd1b87177aea063e2a9a2854f6d64fff02e070116ded83ae694a4be73",
+      "public_SHA256": "43e90c2cd1b87177aea063e2a9a2854f6d64fff02e070116ded83ae694a4be73",
+      "redacted": false,
+      "source_record": "P01-narrative/receipt.json"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/P03-harness-method/api-request.json",
+      "original_SHA256": "2913a5212de87b76e7db138ea76aae27958cd602e5c1ea7348a3f44d26046bf2",
+      "public_SHA256": "2913a5212de87b76e7db138ea76aae27958cd602e5c1ea7348a3f44d26046bf2",
+      "redacted": false,
+      "source_record": "P03-harness-method/api-request.json"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/P03-harness-method/frozen-request.json",
+      "original_SHA256": "2b7e06b604b90f611bff3290340020bc4c1a2dbd8cae09027629306b12bad14a",
+      "public_SHA256": "2b7e06b604b90f611bff3290340020bc4c1a2dbd8cae09027629306b12bad14a",
+      "redacted": false,
+      "source_record": "P03-harness-method/frozen-request.json"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/P03-harness-method/response.raw.json",
+      "original_SHA256": "7b3fa155ced1f13a078c08883789d07140153b39014b0f339ca34dc41c1e459c",
+      "public_SHA256": "7b3fa155ced1f13a078c08883789d07140153b39014b0f339ca34dc41c1e459c",
+      "redacted": false,
+      "source_record": "P03-harness-method/response.raw.json"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/P03-harness-method/receipt.json",
+      "original_SHA256": "cf20aca2dfe4e86b3c98a3309e5f74be79c3f4118e290f8f1384d895cde8ae0b",
+      "public_SHA256": "cf20aca2dfe4e86b3c98a3309e5f74be79c3f4118e290f8f1384d895cde8ae0b",
+      "redacted": false,
+      "source_record": "P03-harness-method/receipt.json"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/P04-limits-style/api-request.json",
+      "original_SHA256": "5c09cb05b8c8898bfab56aebbbde60496d2186dcb72f90d1100acde16b5a81a3",
+      "public_SHA256": "5c09cb05b8c8898bfab56aebbbde60496d2186dcb72f90d1100acde16b5a81a3",
+      "redacted": false,
+      "source_record": "P04-limits-style/api-request.json"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/P04-limits-style/frozen-request.json",
+      "original_SHA256": "0faf7addd82694e213436a2b3e121984d16ed5f2182ed675c52c06bd3deca7dd",
+      "public_SHA256": "0faf7addd82694e213436a2b3e121984d16ed5f2182ed675c52c06bd3deca7dd",
+      "redacted": false,
+      "source_record": "P04-limits-style/frozen-request.json"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/P04-limits-style/response.raw.json",
+      "original_SHA256": "cef64e3d642162ba6bcfca5521e669c570a4a1324d203b0c4c389d80aa508c65",
+      "public_SHA256": "cef64e3d642162ba6bcfca5521e669c570a4a1324d203b0c4c389d80aa508c65",
+      "redacted": false,
+      "source_record": "P04-limits-style/response.raw.json"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/P04-limits-style/receipt.json",
+      "original_SHA256": "e32f2d2786d531210597aa9f1e1196502dfbbdaa0d1d8d1fabca7bfd93499716",
+      "public_SHA256": "e32f2d2786d531210597aa9f1e1196502dfbbdaa0d1d8d1fabca7bfd93499716",
+      "redacted": false,
+      "source_record": "P04-limits-style/receipt.json"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/language/api-request.json",
+      "original_SHA256": "c650b70558a60709897f9dfa2101ef4860cb36f68df93c2ec7615eb811e9c3ec",
+      "public_SHA256": "c650b70558a60709897f9dfa2101ef4860cb36f68df93c2ec7615eb811e9c3ec",
+      "redacted": false,
+      "source_record": "language/api-request.json"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/language/frozen-request.json",
+      "original_SHA256": "2ccf036968e3804b70b65fb7392bb63182930fb47324b8b84d00ace2033a64b2",
+      "public_SHA256": "2ccf036968e3804b70b65fb7392bb63182930fb47324b8b84d00ace2033a64b2",
+      "redacted": false,
+      "source_record": "language/frozen-request.json"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/language/response.raw.json",
+      "original_SHA256": "e333eacad05ededd50dd458678909e2df8b44a67223ad18d6c99395961dd259e",
+      "public_SHA256": "e333eacad05ededd50dd458678909e2df8b44a67223ad18d6c99395961dd259e",
+      "redacted": false,
+      "source_record": "language/response.raw.json"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/language/receipt.json",
+      "original_SHA256": "4fd777e923c59c57d3a2e31297d527f8e22fb0f2d12f4766bab1572f9866271d",
+      "public_SHA256": "4fd777e923c59c57d3a2e31297d527f8e22fb0f2d12f4766bab1572f9866271d",
+      "redacted": false,
+      "source_record": "language/receipt.json"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/selection-decision/api-request.json",
+      "original_SHA256": "86bd5266598e846102aebeb771344326c7219a9fb1f17f4ea9138ac5d18b9b2c",
+      "public_SHA256": "86bd5266598e846102aebeb771344326c7219a9fb1f17f4ea9138ac5d18b9b2c",
+      "redacted": false,
+      "source_record": "selection-decision/api-request.json"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/selection-decision/frozen-request.json",
+      "original_SHA256": "4b6e0e6501d3fc64fc9b83cc3ed07fb1929ba65a43b0f252e134a859c21fea57",
+      "public_SHA256": "4b6e0e6501d3fc64fc9b83cc3ed07fb1929ba65a43b0f252e134a859c21fea57",
+      "redacted": false,
+      "source_record": "selection-decision/frozen-request.json"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/selection-decision/response.raw.json",
+      "original_SHA256": "65ec2e96ac1921008d278052fef7e8fefd55e248ef19fe364cecd06a53d7f591",
+      "public_SHA256": "65ec2e96ac1921008d278052fef7e8fefd55e248ef19fe364cecd06a53d7f591",
+      "redacted": false,
+      "source_record": "selection-decision/response.raw.json"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/selection-decision/receipt.json",
+      "original_SHA256": "c4ee27c896e59123085de413a27c2bfb0d3ff7cf4108711d9dcd9bf74b39d3ea",
+      "public_SHA256": "c4ee27c896e59123085de413a27c2bfb0d3ff7cf4108711d9dcd9bf74b39d3ea",
+      "redacted": false,
+      "source_record": "selection-decision/receipt.json"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/visualizer/api-request.json",
+      "original_SHA256": "f5265f144cdab5d7fe89f0b9fe0417f791a81b63b2d286cf3906fa860621474c",
+      "public_SHA256": "f5265f144cdab5d7fe89f0b9fe0417f791a81b63b2d286cf3906fa860621474c",
+      "redacted": false,
+      "source_record": "visualizer/api-request.json"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/visualizer/frozen-request.json",
+      "original_SHA256": "e3f1de26594a4890f6b292faf24cfddba28a146c7c8424780804af882e49c32d",
+      "public_SHA256": "e3f1de26594a4890f6b292faf24cfddba28a146c7c8424780804af882e49c32d",
+      "redacted": false,
+      "source_record": "visualizer/frozen-request.json"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/visualizer/response.raw.json",
+      "original_SHA256": "27d55e337d95a41d31776a2130afab6539eb3f7ba0e8e947cd40c34658f78104",
+      "public_SHA256": "27d55e337d95a41d31776a2130afab6539eb3f7ba0e8e947cd40c34658f78104",
+      "redacted": false,
+      "source_record": "visualizer/response.raw.json"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/visualizer/receipt.json",
+      "original_SHA256": "ed5ebec7a0f816bd13e2790cc30fe17cfc021c4eab6b5153d0778ec3faa010bc",
+      "public_SHA256": "ed5ebec7a0f816bd13e2790cc30fe17cfc021c4eab6b5153d0778ec3faa010bc",
+      "redacted": false,
+      "source_record": "visualizer/receipt.json"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/process-sources/assemble_after_review.py.source.txt",
+      "original_SHA256": "11b6f2c87ed0cbf155bb3e62b06ef842d890dd5d94e30db4916f3ba7ca9225b0",
+      "public_SHA256": "11b6f2c87ed0cbf155bb3e62b06ef842d890dd5d94e30db4916f3ba7ca9225b0",
+      "purpose": "Archived historical merge/validation/layout source. Inert text, not current executable."
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/process-sources/build_source_reviewed.py.source.txt",
+      "original_SHA256": "70d053ccb8407a4a0d252ff189ff1bf9766168b5bebe41b815c7d27a3192acb5",
+      "public_SHA256": "70d053ccb8407a4a0d252ff189ff1bf9766168b5bebe41b815c7d27a3192acb5",
+      "purpose": "Archived historical merge/validation/layout source. Inert text, not current executable."
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/process-sources/audit_reviewed_report.py.source.txt",
+      "original_SHA256": "52748d32a12f20566310b3e3279e80c5c05ec7f0a04b890b3639cf191c392273",
+      "public_SHA256": "52748d32a12f20566310b3e3279e80c5c05ec7f0a04b890b3639cf191c392273",
+      "purpose": "Archived historical merge/validation/layout source. Inert text, not current executable."
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/process-sources/close_reviewed_run.py.source.txt",
+      "original_SHA256": "ec548c677525c1fcdd981d7a934a4c58bf80123c634e259948afbfb683ec056e",
+      "public_SHA256": "ec548c677525c1fcdd981d7a934a4c58bf80123c634e259948afbfb683ec056e",
+      "purpose": "Archived historical merge/validation/layout source. Inert text, not current executable."
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/P01-narrative/Solar-content.txt",
+      "original_SHA256": "00dcabcfe06905e0a322bcc26bdbece8ce6dc9db6d50e042d5f331fd70311df0",
+      "public_SHA256": "00dcabcfe06905e0a322bcc26bdbece8ce6dc9db6d50e042d5f331fd70311df0",
+      "redacted": false,
+      "source_record": "P01-narrative/Solar-content.txt"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/P03-harness-method/Solar-content.txt",
+      "original_SHA256": "f01e4b517271876e3236b4febefe21b85ae7c4df06baac35f994cf146787be99",
+      "public_SHA256": "f01e4b517271876e3236b4febefe21b85ae7c4df06baac35f994cf146787be99",
+      "redacted": false,
+      "source_record": "P03-harness-method/Solar-content.txt"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/P04-limits-style/Solar-content.txt",
+      "original_SHA256": "99786b8dd5f0c77046ee4e57b1af587df3a875c763c7463a4aed58f853f365dc",
+      "public_SHA256": "99786b8dd5f0c77046ee4e57b1af587df3a875c763c7463a4aed58f853f365dc",
+      "redacted": false,
+      "source_record": "P04-limits-style/Solar-content.txt"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/language/Solar-content.txt",
+      "original_SHA256": "640d3335cee7c359f73e6f72839bb803a5812a526125ec9cca7a01b2d2ec6b15",
+      "public_SHA256": "640d3335cee7c359f73e6f72839bb803a5812a526125ec9cca7a01b2d2ec6b15",
+      "redacted": false,
+      "source_record": "language/Solar-content.txt"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/selection-decision/Solar-content.txt",
+      "original_SHA256": "bf60258a5981d4b1a6560247b99d4fd5572599b619419507e172d25383a094b3",
+      "public_SHA256": "bf60258a5981d4b1a6560247b99d4fd5572599b619419507e172d25383a094b3",
+      "redacted": false,
+      "source_record": "selection-decision/Solar-content.txt"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/visualizer/Solar-content.txt",
+      "original_SHA256": "39100e4994ef6569665569d2ac2f0a4cb8921691638eb98d23dfec84d965a2f8",
+      "public_SHA256": "39100e4994ef6569665569d2ac2f0a4cb8921691638eb98d23dfec84d965a2f8",
+      "redacted": false,
+      "source_record": "visualizer/Solar-content.txt"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/earlier-baseline-S04/response.raw.json",
+      "original_SHA256": "f5f59c31d71acee8ef9875890bf532408b48c84e63fa2d5ffeb5606182c96440",
+      "public_SHA256": "f5f59c31d71acee8ef9875890bf532408b48c84e63fa2d5ffeb5606182c96440",
+      "redacted": false,
+      "source_record": "earlier recorded S04; MOPAC retained units only, other blocks not current approval"
+    },
+    {
+      "public_file": "provenance/authoring/history-22page/earlier-baseline-S04/api-request.json",
+      "original_SHA256": "524c8fbf0e77d0c0cf564c7f108f5b251823fd854461065752e97356b6ac5bc9",
+      "public_SHA256": "524c8fbf0e77d0c0cf564c7f108f5b251823fd854461065752e97356b6ac5bc9",
+      "redacted": false,
+      "source_record": "earlier recorded S04; MOPAC retained units only, other blocks not current approval"
+    }
+  ],
+  "raw_originals_unchanged": true,
+  "new_Solar_calls": 0,
+  "generation_input": false
+}

@@ -1,0 +1,72 @@
+{
+  "files": {
+    "provenance/authoring/final-v4-singletrial-20261220-01/block-format-diagnostics.json": "c3f2c1960c9472ec3752e46cc5706dfde3f51ff54fc4c1315177c67bc0aea04c",
+    "provenance/authoring/final-v4-singletrial-20261220-01/bundle.json": "2731f2011188b57ca0bcd91c9aa95b4e3cfaa7387443f95f09e9e32b1ed1a0d1",
+    "provenance/authoring/final-v4-singletrial-20261220-01/config.used.json": "dca144e40032782d23c4632f35be3b766ebf8068ebb7a75bfdc252764ed0123e",
+    "provenance/authoring/final-v4-singletrial-20261220-01/execution/S01.json": "5a99b1e88973fe91007a52cef67c91e99d4cd944aafb291b75b06e56fbba6b38",
+    "provenance/authoring/final-v4-singletrial-20261220-01/execution/S02.json": "5e7e414b2c5cf4f51464001335e0436d5b287935d8bf57da8e2f9e46b3d91c60",
+    "provenance/authoring/final-v4-singletrial-20261220-01/execution/S03.json": "4815e72adf1e672e9d2659b8d60b4c227e4a66e0422612983b4672fd396062e9",
+    "provenance/authoring/final-v4-singletrial-20261220-01/execution/S04.json": "612e54af3346b2c6a3878680e63546407771b3b3d3f6b85593a536d06a60f2ac",
+    "provenance/authoring/final-v4-singletrial-20261220-01/execution/S05.json": "9bf453eddf0643f8c48c927bbf8982ec9934cad250242513ba652919d1155aac",
+    "provenance/authoring/final-v4-singletrial-20261220-01/execution/S06.json": "446eb250cf157f0bb72709f3b10b1fb3bb0e7390fd10099a801107984f459c24",
+    "provenance/authoring/final-v4-singletrial-20261220-01/execution-summary.json": "fbd9d85c879caeb4558e061d070e2396e6b6e80f6879b8c8dd1082303311ddc4",
+    "provenance/authoring/final-v4-singletrial-20261220-01/preflight.json": "1fa06536c86522329f1616daa3b91e30a00e8585dbd57d20c39b4d533ca8e5ca",
+    "provenance/authoring/final-v4-singletrial-20261220-01/request-response-bindings.json": "831737e6dae67982c3214fce8d3b3555cbb67362f406fd68e57e823f6e094dbc",
+    "provenance/authoring/final-v4-singletrial-20261220-01/requests/S01.json": "9b66301bd09430a2af456086d4ee7e53abbc9fc4025b742f10d860f758f11f7e",
+    "provenance/authoring/final-v4-singletrial-20261220-01/requests/S02.json": "cf26617c09b9a66b29e5e0810e52b069faeaa72b341cccf3148617c3ed3e29f8",
+    "provenance/authoring/final-v4-singletrial-20261220-01/requests/S03.json": "6e20b5c60559821d8d1c003d1dc115574a6846aab6fb9645fe0f653712a8f09e",
+    "provenance/authoring/final-v4-singletrial-20261220-01/requests/S04.json": "993209c01e70d34a27604c80a09a448d9adbcfe0d942c681dd883c7497f49884",
+    "provenance/authoring/final-v4-singletrial-20261220-01/requests/S05.json": "0be881f1664e777c2f85af1e73f1488123b9e3e2aa34807c758372a0b8efea47",
+    "provenance/authoring/final-v4-singletrial-20261220-01/requests/S06.json": "a59f94e3f1c1d9eda7d372d6176fa28c0549d3485d2fff77174687dcd6b902df",
+    "provenance/authoring/final-v4-singletrial-20261220-01/SKILL.used.md": "0e2a22a86d531a9faf638540432f4c6a0fb9a52d265f52ce676e68766501e69b",
+    "provenance/authoring/final-v4-singletrial-20261220-01/targeted-independent-findings.json": "9a3c3d40a123f21c774d1cac391c8d6f5dbf4f680d2264bb5f07e98908bb6463",
+    "provenance/authoring/final-v4-singletrial-20261220-01/validation/S01.json": "1ca88cbb25fcbcb0cd5c88ec5b4abc81ba95f1f272144b344df8e6edef1d2b3b",
+    "provenance/authoring/final-v4-singletrial-20261220-01/validation/S02.json": "a300a8b685ac3164e95bb433287646df4844f5bfe5bdecec2a7b7558c12c436e",
+    "provenance/authoring/final-v4-singletrial-20261220-01/validation/S03.json": "904f03d1c0cc1bf6d8e8162e4bd157063da4309ae4a4143ad2922dd761fee896",
+    "provenance/authoring/final-v4-singletrial-20261220-01/validation/S04.json": "3ebc961f8544dfea584e116d94fe46f629a8f0e8ca4f8eec54782bf98be88f13",
+    "provenance/authoring/final-v4-singletrial-20261220-01/validation/S05.json": "c7a4f6b131543a61dedb04761b7b8fe58328acb8ad6dab4b4b53d41a26f14865",
+    "provenance/authoring/final-v4-singletrial-20261220-01/validation/S06.json": "4a551b1e4ac8a832501a0e089ba6cf507d0082aebd319b39534eb94550a0a1ae"
+  },
+  "classification": "FAILED TRIAL DIAGNOSTICS AND HASHES ONLY; FULL FAILED MANUSCRIPT NOT PUBLIC; NOT NEW WRITING INPUT",
+  "private_credentials_included": false,
+  "public_redactions": [
+    {
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/preflight.json",
+      "original_SHA256": "b02d98a1a38278dc0bdff29b589ce48ed3b3cdf150f894ab38b3cde017800933",
+      "public_SHA256": "1fa06536c86522329f1616daa3b91e30a00e8585dbd57d20c39b4d533ca8e5ca",
+      "reason": "Omit unnecessary private account balances; original preserved in ignored run"
+    }
+  ],
+  "excluded_full_failed_responses": [
+    {
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/responses/S01.json",
+      "SHA256": "a0b0632e671bd7203317ea7296bebc01cc1eae35c8daf1eb975fbdc2761d4ff2",
+      "reason": "Full failed manuscript excluded from public submission; local original retained"
+    },
+    {
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/responses/S02.json",
+      "SHA256": "3f8470fa8ddc55f59ebad2d74c323588e4169c704c2df0560b2c5445cfdad6d3",
+      "reason": "Full failed manuscript excluded from public submission; local original retained"
+    },
+    {
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/responses/S03.json",
+      "SHA256": "9d8671708bdd579a91a04f7b64aad18bc090e01998d79040d400edde1363177c",
+      "reason": "Full failed manuscript excluded from public submission; local original retained"
+    },
+    {
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/responses/S04.json",
+      "SHA256": "d6656822aad32244b11154a5a41d6920b79d42ecdb5d092f12118aa8f079a76d",
+      "reason": "Full failed manuscript excluded from public submission; local original retained"
+    },
+    {
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/responses/S05.json",
+      "SHA256": "e841bc5adfa0409458b84bfe4672abdc5fe91c0f0362ecea282a97bdd9088734",
+      "reason": "Full failed manuscript excluded from public submission; local original retained"
+    },
+    {
+      "file": "provenance/authoring/final-v4-singletrial-20261220-01/responses/S06.json",
+      "SHA256": "b5afced14bcde705f7c32ab46b5fcd2fdf2b8bd8cd88431fd58529f17575a4cd",
+      "reason": "Full failed manuscript excluded from public submission; local original retained"
+    }
+  ]
+}

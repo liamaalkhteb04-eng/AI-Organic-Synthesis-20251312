@@ -1,0 +1,60 @@
+{
+  "reviewer": "Codex independent source reviewer; scientific sentence authors are Solar only",
+  "response_hashes": {
+    "P01-narrative": "6fadcb390eefcd8a57a8111247e31c0b7fda0da785b20385550eb9e8cf6e5af6",
+    "P03-harness-method": "7b3fa155ced1f13a078c08883789d07140153b39014b0f339ca34dc41c1e459c",
+    "P04-limits-style": "cef64e3d642162ba6bcfca5521e669c570a4a1324d203b0c4c389d80aa508c65"
+  },
+  "raw_contract_results": {
+    "P01-narrative": {
+      "structural_pass": false,
+      "errors": [
+        "BLOCK_SCOPE",
+        "LITERAL_QUANTITY_REQUIRES_TYPED_FACT:CONCLUSION",
+        "LITERAL_QUANTITY_REQUIRES_TYPED_FACT:EXECUTIVE",
+        "LITERAL_QUANTITY_REQUIRES_TYPED_FACT:INTRO",
+        "ROUTE_IDENTITY",
+        "STRING_REQUIRED:route_rows",
+        "THREE_ROUTE_ROWS_REQUIRED",
+        "TOP_LEVEL_SCOPE"
+      ],
+      "review_flags": [],
+      "scientific_approval": "REQUIRED",
+      "may_merge": false,
+      "response_text_SHA256": "07f28b6e16151da69116411fe479a794d346aab2f8ccc4cf4f793e614b3ed480"
+    },
+    "P03-harness-method": {
+      "structural_pass": false,
+      "errors": [
+        "BLOCKS_OBJECT_REQUIRED"
+      ],
+      "scientific_approval": "REQUIRED",
+      "may_merge": false
+    },
+    "P04-limits-style": {
+      "structural_pass": false,
+      "errors": [
+        "BLOCKS_OBJECT_REQUIRED"
+      ],
+      "scientific_approval": "REQUIRED",
+      "may_merge": false
+    }
+  },
+  "raw_response_full_protocol_pass": false,
+  "protocol_issues": "JSON wrapper/list placement, literal known facts instead of aliases, detached context markers, missing citations and planned char limits are logged separately from science failures.",
+  "accepted_selection_scope": "Exact Solar sentence units plus code-owned source facts; rejected source sentences are never rewritten.",
+  "scientific_source_checks": {
+    "selection": "PubChem identity and DailyMed active ingredient/purpose/topical route rechecked; no personal motive.",
+    "first_page_and_conclusion": "Both select route01 on actual experimental literature; route05 esterification procedure exists. No unsupported temperature/pressure distinction retained.",
+    "numeric_values": "Each four yield predictions verified against stored results; MP66.17/89–90 versus precursor80.66/57 correct; OrgSyn3 molecular equivalents is amount, not pressure; patent60C/30psig and source yield bases distinct.",
+    "normalization": "TRAIN statistics applied once to train and once to test; inverse percent factor100 verified.",
+    "evaluation": "Raw loss/R2 exact matches; display4/3decimal preserves full raw source in appendix. R2 not per-reaction or percent accuracy.",
+    "harness": "16criteria counts9/3/3/1 vs11/3/1/1 verified, each1historical run, no current skill generalization.",
+    "course": "No original PDF claimed inspected; existing page memo and conceptual role only; no conditions/yields attributed to lecture.",
+    "Visualizer": "No new structure, pair placement, measurement or calculation. Existing observations and limitations retained."
+  },
+  "code_scientific_sentence_authorship": false,
+  "scientific_word_rewriting": false,
+  "selected_source_units_approved": true,
+  "format_recovery_independent_of_semantic_approval": true
+}

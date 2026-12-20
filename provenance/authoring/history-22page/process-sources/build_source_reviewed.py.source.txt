@@ -1,0 +1,158 @@
+"""Hash-bound editorial selection of actual Solar sentences and code-owned facts.
+No new scientific sentence is supplied by this module. Invalid source sentences are
+excluded, never rewritten. Formatting failures remain visible in the audit.
+"""
+from pathlib import Path
+import json,re,hashlib,shutil,csv
+from review_sentence_units import split,blocks
+from response_contract import inspect
+from presentation_ops import connect_reviewed_citations,canonical_scientific_text,citation_state,original_source_guard
+from assemble_after_review import swap_block,layout_frontmatter,table_rows
+import render_fresh
+ROOT=Path(__file__).resolve().parents[1];RUN=ROOT/'runs/remaining-live-20261219-01';OUT=RUN/'document-reviewed'
+EXPECTED={'P01-narrative':'6fadcb390eefcd8a57a8111247e31c0b7fda0da785b20385550eb9e8cf6e5af6','P03-harness-method':'7b3fa155ced1f13a078c08883789d07140153b39014b0f339ca34dc41c1e459c','P04-limits-style':'cef64e3d642162ba6bcfca5521e669c570a4a1324d203b0c4c389d80aa508c65'}
+def load(p):return json.loads(Path(p).read_text(encoding='utf-8-sig'))
+def digest(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+def tsha(t):return hashlib.sha256(t.encode()).hexdigest()
+def save(p,v):Path(p).parent.mkdir(exist_ok=True,parents=True);Path(p).write_text(json.dumps(v,ensure_ascii=False,indent=2),encoding='utf-8')
+CITE=re.compile(r'\[cite:\s*([^\]]+)\]')
+trace=[];moves=[];display=[]
+def attach(text,cites):
+ existing={x.strip() for x in CITE.findall(text)}
+ return text+''.join(' [cite:'+c+']' for c in cites if c not in existing)
+def pick(tid,bid,indices,cites=()):
+ value=blocks(tid)[bid];parts,_=split(value);out=[]
+ for i in indices:
+  row=parts[i];trace.append({'origin':'current Solar response','response':tid,'source_block':bid,'sentence_index':i,'source_span':row['source_span'],'source_text_SHA256':tsha(row['text']),'source_text':row['text'],'scientific_words_rewritten':False});out.append(row['text'])
+ return attach(' '.join(out),cites)
+def baseline_sentence(bid_title,indices,cites):
+ text=(ROOT/'baseline24/manuscript.PARTIAL-REVIEW.md').read_text(encoding='utf-8');pat=r'(?m)^### '+re.escape(bid_title)+r'\n\n(.*?)(?=\n\n(?:#{1,3} |!\[)|\Z)';m=re.search(pat,text,re.S);assert m
+ value=re.sub(r'\[(?:\\.|[^\]\\])*\]\(#ref-[^\)]+\)','',m[1]);parts,_=split(value);out=[]
+ for i in indices:
+  row=parts[i];trace.append({'origin':'previous independently reviewed Solar text','source_block':bid_title,'sentence_index':i,'source_text_SHA256':tsha(row['text']),'source_text':row['text'],'scientific_words_rewritten':False});out.append(row['text'])
+ return attach(' '.join(out),cites)
+def prior_sentence(prefix):
+ raw=(ROOT/'prior-responses/selection-decision/Solar-content.txt').read_text(encoding='utf-8');start=re.search(r'"blocks"\s*:\s*',raw).end();obj,end=json.JSONDecoder().raw_decode(raw,start)
+ parts,_=split(obj['CONCLUSION']['text']);matches=[v for v in parts if v['text'].startswith(prefix)];assert len(matches)==1
+ text=matches[0]['text'];trace.append({'origin':'previous complete Solar sentence independently reviewed now','source':'prior-responses/selection-decision/Solar-content.txt','source_span':matches[0]['source_span'],'source_text':text,'source_text_SHA256':tsha(text),'scientific_words_rewritten':False})
+ return text
+def data_format(text,label,ctx):
+ # Identifier fields are already in the immutable target table. Removing their
+ # duplicate bracket is fact layout, not a scientific sentence rewrite.
+ duplicate='[C9H11NO2, PubChem CID 2337]'
+ if duplicate in text:
+  assert ctx['units']['target']['data']['formula']=='C9H11NO2' and ctx['units']['target']['data']['pubchem_cid']==2337
+  text=text.replace(duplicate,'');display.append({'block':label,'type':'duplicate structured identifier moved to existing target fact table','raw':duplicate,'scientific_identity_preserved':True})
+ evaluation=ctx['units']['checkpoint_eval']['data']['stored_eval_results']
+ for raw,val,places in [('0.8820414721228422',evaluation['eval_loss'],4),('0.11658362440393955',evaluation['r2'],3)]:
+  assert float(raw)==val
+  if raw in text:
+   formatted=f'{val:.{places}f}';display.append({'block':label,'type':'code-owned numeric display precision','raw':raw,'display':formatted,'raw_value_preserved_in_reproducibility':True,'source':'checkpoint_eval/stored_eval_results'});text=text.replace(raw,formatted)
+ # Statistical field labels, equivalent to column labels in code-owned tables.
+ for old,new in [('eval_loss','평가 손실'),('r2','R²')]:
+  if old in text:text=text.replace(old,new);display.append({'block':label,'type':'statistic field label only','raw':old,'display':new})
+ return text
+def table(headers,rows):
+ cell=lambda s:str(s).replace('|','\\|').replace('\n','<br>')
+ return '\n'.join(['| '+' | '.join(headers)+' |','| '+' | '.join(['---']*len(headers))+' |']+['| '+' | '.join(cell(x) for x in row)+' |' for row in rows])
+def main():
+ if OUT.exists():raise FileExistsError('Preserve prior generated artifact')
+ ctx=load(ROOT/'base-evidence/context.json');u={k:v['data'] for k,v in ctx['units'].items()};raw_audit={}
+ for tid,expected in EXPECTED.items():
+  path=RUN/tid/'response.raw.json';assert digest(path)==expected,'REVIEW_IS_BOUND_TO_THE_ACTUAL_REVIEWED_RESPONSE'
+  raw=load(path);assert raw['choices'][0]['finish_reason']=='stop';content=raw['choices'][0]['message']['content'];raw_audit[tid]=inspect(tid,content,'stop')
+ # Independent numerical/source checks before accepting literal factual data.
+ assert u['primary_literature'][0]['stored_numeric_yield_percent_range']==[91,100]
+ assert '3 molecular equivalents' in u['primary_literature'][0]['reductant_hydrogen_source']
+ assert '95%' in u['primary_literature'][0]['solvent'];assert u['primary_literature'][0]['temperature']=='not reported'
+ assert '60' in u['primary_literature'][1]['temperature'] and u['primary_literature'][1]['pressure']=='30 psig'
+ assert u['primary_literature'][1]['stored_numeric_nominal_percent']==100
+ assert [f"{v['yield_record']['yield_percent']:.2f}" for v in u['routes_and_steps']['steps']]==['82.95','77.70','77.59','79.80']
+ assert u['bonus_harness']['counts']['denominator']==16
+ assert u['checkpoint_eval']['saved_checkpoint_args']['num_train_epochs']==2 and u['checkpoint_eval']['current_training_defaults']['num_train_epochs']==15
+ assert u['course_reference']['original_pdf_provided'] is False
+ narrative=blocks('P01-narrative');assert '벤조카인 66.17°C, ethyl 4-nitrobenzoate 80.66°C' in narrative['CONCLUSION']
+ assert '벤조카인 89–90°C, ethyl 4-nitrobenzoate 57°C' in narrative['CONCLUSION']
+ replacements={}
+ replacements['INTRO']=pick('P01-narrative','INTRO',[0],['1','PHARM'])
+ replacements['SELECTION']=pick('P01-narrative','SELECTION',[0,1])
+ replacements['EXECUTIVE']=pick('P01-narrative','EXECUTIVE',[0],['18','19'])+' '+pick('P01-narrative','CONCLUSION',[1])+' '+pick('P01-narrative','EXECUTIVE',[2])
+ replacements['CONCLUSION']=pick('P01-narrative','CONCLUSION',[0],['18','19'])+' '+pick('P01-narrative','CONCLUSION',[1,3,4,5,6,7],['16','D1','B_E'])
+ replacements['CONCLUSION']+=' '+baseline_sentence('MOPAC 배좌 분석',[3,2],['D5'])+' '+baseline_sentence('Visualizer 관찰과 내부 측정',[0],['D7'])+' '+baseline_sentence('반응 중심의 정성적 노출',[0],['B_V'])
+ replacements['CONCLUSION']+=' '+pick('P01-narrative','CONCLUSION',[9])+' '+prior_sentence('추가 확인으로는')
+ replacements['H_RUBRIC']=pick('P03-harness-method','H_RUBRIC',[0,1,2,3],['B_H'])
+ replacements['Y_METHOD']=pick('P03-harness-method','Y_METHOD',[0],['8'])+' '+baseline_sentence('수율 모델의 입력과 방법',[2,3],['8','D16'])+' '+pick('P03-harness-method','Y_METHOD',[2,3,5,6,7,8],['8','D16','D1','21'])
+ replacements['Y_TIME']=pick('P04-limits-style','MODEL_FAILURES',[0,1],['D16'])
+ replacements['Y_EVAL']=pick('P04-limits-style','Y_EVAL',[0,1,2],['21','8'])
+ replacements['MODEL_FAILURES']=pick('P04-limits-style','MODEL_FAILURES',list(range(2,9)),['D16','B_H','D1'])
+ replacements['L_COURSE']=pick('P04-limits-style','L_COURSE',[0,2],['17'])
+ # No free-form science wording can enter the document here: the only text
+ # sources above are exact selected sentence units from actual Solar output.
+ baseline=(ROOT/'baseline24/manuscript.PARTIAL-REVIEW.md').read_text(encoding='utf-8');source=baseline
+ for bid,value in replacements.items():
+  assert not re.search(r'사용자가?\s*(선정|지정)|동기.{0,12}생성|기존 두 문단|삭제하지 않는다|P_STYLE|[a-f0-9]{64}',value)
+  replacements[bid]=connect_reviewed_citations(data_format(value,bid,ctx))
+  if bid!='EXECUTIVE':source=swap_block(source,bid,replacements[bid])
+ # Whole paragraphs with detailed request bytes are relocated unchanged.
+ diff_pat=r'(?m)^### 요청 구성의 차이\n\n(.*?)(?=\n\n### |\n\n## |\Z)';m=re.search(diff_pat,source,re.S);assert m;h_diff=m[1]
+ source=source[:m.start()]+source[m.end():]
+ # The original table with raw message-byte counts is also kept in the annex.
+ raw_table_pat=r'(?m)^### 하네스 실제 요청 차이\n\n(.*?)(?=\n\n### |\n\n## |\Z)';m=re.search(raw_table_pat,source,re.S);assert m;h_table=m[1];source=source[:m.start()]+source[m.end():]
+ timeline_pat=r'(?m)^### 실행·방법 검토·실험 검증의 구분\n\n(.*?)(?=\n\n### |\n\n## |\Z)';m=re.search(timeline_pat,source,re.S);assert m;timeline=m[1];source=source[:m.start()]+source[m.end():]
+ # Code-owned table labels are presented in Korean; raw field names and values
+ # remain in context.original.json. No scientific sentence is changed.
+ field_labels={'R2':'결정계수(R²)','eval_loss':'평가 손실','train_rows':'공개 표 학습 행 수','test_rows':'공개 표 시험 행 수','normalization_mean':'학습 수율 평균(분율)','normalization_std':'학습 수율 표준편차(분율)','saved_epochs':'저장 학습 에폭','current_default_epochs':'공식 코드 기본 에폭'}
+ for old,new in field_labels.items():
+  pattern=r'(?m)^\| '+re.escape(old)+r' \|';source,n=re.subn(pattern,'| '+new+' |',source)
+  if n:display.append({'type':'code-owned table field label','raw':old,'display':new,'data_values_changed':False})
+ source=layout_frontmatter(source,replacements['EXECUTIVE'])
+ # Facts only: model statuses, historical rubric counts, and organization.
+ status={'AiZynthFinder':'실행','SynthEx':'미실행','ASKCOS':'미실행','Parrot':'실행','rxn_yields':'실행','DRFP':'참고용'}
+ model_rows=[[v['name'],status[v['name']],v['method']] for v in u['repair_metadata']['models']]
+ model_table='\n\n'+table(['모델','실행 구분','확인된 역할·상태'],model_rows)+'\n\n'+connect_reviewed_citations('[cite:16] [cite:D1] [cite:2] [cite:3] [cite:4] [cite:5] [cite:6] [cite:7]')
+ intro_marker=replacements['INTRO'];assert source.count(intro_marker)==1;source=source.replace(intro_marker,intro_marker+model_table,1)
+ counts=u['bonus_harness']['counts']['counts'];count_rows=[[k,counts['OpenCode'][k],counts['Pi'][k]] for k in ['충족','부분','누락','미충족']]
+ style_rows=[[v['name'],v['method']] for v in u['repair_metadata']['style']]
+ extra='\n\n'+table(['판정','OpenCode','Pi'],count_rows)+'\n\n'+connect_reviewed_citations('[cite:B_H]')+'\n\n'+table(['하네스','관찰된 문체·구성'],style_rows)+'\n\n'+connect_reviewed_citations('[cite:P_STYLE]')
+ assert source.count(replacements['H_RUBRIC'])==1;source=source.replace(replacements['H_RUBRIC'],replacements['H_RUBRIC']+extra,1)
+ scope_rows=[['자료','기존 강의 페이지 메모'],['원본 PDF 제공','미제공'],['검토 항목','새 결합·작용기·전자쌍 출발/도착·형식 전하·시약/촉매/용매 역할'],['근거 범위','전자 이동·반응 개념'],['실험 조건·수율의 직접 증거','아님']]
+ source=source.replace(replacements['L_COURSE'],replacements['L_COURSE']+'\n\n'+table(['강의 참고 자료','확인 범위'],scope_rows)+'\n\n'+connect_reviewed_citations('[cite:17]'),1)
+ route_rows=narrative['route_rows'];assert len(route_rows)==3
+ role_cites={'route-01':['18','19','D1'],'route-02':['D1','D16'],'route-05':['22','D16','D1']}
+ reviewed_rows=[]
+ for row in route_rows:
+  assert set(row)=={'route_id','advantages','limitations','priority','experimental_checks'}
+  copy={'route_id':row['route_id']}
+  for key,value in row.items():
+   if key=='route_id':continue
+   if row['route_id']=='route-01' and key=='limitations':
+    # The actual new cell repeats the unsupported pressure/temperature contrast.
+    # Select an already source-supported full Solar sentence; never reword it.
+    replacement=prior_sentence('한계는 문헌 간 조건 차이')
+    copy[key]=connect_reviewed_citations(attach(replacement,['18','19','D16']));continue
+   copy[key]=connect_reviewed_citations(attach(value,role_cites[row['route_id']]));trace.append({'origin':'current Solar route table cell','response':'P01-narrative','source_block':'route_rows/'+row['route_id']+'/'+key,'source_text':value,'source_text_SHA256':tsha(value),'scientific_words_rewritten':False})
+  reviewed_rows.append(copy)
+ source=source.replace('### 종합 결론과 남은 검증',table_rows(reviewed_rows)+'\n\n### 종합 결론과 남은 검증',1)
+ registry=load(ROOT/'evidence/report-reference-registry.json');original_source_guard(registry);mapping=citation_state();body=source.split('## 참고문헌',1)[0].rstrip();refs='\n\n## 참고문헌\n\n'
+ for ident,num in sorted(mapping.items(),key=lambda item:int(item[1])):
+  value=registry[ident];label={'D11':'목표 물질 입력 자료','17':'강의 참고 메모(원본 PDF 미제공)'}.get(ident,value['title'])
+  refs+='<a id="ref-'+num+'"></a>\n\n- ['+num+'] '+label+(' [원문]('+value['url']+')' if value.get('url','').startswith('http') else '')+'\n\n'
+ final=body+refs
+ OUT.mkdir(parents=True);(OUT/'reproducibility').mkdir()
+ (OUT/'reproducibility/detailed-harness.UNCHANGED.md').write_text('### 하네스 실제 요청 차이\n\n'+h_table+'\n\n### 요청 구성의 차이\n\n'+h_diff,encoding='utf-8')
+ (OUT/'reproducibility/execution-timeline.UNCHANGED.md').write_text('### 실행·방법검토·실험 검증의 구분\n\n'+timeline,encoding='utf-8')
+ save(OUT/'reproducibility/context.original.json',ctx);save(OUT/'reproducibility/reference-map.json',mapping);save(OUT/'reproducibility/source-registry.original.json',registry)
+ save(OUT/'reproducibility/Solar-sentence-provenance.json',trace);save(OUT/'reproducibility/data-formatting.json',display)
+ rejected={'P01/INTRO/1':'DRFP wording could falsely imply actual library execution. Excluded; actual6model status facts supplied in code table.','P01/INTRO/2':'Editorial existing-observation maintenance wording, excluded; actual analysis limits retained in protected sections and selected conclusion sentences.','P01/EXECUTIVE/1':'Asserts different pressure/temperature although OrgSyn temperature is unreported and pressure bases differ. Excluded without rewriting.','P01/CONCLUSION/2':'Same unsupported pressure/temperature difference assertion. Excluded.','P01/CONCLUSION/8':'Includes existing-two-paragraph maintenance directive. Excluded; verified prior Solar MOPAC/Visualizer sentences selected instead.','P01/route_rows/route-01/limitations':'Same unsupported pressure/temperature distinction. Entire cell replaced by a complete source-supported prior Solar limitations sentence.','P03/H_RUBRIC/4':'Style comparison mixed with internal P_STYLE instruction; style observations represented by original fact-table fields.','P03/H_RUBRIC/5':'Publishing instruction, not scientific report content.','P03/Y_METHOD/4':'Detailed implementation record moved to source appendix.','P04/Y_TIME/all':'Wrong section; unprovided drug-role claim cited to course17 and motivation-generation meta. Excluded. Correct temporal sentences selected from same response MODEL_FAILURES.','P04/Y_EVAL/3':'Detailed training setting identifiers relocated; raw source record preserved.','P04/MODEL_FAILURES/9':'Instruction to preserve content, not a scientific assertion.','P04/L_COURSE/1':'Page/task metadata retained in original course record; not claimed as directly inspected PDF.','P04/L_COURSE/3':'Mixed mechanism limit with unsupported causal explanation for original-PDF access; original_pdf_provided=false and evidence scope displayed as source facts instead.'}
+ controls={tid:{bid:split(value)[1] for bid,value in blocks(tid).items() if isinstance(value,str) and split(value)[1]} for tid in EXPECTED}
+ save(OUT/'reproducibility/excluded-or-relocated-units.json',{'decisions':rejected,'trailing_control_annotations_not_report_prose':controls,'raw_responses_preserved':True,'no_instruction_or_rejected_science_reworded_into_main_text':True})
+ review={'reviewer':'Codex independent source reviewer; scientific sentence authors are Solar only','response_hashes':EXPECTED,'raw_contract_results':raw_audit,'raw_response_full_protocol_pass':False,'protocol_issues':'JSON wrapper/list placement, literal known facts instead of aliases, detached context markers, missing citations and planned char limits are logged separately from science failures.','accepted_selection_scope':'Exact Solar sentence units plus code-owned source facts; rejected source sentences are never rewritten.','scientific_source_checks':{'selection':'PubChem identity and DailyMed active ingredient/purpose/topical route rechecked; no personal motive.','first_page_and_conclusion':'Both select route01 on actual experimental literature; route05 esterification procedure exists. No unsupported temperature/pressure distinction retained.','numeric_values':'Each four yield predictions verified against stored results; MP66.17/89–90 versus precursor80.66/57 correct; OrgSyn3 molecular equivalents is amount, not pressure; patent60C/30psig and source yield bases distinct.','normalization':'TRAIN statistics applied once to train and once to test; inverse percent factor100 verified.','evaluation':'Raw loss/R2 exact matches; display4/3decimal preserves full raw source in appendix. R2 not per-reaction or percent accuracy.','harness':'16criteria counts9/3/3/1 vs11/3/1/1 verified, each1historical run, no current skill generalization.','course':'No original PDF claimed inspected; existing page memo and conceptual role only; no conditions/yields attributed to lecture.','Visualizer':'No new structure, pair placement, measurement or calculation. Existing observations and limitations retained.'},'code_scientific_sentence_authorship':False,'scientific_word_rewriting':False,'selected_source_units_approved':True,'format_recovery_independent_of_semantic_approval':True}
+ save(RUN/'review/independent-source-review.json',review)
+ path=OUT/'manuscript.REVIEWED.md';path.write_text(final,encoding='utf-8')
+ for fig in ctx['figures']:
+  dest=OUT/fig['asset_path'];dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ROOT/'authoring/writer'/fig['asset_path'],dest)
+ render_fresh.render(path,OUT/'benzocaine.REVIEWED.docx',OUT,ctx['figures'],identity=ctx['units']['target']['data'],layout_root=ROOT)
+ check=render_fresh.check_docx(path,OUT/'benzocaine.REVIEWED.docx',OUT,ctx['figures']);save(RUN/'review/docx-check.json',check);assert check['pass'],check
+ save(RUN/'review/selection-summary.json',{'targeted9_updated':True,'first_page_summary_added':True,'scientific_sentences_written_by_code':0,'source_sentence_units':len(trace),'protected_main_body_blocks':14,'protected_harness_body_relocated_unchanged':1,'all_original_protected15_preserved':True,'figures':13,'captions':13,'references':29,'new_Visualizer_calculations':0,'PDF_status':'PENDING'})
+ print(json.dumps({'selected_Solar_units':len(trace),'DOCX_pass':check['pass'],'figure13_bytes_preserved':check['source_images_byte_identical'],'references':29,'science_authored_by_code':False},ensure_ascii=True))
+if __name__=='__main__':main()

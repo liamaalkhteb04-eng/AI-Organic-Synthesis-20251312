@@ -1,0 +1,40 @@
+{
+  "status": "FINAL_TRIAL_CLOSED_NO_FURTHER_CALLS",
+  "this_stage_calls": 6,
+  "approved_cap_USD_VAT": 0.16,
+  "accounted_conservative_USD_VAT": 0.04766553,
+  "project_current_USD": 1.64177615,
+  "project_cap_USD": 2.0,
+  "project_remaining_USD": 0.35822385,
+  "actual_Console_debit": null,
+  "further_trials_planned": false,
+  "price_verified_this_stage": true,
+  "actual_result": "validation/final-v4-trial-summary.json",
+  "archived_pretrial_cost_plan": {
+    "full_fresh_report_minimum_calls": 6,
+    "full_fresh_report_conservative_upper_USD_VAT": 0.15359256,
+    "independent_pair_calls": 12,
+    "independent_pair_conservative_upper_USD_VAT": 0.30718512,
+    "project_current_USD": 1.59411062,
+    "project_cap_USD": 2.0,
+    "project_after_pair_upper_USD": 1.90129574,
+    "this_stage_calls": 0,
+    "current_approval": false,
+    "price_basis": {
+      "input_per_M": 0.3,
+      "output_per_M": 1.2,
+      "VAT": 0.1,
+      "cached_discount_applied": false,
+      "source": "https://www.upstage.ai/pricing/api",
+      "checked_date": "2026-12-19",
+      "use_conservative_headline_not_discount": true,
+      "note": "보존된 단가 가정, 할인·캐시 미적용. 실제 승인·실행 직전 공식 단가와 무료 크레딧을 재확인한다."
+    },
+    "bound_method": "prepared bytes +2048 framing proxy; actual tokenizer/server not measured",
+    "actual_server_tokens_and_Console_debit": "not measured; no calls made",
+    "bundle_SHA256": "557f7a39836f3a6258b0e4b1c7b63ed1b2e5fa8b83aa5d0bdf7a38c3bcc80809",
+    "price_verified_this_stage": false,
+    "project_after_single_upper_USD": 1.74770318,
+    "remaining_repetition_requirement": "Two independent complete fresh generations require 12 calls; no historical run qualifies as this v4 run."
+  }
+}

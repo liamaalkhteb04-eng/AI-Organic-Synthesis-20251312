@@ -1,0 +1,30 @@
+{
+  "name": "P01-narrative",
+  "started_UTC": "2026-12-19T10:10:08.871665+00:00",
+  "attempts": 1,
+  "retries": 0,
+  "request_SHA256": "a4a7dced3b9cb83f4569629b28fd94c3883a17f89327c540f388fe4b1076b058",
+  "free_credit_only": true,
+  "status": "RECEIVED",
+  "accounted_USD_VAT": 0.00311388,
+  "HTTP_status": 200,
+  "usage": {
+    "prompt_tokens": 4512,
+    "completion_tokens": 1231,
+    "total_tokens": 5743,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "response_SHA256": "6fadcb390eefcd8a57a8111247e31c0b7fda0da785b20385550eb9e8cf6e5af6",
+  "provider_model": "solar-pro4-260806",
+  "ended_UTC": "2026-12-19T10:10:19.987899+00:00"
+}

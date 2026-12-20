@@ -92,8 +92,12 @@ def static_audit():
  if len(figures)!=13:figure_errors.append('expected13')
  for f in figures:
   if not (ROOT/'report'/f['path']).is_file() or sha(ROOT/'report'/f['path'])!=f['sha256']:figure_errors.append(f['figure_id'])
- result={'broken_local_links':broken,'personal_absolute_path_files':sorted(set(absolute)),'credential_findings':secrets,'private_files':private_files,'python_syntax_errors':syntax,'over100MB_files':large,'final_report_changes':changed_reports,'manifest_missing_or_changed':missing,'missing_source_units':missing_units,'report_figure_errors':figure_errors,'remote_URL_availability':'not checked offline','scope':'text, JSON/source syntax, DOCX XML/links, PDF text/links/metadata; raster privacy not OCR-classified'}
- result['pass']=not any([broken,absolute,secrets,private_files,syntax,large,changed_reports,missing,missing_units,figure_errors])
+ sys.path.insert(0,str(ROOT/'authoring'))
+ from mopac_provenance import audit as audit_mopac
+ from history_audit import audit as audit_history
+ mopac=audit_mopac(ROOT);history=audit_history(ROOT)
+ result={'broken_local_links':broken,'personal_absolute_path_files':sorted(set(absolute)),'credential_findings':secrets,'private_files':private_files,'python_syntax_errors':syntax,'over100MB_files':large,'final_report_changes':changed_reports,'manifest_missing_or_changed':missing,'missing_source_units':missing_units,'report_figure_errors':figure_errors,'mopac_public_provenance':mopac,'selected_authoring_history':history,'remote_URL_availability':'not checked offline','scope':'text, JSON/source syntax, DOCX XML/links, PDF text/links/metadata, MOPAC paths/EOL/hashes, selected authoring history; raster privacy not OCR-classified'}
+ result['pass']=not any([broken,absolute,secrets,private_files,syntax,large,changed_reports,missing,missing_units,figure_errors]) and mopac['pass'] and history['pass']
  return result
 def child(output,word):
  from offline_validation import child as run_checks

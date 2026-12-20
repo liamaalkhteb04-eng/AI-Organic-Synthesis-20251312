@@ -1,0 +1,257 @@
+{
+  "status": "FINAL_V4_TRIAL_FAILED_NO_RETRY",
+  "completed_UTC": "2026-12-20T14:43:02.795098+00:00",
+  "model": "solar-pro4-260806",
+  "bundle_SHA256": "557f7a39836f3a6258b0e4b1c7b63ed1b2e5fa8b83aa5d0bdf7a38c3bcc80809",
+  "skill_SHA256": "0e2a22a86d531a9faf638540432f4c6a0fb9a52d265f52ce676e68766501e69b",
+  "actual_calls": 6,
+  "automatic_retries": 0,
+  "additional_calls_allowed": false,
+  "HTTP_200_responses": 6,
+  "finish_reason_stop": 6,
+  "truncated_responses": 0,
+  "structurally_passed_sections": 0,
+  "structurally_failed_sections": 6,
+  "returned_required_items": 37,
+  "returned_captions": 13,
+  "required_references_in_code": 29,
+  "code_tables": 22,
+  "sections": [
+    {
+      "section": "S01",
+      "structural_pass": false,
+      "errors": [
+        "LITERAL_STRUCTURE: SMILES"
+      ],
+      "automatic_scientific_errors": [],
+      "returned_item_count": 4,
+      "returned_caption_count": 5,
+      "usage": {
+        "prompt_tokens": 26485,
+        "completion_tokens": 1095,
+        "total_tokens": 27580,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "accounted_USD_VAT": 0.01018545
+    },
+    {
+      "section": "S02",
+      "structural_pass": false,
+      "errors": [
+        "LITERAL_NUMBER: values/atom IDs/route IDs/versions must use fact references",
+        "LITERAL_STRUCTURE: SMILES"
+      ],
+      "automatic_scientific_errors": [],
+      "returned_item_count": 6,
+      "returned_caption_count": 0,
+      "usage": {
+        "prompt_tokens": 15681,
+        "completion_tokens": 989,
+        "total_tokens": 16670,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "accounted_USD_VAT": 0.00648021
+    },
+    {
+      "section": "S03",
+      "structural_pass": false,
+      "errors": [
+        "LITERAL_NUMBER: values/atom IDs/route IDs/versions must use fact references",
+        "LITERAL_STRUCTURE: SMILES",
+        "LITERAL_UNIT: recorded physical units are inserted by code"
+      ],
+      "automatic_scientific_errors": [],
+      "returned_item_count": 3,
+      "returned_caption_count": 0,
+      "usage": {
+        "prompt_tokens": 7604,
+        "completion_tokens": 817,
+        "total_tokens": 8421,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "accounted_USD_VAT": 0.00358776
+    },
+    {
+      "section": "S04",
+      "structural_pass": false,
+      "errors": [
+        "LITERAL_NUMBER: values/atom IDs/route IDs/versions must use fact references",
+        "LITERAL_UNIT: recorded physical units are inserted by code"
+      ],
+      "automatic_scientific_errors": [],
+      "returned_item_count": 5,
+      "returned_caption_count": 7,
+      "usage": {
+        "prompt_tokens": 48490,
+        "completion_tokens": 1305,
+        "total_tokens": 49795,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "accounted_USD_VAT": 0.0177243
+    },
+    {
+      "section": "S05",
+      "structural_pass": false,
+      "errors": [
+        "LITERAL_NUMBER: values/atom IDs/route IDs/versions must use fact references",
+        "LITERAL_STRUCTURE: CCOC(=O)c1ccc(N)cc1",
+        "LITERAL_STRUCTURE: SMILES",
+        "RAW_STRUCTURE_TOKEN: CCOC(=O)c1ccc(N)cc1"
+      ],
+      "automatic_scientific_errors": [],
+      "returned_item_count": 3,
+      "returned_caption_count": 0,
+      "usage": {
+        "prompt_tokens": 5177,
+        "completion_tokens": 647,
+        "total_tokens": 5824,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "accounted_USD_VAT": 0.00256245
+    },
+    {
+      "section": "S06",
+      "structural_pass": false,
+      "errors": [
+        "Expected one fragment S06.CONCLUSION",
+        "Expected one fragment S06.INTRO",
+        "Item in wrong fragment S06.CONCLUSION",
+        "Item in wrong fragment S06.INTRO",
+        "Missing item-specific citation CONCLUSION:18",
+        "Missing item-specific citation CONCLUSION:D16",
+        "Missing item-specific citation DEC_01_ADV:18",
+        "Missing item-specific citation DEC_01_ADV:D16",
+        "Missing item-specific citation DEC_01_CHECK:18",
+        "Missing item-specific citation DEC_01_CHECK:D16",
+        "Missing item-specific citation DEC_01_LIMIT:18",
+        "Missing item-specific citation DEC_01_LIMIT:D16",
+        "Missing item-specific citation DEC_01_PRIORITY:18",
+        "Missing item-specific citation DEC_01_PRIORITY:D16",
+        "Missing item-specific citation DEC_02_ADV:D16",
+        "Missing item-specific citation DEC_02_CHECK:D16",
+        "Missing item-specific citation DEC_02_LIMIT:D16",
+        "Missing item-specific citation DEC_02_PRIORITY:D16",
+        "Missing item-specific citation DEC_05_ADV:22",
+        "Missing item-specific citation DEC_05_ADV:D16",
+        "Missing item-specific citation DEC_05_CHECK:22",
+        "Missing item-specific citation DEC_05_CHECK:D16",
+        "Missing item-specific citation DEC_05_LIMIT:22",
+        "Missing item-specific citation DEC_05_LIMIT:D16",
+        "Missing item-specific citation DEC_05_PRIORITY:22",
+        "Missing item-specific citation DEC_05_PRIORITY:D16",
+        "Missing item-specific citation EXECUTIVE:18",
+        "Missing item-specific citation EXECUTIVE:19",
+        "Missing item-specific citation EXECUTIVE:D16",
+        "Missing item-specific citation INTRO:1",
+        "Missing item-specific citation INTRO:PHARM",
+        "Missing item-specific citation SELECTION:1",
+        "Missing item-specific citation SELECTION:D1",
+        "Missing item-specific citation SELECTION:PHARM",
+        "Missing, duplicate or foreign Solar caption IDs",
+        "Missing, duplicate or foreign required item IDs",
+        "No explanatory body in CONCLUSION",
+        "No explanatory body in DEC_01_ADV",
+        "No explanatory body in DEC_01_CHECK",
+        "No explanatory body in DEC_01_LIMIT",
+        "No explanatory body in DEC_01_PRIORITY",
+        "No explanatory body in DEC_02_ADV",
+        "No explanatory body in DEC_02_CHECK",
+        "No explanatory body in DEC_02_LIMIT",
+        "No explanatory body in DEC_02_PRIORITY",
+        "No explanatory body in DEC_05_ADV",
+        "No explanatory body in DEC_05_CHECK",
+        "No explanatory body in DEC_05_LIMIT",
+        "No explanatory body in DEC_05_PRIORITY",
+        "No explanatory body in EXECUTIVE",
+        "No explanatory body in INTRO",
+        "No explanatory body in SELECTION",
+        "SECTION_PROTOCOL: SECTION_JSON_SCHEMA"
+      ],
+      "automatic_scientific_errors": [],
+      "returned_item_count": 16,
+      "returned_caption_count": 1,
+      "usage": {
+        "prompt_tokens": 14076,
+        "completion_tokens": 1879,
+        "total_tokens": 15955,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "accounted_USD_VAT": 0.00712536
+    }
+  ],
+  "accounted_conservative_USD_VAT": 0.04766553,
+  "work_cap_USD_VAT": 0.16,
+  "project_prior_USD": 1.59411062,
+  "project_cumulative_conservative_USD": 1.64177615,
+  "project_cap_USD": 2.0,
+  "actual_Console_debit": null,
+  "balance_after_trial": null,
+  "billing_note": "Full headline rates without discounts/caching + VAT; actual Console debit/free-credit balance after execution not directly observed. User preflight confirmed Free 9.45, auto-recharge OFF, Postpaid 0.00; official free-first policy rechecked.",
+  "scientific_mismatch_found_in_independent_review": true,
+  "validator_false_positive_found": true,
+  "independent_review_full_report_approved": false,
+  "DOCX_PDF_generated": false,
+  "original_report_replaced": false,
+  "GitHub_push": false,
+  "new_features_added": false,
+  "new_scientific_calculations": 0,
+  "new_chemistry_model_inference": 0,
+  "raw_records": "provenance/authoring/final-v4-singletrial-20261220-01",
+  "findings": "provenance/authoring/final-v4-singletrial-20261220-01/targeted-independent-findings.json",
+  "offline_repairs_still_verified": "35 prior offline tests and cleanroom validation; actual generation failure does not establish live reproducibility.",
+  "trial_closed": true
+}

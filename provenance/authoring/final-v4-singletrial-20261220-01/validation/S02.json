@@ -1,0 +1,51 @@
+{
+  "structural_pass": false,
+  "errors": [
+    "LITERAL_NUMBER: values/atom IDs/route IDs/versions must use fact references",
+    "LITERAL_STRUCTURE: SMILES"
+  ],
+  "review_flags": [],
+  "semantic_status": "PENDING_INDEPENDENT_REVIEW",
+  "fact_uses": [
+    {
+      "ref": "target#/name_ko",
+      "source": "target",
+      "pointer": "/name_ko",
+      "display": "벤조카인",
+      "unit": null,
+      "start": 1693,
+      "end": 1712
+    },
+    {
+      "ref": "target#/name_ko",
+      "source": "target",
+      "pointer": "/name_ko",
+      "display": "벤조카인",
+      "unit": null,
+      "start": 1742,
+      "end": 1761
+    }
+  ],
+  "cited_IDs": [
+    "21",
+    "8",
+    "B_H",
+    "D1",
+    "D16"
+  ],
+  "table_placement": "CODE_OWNED",
+  "contract_version": "linkage-v4",
+  "raw_response_text_SHA256": "9daf536899e78ebc20bedaa713388bb6ac2219452376c12b91d7feb9b4313055",
+  "scientific_errors": [],
+  "machine_normalization": [
+    {
+      "block": "Y_EVAL",
+      "operation": "verified_identity_reference",
+      "literal": "벤조카인",
+      "alias": "target_name",
+      "count": 2
+    }
+  ],
+  "protocol_raw_text_SHA256": "d5656f7b408a4a93dfbad12d0c9cf253dfe0e0b01474bfb66faaf59c2091b196",
+  "public_scope": "Diagnostics only; failed prose fields omitted; full local record preserved"
+}

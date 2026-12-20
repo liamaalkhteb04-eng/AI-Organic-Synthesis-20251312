@@ -1,5 +1,5 @@
 {
-  "maximum_pages_including_references": 20,
+  "maximum_pages_including_references": null,
   "planned_pages": {
     "summary_selection": 1,
     "models_reproducibility": 2,
@@ -29,5 +29,12 @@
     "route-01",
     "route-02",
     "route-05"
+  ],
+  "historical_page_limit": 20,
+  "settings_scope": "Current optional model-driver presentation selection. Historical embedded plans in saved report-evidence remain immutable snapshots.",
+  "active_report_entrypoint": "authoring/pipeline.py",
+  "source_modes": [
+    "stored-evidence",
+    "model-run"
   ]
 }

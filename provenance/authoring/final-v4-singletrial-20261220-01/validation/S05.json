@@ -1,0 +1,121 @@
+{
+  "structural_pass": false,
+  "errors": [
+    "LITERAL_NUMBER: values/atom IDs/route IDs/versions must use fact references",
+    "LITERAL_STRUCTURE: CCOC(=O)c1ccc(N)cc1",
+    "LITERAL_STRUCTURE: SMILES",
+    "RAW_STRUCTURE_TOKEN: CCOC(=O)c1ccc(N)cc1"
+  ],
+  "review_flags": [],
+  "semantic_status": "PENDING_INDEPENDENT_REVIEW",
+  "fact_uses": [
+    {
+      "ref": "table.T_HARNESS#/rows/0/model",
+      "source": "table.T_HARNESS",
+      "pointer": "/rows/0/model",
+      "display": "solar-pro4-260806",
+      "unit": null,
+      "start": 114,
+      "end": 135
+    },
+    {
+      "ref": "target#/name_ko",
+      "source": "target",
+      "pointer": "/name_ko",
+      "display": "벤조카인",
+      "unit": null,
+      "start": 173,
+      "end": 192
+    },
+    {
+      "ref": "target#/name",
+      "source": "target",
+      "pointer": "/name",
+      "display": "Benzocaine",
+      "unit": null,
+      "start": 194,
+      "end": 216
+    },
+    {
+      "ref": "target#/formula",
+      "source": "target",
+      "pointer": "/formula",
+      "display": "C9H11NO2",
+      "unit": null,
+      "start": 218,
+      "end": 240
+    },
+    {
+      "ref": "harness_style#/0/method",
+      "source": "harness_style",
+      "pointer": "/0/method",
+      "display": "완료 요약·포함 내용·미완료·다음 권장 사항 중심",
+      "unit": null,
+      "start": 1412,
+      "end": 1433
+    },
+    {
+      "ref": "harness_style#/1/method",
+      "source": "harness_style",
+      "pointer": "/1/method",
+      "display": "번호를 붙인 주제 절·경로 단계·추가분석 하위 절 중심",
+      "unit": null,
+      "start": 1444,
+      "end": 1465
+    }
+  ],
+  "cited_IDs": [
+    "B_H",
+    "D8"
+  ],
+  "table_placement": "CODE_OWNED",
+  "contract_version": "linkage-v4",
+  "raw_response_text_SHA256": "98a5621727d1a9c6b67368a10ec2d9322b85ff6755efaad7299cc99e1096491d",
+  "scientific_errors": [],
+  "machine_normalization": [
+    {
+      "block": "H_MATCH",
+      "operation": "verified_identity_reference",
+      "literal": "solar-pro4-260806",
+      "alias": "Fc39006142537",
+      "count": 1
+    },
+    {
+      "block": "H_MATCH",
+      "operation": "verified_identity_reference",
+      "literal": "Benzocaine",
+      "alias": "target_name_en",
+      "count": 1
+    },
+    {
+      "block": "H_MATCH",
+      "operation": "verified_identity_reference",
+      "literal": "C9H11NO2",
+      "alias": "target_formula",
+      "count": 1
+    },
+    {
+      "block": "H_MATCH",
+      "operation": "verified_identity_reference",
+      "literal": "벤조카인",
+      "alias": "target_name",
+      "count": 1
+    },
+    {
+      "block": "H_RUBRIC",
+      "operation": "verified_identity_reference",
+      "literal": "번호를 붙인 주제 절·경로 단계·추가분석 하위 절 중심",
+      "alias": "F9b90e5fdb3ea",
+      "count": 1
+    },
+    {
+      "block": "H_RUBRIC",
+      "operation": "verified_identity_reference",
+      "literal": "완료 요약·포함 내용·미완료·다음 권장 사항 중심",
+      "alias": "F71f1a91c543d",
+      "count": 1
+    }
+  ],
+  "protocol_raw_text_SHA256": "7905fde49c8f8198b961a3d51cf54d44deb2acb552945d57c75f1af54a81c41f",
+  "public_scope": "Diagnostics only; failed prose fields omitted; full local record preserved"
+}

@@ -1,0 +1,70 @@
+"""Functional and source-preservation audit of the independently reviewed report."""
+from pathlib import Path
+import json,re,hashlib,zipfile,csv
+from collections import Counter
+import pymupdf as fitz
+from docx import Document
+import render_fresh as r
+from presentation_ops import canonical_scientific_text
+ROOT=Path(__file__).resolve().parents[1];RUN=ROOT/'runs/remaining-live-20261219-01';OUT=RUN/'document-reviewed'
+def load(p):return json.loads(Path(p).read_text(encoding='utf-8-sig'))
+def save(p,v):Path(p).parent.mkdir(parents=True,exist_ok=True);Path(p).write_text(json.dumps(v,ensure_ascii=False,indent=2),encoding='utf-8')
+def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+def normalized(t):return r.normalized(re.sub(r'\[cite:\s*[^\]]+\]','',canonical_scientific_text(t)).replace('[CITATION]','').replace('`',''))
+def chunk(text,title):
+ matches=re.findall(r'(?m)^### '+re.escape(title)+r'\n\n(.*?)(?=\n\n(?:#{1,3} |!\[)|\Z)',text,re.S)
+ if len(matches)!=1:raise ValueError('BLOCK_OWNERSHIP:'+title)
+ return matches[0].strip()
+def main():
+ ctx=load(ROOT/'base-evidence/context.json');source=OUT/'manuscript.REVIEWED.md';docx=OUT/'benzocaine.REVIEWED.docx';pdf=OUT/'benzocaine.REVIEWED.pdf'
+ old=(ROOT/'baseline24/manuscript.PARTIAL-REVIEW.md').read_text(encoding='utf-8');new=source.read_text(encoding='utf-8');checks={}
+ checks['DOCX']=r.check_docx(source,docx,OUT,ctx['figures']);checks['PDF']=r.check_pdf(source,pdf,ctx['figures'],None)
+ assert checks['DOCX']['pass'] and checks['PDF']['pass'],'DOCUMENT_INTEGRITY'
+ titles=['경로와 예측 결과','반응 매핑의 해석 범위','조건 후보와 물질 정체','공급 가지와 단계 연결','단계별 적용성','직접 환원 문헌 비교','교육 실험의 에스터화 조건','EPI 물성의 해석 범위','MOPAC 배좌 분석','문헌별 상태와 MP 오차','Visualizer 관찰과 내부 측정','반응 중심의 정성적 노출','하네스의 공통 설정','입력 길이와 실행 설정']
+ body=[]
+ for title in titles:
+  same=normalized(chunk(old,title))==normalized(chunk(new,title));body.append({'title':title,'unchanged_scientific_text':same});assert same,title
+ ann=OUT/'reproducibility/detailed-harness.UNCHANGED.md';same=normalized(chunk(old,'요청 구성의 차이'))==normalized(chunk(ann.read_text(encoding='utf-8'),'요청 구성의 차이'));assert same
+ checks['body_preservation']={'unchanged_in_main':body,'one_complete_validated_harness_paragraph_relocated_unchanged':same,'total_protected_blocks_preserved':15}
+ caps=[]
+ for fig in ctx['figures']:
+  pattern=r'!\['+re.escape(fig['figure_id'])+r'\]\([^\)]+\)\n\n([^\n]+)';before=re.findall(pattern,old);after=re.findall(pattern,new);assert len(before)==len(after)==1
+  ok=normalized(before[0])==normalized(after[0]);assert ok,fig['figure_id'];caps.append({'figure_id':fig['figure_id'],'caption_science_unchanged':ok,'original_asset_bytes':sha(OUT/fig['asset_path'])==fig['sha256']})
+ checks['figures_and_captions']=caps;assert all(c['original_asset_bytes'] for c in caps)
+ registry=load(OUT/'reproducibility/source-registry.original.json');mapping=load(OUT/'reproducibility/reference-map.json');previous=load(ROOT/'baseline24/reproducibility/citation-map.json')['original_to_display']
+ checks['references']={'count':len(mapping),'original28_all_preserved':set(previous)<=set(mapping),'new_source':'PHARM: DailyMed official label','original_numbering_retained':all(mapping[k]==v for k,v in previous.items())};assert len(mapping)==29 and checks['references']['original28_all_preserved']
+ anchors=set(re.findall(r'<a id="ref-([^"]+)"></a>',new));targets=set(re.findall(r'\]\(#ref-([^\)]+)\)',new));assert targets<=anchors
+ checks['citation_targets']={'broken':sorted(targets-anchors),'semantic_scope':'Selected units were reviewed against actual source roles; existing source records remain unchanged. Not every remote URL was freshly fetched.'}
+ for name in ['detailed-harness.UNCHANGED.md','execution-timeline.UNCHANGED.md']:
+  p=OUT/'reproducibility'/name;text=p.read_text(encoding='utf-8');ids=list(dict.fromkeys(re.findall(r'\]\(#ref-([^\)]+)\)',text)));tail='\n\n## 근거 연결\n\n'
+  for number in ids:
+   orig=next(k for k,v in mapping.items() if v==number);tail+='<a id="ref-'+number+'"></a>\n\n'+registry[orig]['title']+'\n\n'
+  if '## 근거 연결' not in text:p.write_text(text+tail,encoding='utf-8')
+ doc=fitz.open(pdf);bad_links=[];external=0
+ for page in doc:
+  for link in page.get_links():
+   if link['kind']==fitz.LINK_GOTO and not 0<=link.get('page',-1)<len(doc):bad_links.append({'page':page.number+1,'target':link.get('page')})
+   if link['kind']==fitz.LINK_URI:external+=1
+ first_text=doc[0].get_text();checks['first_page']={'recommendation_present':'route-01' in first_text,'source_yield_present':'91' in first_text and '100' in first_text,'target_structure_present':len(doc[0].get_image_info())==1,'no_selection_instruction':'사용자가' not in first_text};assert all(checks['first_page'].values())
+ checks['PDF_links']={'invalid_internal_destinations':bad_links,'external_links':external};assert not bad_links
+ text_all='\n'.join(p.get_text() for p in doc);doc.close()
+ checks['no_internal_authoring_leaks']={key:not re.search(pattern,new) for key,pattern in {'user_selection':r'사용자가\s*(선정|지정)|사용자\s*지정','instruction':r'프롬프트|동기.{0,12}생성|기존 두 문단|삭제하지 않는다','raw_hash':r'(?<![a-f0-9])[a-f0-9]{64}(?![a-f0-9])','unexpanded_fact_marker':r'\[F:|\[fact:|\[cite:','local_PC_path':r'[A-Z]:\\'}.items()};assert all(checks['no_internal_authoring_leaks'].values())
+ checks['critical_values']={x:x in new for x in ['66.17','80.66','89–90','57','22.83','23.83','82.95','77.70','77.59','79.80','0.117','0.8820']};assert all(checks['critical_values'].values())
+ checks['analysis4']={x:x in new for x in ['MOPAC 배좌 분석','EPI 물성의 해석 범위','Visualizer 관찰과 내부 측정','동일 기준별 하네스 비교']};assert all(checks['analysis4'].values())
+ trace=load(OUT/'reproducibility/Solar-sentence-provenance.json');flat=normalized(new);missing=[]
+ for unit in trace:
+  text=unit['source_text'];text=text.replace('[C9H11NO2, PubChem CID 2337]','').replace('0.8820414721228422','0.8820').replace('0.11658362440393955','0.117').replace('eval_loss','평가 손실').replace('r2','R²')
+  if normalized(text) not in flat:missing.append({'origin':unit['origin'],'source_block':unit.get('source_block'),'source_sentence_index':unit.get('sentence_index')})
+ checks['Solar_author_text']={'source_units':len(trace),'all_selected_scientific_units_in_report':not missing,'missing':missing,'code_authored_scientific_sentences':0};assert not missing
+ ledger=load(RUN/'cumulative-ledger-after.json');assert ledger['calls']==3 and ledger['retries']==0 and ledger['work_accounted_USD_VAT']<=.031 and ledger['project_cumulative_conservative_USD']<=1.50
+ raw=[]
+ for receipt in ledger['receipts']:
+  tid=receipt['name'];actual=sha(RUN/tid/'response.raw.json');assert actual==receipt['response_SHA256'];raw.append({'id':tid,'unchanged_raw':True,'finish_reason':receipt['finish_reason'],'attempts':receipt['attempts']})
+ checks['actual_calls']=raw;checks['cost']=ledger
+ seal=load(ROOT/'audit/baseline-seal.json');checks['sealed_scientific_inputs_unchanged']=all(sha(ROOT/k)==v for k,v in seal.items());assert checks['sealed_scientific_inputs_unchanged']
+ origin=ROOT.parent/'focused-report-improvement-20261218-01';checks['previous_work_folder_untouched']=all(sha(origin/k)==v for k,v in load(ROOT/'audit/source-seal.json').items());assert checks['previous_work_folder_untouched']
+ checks['Visualizer_additional_calculations']=0;checks['new_figures_or_measurements']=0;checks['page_limit']=None;checks['actual_pages']=checks['PDF']['pages'];checks['assignment20_met']=checks['actual_pages']<=20
+ checks['full_visual_review']='PENDING_ALL_PAGES';checks['scientific_review']='selected Solar units approved; rejected science/instructions excluded without rewriting; raw protocol failures retained in audit'
+ checks['DOCX_tables']=len(Document(docx).tables);save(RUN/'review/final-audit.json',checks)
+ print(json.dumps({'DOCX':checks['DOCX']['pass'],'PDF':checks['PDF']['pass'],'pages':checks['actual_pages'],'captions':len(caps),'images':13,'references':len(mapping),'original28_retained':True,'source_units':len(trace),'code_science_sentences':0,'cost_VAT':ledger['work_accounted_USD_VAT'],'project_total':ledger['project_cumulative_conservative_USD'],'visual_review':'PENDING'},ensure_ascii=True))
+if __name__=='__main__':main()

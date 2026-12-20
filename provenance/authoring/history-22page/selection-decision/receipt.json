@@ -1,0 +1,30 @@
+{
+  "name": "selection-decision",
+  "started_UTC": "2026-12-19T09:08:49.279638+00:00",
+  "attempts": 1,
+  "retries": 0,
+  "request_SHA256": "8d81a920366b7d599bc8c0d3a19c43edfd1db83a7abbf6651e965ee95a1385f6",
+  "free_credit_only": true,
+  "status": "RECEIVED",
+  "accounted_USD_VAT": 0.00920106,
+  "HTTP_status": 200,
+  "usage": {
+    "prompt_tokens": 11882,
+    "completion_tokens": 4000,
+    "total_tokens": 15882,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "finish_reason": "length",
+  "response_SHA256": "65ec2e96ac1921008d278052fef7e8fefd55e248ef19fe364cecd06a53d7f591",
+  "provider_model": "solar-pro4-260806",
+  "ended_UTC": "2026-12-19T09:09:14.261035+00:00"
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "block": "INTRO",
+    "type": "duplicate structured identifier moved to existing target fact table",
+    "raw": "[C9H11NO2, PubChem CID 2337]",
+    "scientific_identity_preserved": true
+  },
+  {
+    "block": "Y_METHOD",
+    "type": "code-owned numeric display precision",
+    "raw": "0.8820414721228422",
+    "display": "0.8820",
+    "raw_value_preserved_in_reproducibility": true,
+    "source": "checkpoint_eval/stored_eval_results"
+  },
+  {
+    "block": "Y_METHOD",
+    "type": "code-owned numeric display precision",
+    "raw": "0.11658362440393955",
+    "display": "0.117",
+    "raw_value_preserved_in_reproducibility": true,
+    "source": "checkpoint_eval/stored_eval_results"
+  },
+  {
+    "block": "Y_METHOD",
+    "type": "statistic field label only",
+    "raw": "eval_loss",
+    "display": "평가 손실"
+  },
+  {
+    "block": "Y_METHOD",
+    "type": "statistic field label only",
+    "raw": "r2",
+    "display": "R²"
+  },
+  {
+    "block": "Y_EVAL",
+    "type": "code-owned numeric display precision",
+    "raw": "0.8820414721228422",
+    "display": "0.8820",
+    "raw_value_preserved_in_reproducibility": true,
+    "source": "checkpoint_eval/stored_eval_results"
+  },
+  {
+    "block": "Y_EVAL",
+    "type": "code-owned numeric display precision",
+    "raw": "0.11658362440393955",
+    "display": "0.117",
+    "raw_value_preserved_in_reproducibility": true,
+    "source": "checkpoint_eval/stored_eval_results"
+  },
+  {
+    "block": "Y_EVAL",
+    "type": "statistic field label only",
+    "raw": "eval_loss",
+    "display": "평가 손실"
+  },
+  {
+    "block": "Y_EVAL",
+    "type": "statistic field label only",
+    "raw": "r2",
+    "display": "R²"
+  },
+  {
+    "type": "code-owned table field label",
+    "raw": "R2",
+    "display": "결정계수(R²)",
+    "data_values_changed": false
+  },
+  {
+    "type": "code-owned table field label",
+    "raw": "eval_loss",
+    "display": "평가 손실",
+    "data_values_changed": false
+  },
+  {
+    "type": "code-owned table field label",
+    "raw": "train_rows",
+    "display": "공개 표 학습 행 수",
+    "data_values_changed": false
+  },
+  {
+    "type": "code-owned table field label",
+    "raw": "test_rows",
+    "display": "공개 표 시험 행 수",
+    "data_values_changed": false
+  },
+  {
+    "type": "code-owned table field label",
+    "raw": "normalization_mean",
+    "display": "학습 수율 평균(분율)",
+    "data_values_changed": false
+  },
+  {
+    "type": "code-owned table field label",
+    "raw": "normalization_std",
+    "display": "학습 수율 표준편차(분율)",
+    "data_values_changed": false
+  },
+  {
+    "type": "code-owned table field label",
+    "raw": "saved_epochs",
+    "display": "저장 학습 에폭",
+    "data_values_changed": false
+  },
+  {
+    "type": "code-owned table field label",
+    "raw": "current_default_epochs",
+    "display": "공식 코드 기본 에폭",
+    "data_values_changed": false
+  }
+]

@@ -1,0 +1,106 @@
+{
+  "structural_pass": false,
+  "errors": [
+    "LITERAL_NUMBER: values/atom IDs/route IDs/versions must use fact references",
+    "LITERAL_STRUCTURE: SMILES",
+    "LITERAL_UNIT: recorded physical units are inserted by code"
+  ],
+  "review_flags": [],
+  "semantic_status": "PENDING_INDEPENDENT_REVIEW",
+  "fact_uses": [
+    {
+      "ref": "target#/name_ko",
+      "source": "target",
+      "pointer": "/name_ko",
+      "display": "벤조카인",
+      "unit": null,
+      "start": 97,
+      "end": 116
+    },
+    {
+      "ref": "mcmaster_procedure#/substrate",
+      "source": "mcmaster_procedure",
+      "pointer": "/substrate",
+      "display": "PABA",
+      "unit": null,
+      "start": 862,
+      "end": 883
+    },
+    {
+      "ref": "routes_and_steps#/all_routes/4/route_id",
+      "source": "routes_and_steps",
+      "pointer": "/all_routes/4/route_id",
+      "display": "route-05",
+      "unit": null,
+      "start": 1095,
+      "end": 1116
+    },
+    {
+      "ref": "mcmaster_procedure#/substrate",
+      "source": "mcmaster_procedure",
+      "pointer": "/substrate",
+      "display": "PABA",
+      "unit": null,
+      "start": 1376,
+      "end": 1397
+    },
+    {
+      "ref": "target#/name_ko",
+      "source": "target",
+      "pointer": "/name_ko",
+      "display": "벤조카인",
+      "unit": null,
+      "start": 1433,
+      "end": 1452
+    }
+  ],
+  "cited_IDs": [
+    "17",
+    "18",
+    "19",
+    "22"
+  ],
+  "table_placement": "CODE_OWNED",
+  "contract_version": "linkage-v4",
+  "raw_response_text_SHA256": "261680ecafe157455d76f9215cb5bce6803ed37ef7d4a5cb81a2eec139c79b19",
+  "scientific_errors": [],
+  "machine_normalization": [
+    {
+      "block": "L_PRIMARY",
+      "operation": "verified_identity_reference",
+      "literal": "벤조카인",
+      "alias": "target_name",
+      "count": 1
+    },
+    {
+      "block": "L_MCMASTER",
+      "operation": "verified_identity_reference",
+      "literal": "route-05",
+      "alias": "F6d12f6a725f6",
+      "count": 1
+    },
+    {
+      "block": "L_MCMASTER",
+      "operation": "verified_identity_reference",
+      "literal": "PABA",
+      "alias": "Fec207a6f70b8",
+      "count": 1
+    },
+    {
+      "block": "L_COURSE",
+      "operation": "verified_identity_reference",
+      "literal": "벤조카인",
+      "alias": "target_name",
+      "count": 1
+    },
+    {
+      "block": "L_COURSE",
+      "operation": "verified_identity_reference",
+      "literal": "PABA",
+      "alias": "Fec207a6f70b8",
+      "count": 1
+    }
+  ],
+  "protocol_raw_text_SHA256": "8bf9064c8e9da0b2290811b01c480eae09e490fadcb88d2b9d230f9e585451b9",
+  "public_scope": "Diagnostics only; failed prose fields omitted; full local record preserved"
+}

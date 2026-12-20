@@ -1,0 +1,138 @@
+{
+  "reviewer": "Codex source-based reviewer, independent of Solar author; no additional model call",
+  "full_report_approved": false,
+  "scope": "All six raw responses and automatic diagnostics compared; targeted exact failures and supported distinctions. No claim of exhaustive semantic certification of every sentence.",
+  "problems": [
+    {
+      "id": "SCI-01",
+      "category": "scientific fact mismatch",
+      "section": "S01",
+      "item": "ROUTES",
+      "raw_excerpt": "route-01과 route-02는 단일 단계로, 각각 [fact: Fa3cf8f60b82a]에서 [fact: target_name]으로 직접 변환된다.",
+      "finding": "The same Ethyl 4-nitrobenzoate fact is assigned to both routes. The stored route-02 precursor is Ethyl 4-acetamidobenzoate. This is a real source-association error, not a formatting defect.",
+      "evidence": [
+        "authoring/writer/data/evidence-units.json#/routes_and_steps/data/steps",
+        "authoring/writer/data/evidence-units.json#/mapping/data/atoms_and_components/0",
+        "authoring/writer/data/evidence-units.json#/mapping/data/atoms_and_components/2",
+        "authoring/writer/linkage.py#fact_comparison"
+      ],
+      "automatic_guard_detected": false,
+      "resolution": "Preserve raw output; reject full report; no manual rewrite"
+    },
+    {
+      "id": "VAL-01",
+      "category": "validator false positive",
+      "sections": [
+        "S01",
+        "S02",
+        "S03",
+        "S05"
+      ],
+      "finding": "table.T_TARGET /rows/3/필드 is the column label SMILES, but is catalogued as a structure. Mentioning the ordinary term triggers LITERAL_STRUCTURE: SMILES. It does not prove a wrong chemical structure.",
+      "evidence": [
+        "authoring/writer/fact_contract.py#_walk",
+        "authoring/writer/fact_contract.py#audit_literals",
+        "table.T_TARGET#/rows/3/필드"
+      ],
+      "resolution": "Recorded only. Validator and thresholds unchanged in this final trial."
+    },
+    {
+      "id": "FMT-01",
+      "category": "factually correct literal versus contract violation",
+      "sections": [
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "finding": "Direct 4-aminobenzoic-acid numbering, recorded OrgSyn/McMaster/pressure values, conformer numbers and the correct benzocaine SMILES/identity can trigger literal errors. Exact matching values are not automatically scientific errors; direct use still violates the code-owned fact protocol.",
+      "evidence": [
+        "authoring/writer/data/evidence-units.json#/primary_literature",
+        "authoring/writer/data/evidence-units.json#/mcmaster_procedure",
+        "inputs/benzocaine.json",
+        "authoring/writer/data/figure-manifest.json"
+      ],
+      "resolution": "No numeric normalization expansion, prose correction or bypass performed"
+    },
+    {
+      "id": "FMT-02",
+      "category": "response schema violation",
+      "section": "S06",
+      "finding": "Solar returned 16 item objects at the top level instead of under items. The captions object exists. The parser correctly rejects the schema, and subsequent missing-fragment/item/citation errors are cascading diagnostics rather than proof that those raw fields were absent.",
+      "evidence": [
+        "authoring/writer/skill/SKILL.md",
+        "authoring/writer/report_pipeline.py#decode_section_output",
+        "source_response_SHA256:b5afced14bcde705f7c32ab46b5fcd2fdf2b8bd8cd88431fd58529f17575a4cd"
+      ],
+      "resolution": "Flattened fields inspected for diagnosis only; no assembly or accepted response manufactured"
+    },
+    {
+      "id": "STYLE-01",
+      "category": "internal authoring instructions exposed",
+      "sections": [
+        "S01",
+        "S05",
+        "S06"
+      ],
+      "finding": "S01 MAPPING leaves atom notation to a code table, S05 H_MATCH/RUBRIC exposes code-table delegation, and S06 INTRO/SELECTION explicitly mentions not narrating personal motives/user instructions. These are report-style failures. The flat S06 schema also kept automatic semantic guards from inspecting its item bodies.",
+      "evidence": [
+        "source_response_SHA256:a0b0632e671bd7203317ea7296bebc01cc1eae35c8daf1eb975fbdc2761d4ff2",
+        "source_response_SHA256:e841bc5adfa0409458b84bfe4672abdc5fe91c0f0362ecea282a97bdd9088734",
+        "source_response_SHA256:b5afced14bcde705f7c32ab46b5fcd2fdf2b8bd8cd88431fd58529f17575a4cd"
+      ],
+      "resolution": "Not edited or accepted"
+    },
+    {
+      "id": "REVIEW-01",
+      "category": "terminology/cross-statement review unresolved",
+      "sections": [
+        "S03",
+        "S06"
+      ],
+      "finding": "S03 contains the misspelling ethyl p-aminobzoate and ends the lecture/model comparison with an overbroad same-reaction description. S06 uses 에틸 p-아미노벤조산염 for the neutral ester. These remain unresolved wording/meaning review points; no replacement sentences were authored.",
+      "evidence": [
+        "source_response_SHA256:9d8671708bdd579a91a04f7b64aad18bc090e01998d79040d400edde1363177c",
+        "source_response_SHA256:b5afced14bcde705f7c32ab46b5fcd2fdf2b8bd8cd88431fd58529f17575a4cd",
+        "inputs/benzocaine.json"
+      ]
+    }
+  ],
+  "supported_observations": [
+    {
+      "section": "S01",
+      "item": "MAPPING",
+      "result": "route-02 N-acetyl deprotection is stated correctly here, but conflicts with the ROUTES precursor sentence."
+    },
+    {
+      "section": "S02",
+      "item": "Y_INPUT",
+      "result": "Saved checkpoint settings and current defaults are separated; no claim that recorded inputs were truncated."
+    },
+    {
+      "section": "S02",
+      "item": "Y_STEPS",
+      "result": "Nitro reduction and N-acetyl deprotection are distinguished."
+    },
+    {
+      "section": "S03",
+      "item": "L_PRIMARY",
+      "result": "Recorded 3-atm diagram pressure is separated from uptake of three molecular equivalents; source-specific numeric values agree with stored records."
+    },
+    {
+      "section": "S04",
+      "item": "A_MOPAC/A_VISUAL/A_EXPOSURE",
+      "result": "Gas-phase isolated-molecule and intramolecular-geometry limits are maintained; no invented intermolecular measurement."
+    },
+    {
+      "section": "S05",
+      "item": "H_DIFF",
+      "result": "Both actual responses are explicitly acknowledged; missing request assistant role is not called a missing Pi response."
+    },
+    {
+      "section": "S06",
+      "item": "CONCLUSION/DEC_02_ADV",
+      "result": "N-acetyl deprotection and preservation of the existing ethyl ester are distinguished; route-01 priority is retained."
+    }
+  ],
+  "supported_observations_are_not_approved_report_blocks": true
+}

@@ -1,0 +1,114 @@
+"""Close this already executed run offline; never calls an API or rewrites prose."""
+from pathlib import Path
+import json, hashlib, shutil, datetime, re
+from review_sentence_units import split, blocks
+from build_source_reviewed import EXPECTED, data_format
+
+ROOT=Path(__file__).resolve().parents[1]
+RUN=ROOT/'runs/remaining-live-20261219-01'
+OUT=RUN/'document-reviewed'
+REP=OUT/'reproducibility'
+def load(p): return json.loads(p.read_text(encoding='utf-8-sig'))
+def save(p,x): p.write_text(json.dumps(x,ensure_ascii=False,indent=2),encoding='utf-8')
+def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+
+audit=load(RUN/'review/final-audit.json')
+assert audit['actual_pages']==22 and audit['DOCX']['pass'] and audit['PDF']['pass']
+trace=load(REP/'Solar-sentence-provenance.json')
+tests=[]
+def check(name, condition):
+    assert condition,name
+    tests.append({'test':name,'pass':True})
+check('all three raw response hashes remain bound to source review',all(sha(RUN/k/'response.raw.json')==v for k,v in EXPECTED.items()))
+check('source unit hashes and no scientific rewriting',all(hashlib.sha256(x['source_text'].encode()).hexdigest()==x['source_text_SHA256'] and not x['scientific_words_rewritten'] for x in trace))
+check('nested route array recovered independently of prose',isinstance(blocks('P01-narrative')['route_rows'],list))
+for bid,idx in [('INTRO',1),('EXECUTIVE',1),('CONCLUSION',2),('CONCLUSION',8)]:
+    check('excluded erroneous/editorial source unit '+bid+str(idx),not any(x.get('response')=='P01-narrative' and x.get('source_block')==bid and x.get('sentence_index')==idx for x in trace))
+check('misassigned P04 Y_TIME not selected',not any(x.get('response')=='P04-limits-style' and x.get('source_block')=='Y_TIME' for x in trace))
+review=load(RUN/'review/independent-source-review.json')
+check('strict raw protocol failures remain visible',review['raw_response_full_protocol_pass'] is False and all(not x['structural_pass'] for x in review['raw_contract_results'].values()))
+check('sentence splitting does not split decimal MP values',len(split('MP 66.17. Next 80.66.')[0])==2)
+context=load(ROOT/'base-evidence/context.json')
+check('numeric display comes from exact source',data_format('0.8820414721228422 / 0.11658362440393955','REGRESSION',context)=='0.8820 / 0.117')
+import copy
+bad=copy.deepcopy(context)
+bad['units']['checkpoint_eval']['data']['stored_eval_results']['r2']=0.9
+try:
+    data_format('0.11658362440393955','NEGATIVE',bad)
+except AssertionError:
+    check('changed numerical source is rejected',True)
+else: raise AssertionError('Changed source accepted')
+save(RUN/'review/postrun-regression.json',{'pass':True,'cases':tests,'network_calls':0})
+
+audit['full_visual_review']={'status':'PASS','reviewed_pages':list(range(1,23)),'method':'Viewed every final page PNG at document-reviewed/page-previews; checked tables, diagrams, captions, paragraph flow, margins, references and first-page summary.','observations':['No page-boundary clipping or overlapping tables observed.','Original GUI screenshot content is preserved, including its original viewport limits.','Some inherited technical English remains; Korean-centered report.','Whitespace on pages 1,13,17,22 retained; no forced page compression.'],'independent_reviewer':'Codex source/layout review; not an additional model call'}
+audit['PDF']['visual_review']='PASS_ALL_22_PAGES'
+audit['artifacts']={p.name:{'SHA256':sha(p),'bytes':p.stat().st_size} for p in [OUT/'benzocaine.REVIEWED.docx',OUT/'benzocaine.REVIEWED.pdf']}
+save(RUN/'review/final-audit.json',audit)
+
+for name in ['P01-narrative','P03-harness-method','P04-limits-style']:
+    dest=REP/'actual-requests-and-responses'/name
+    dest.mkdir(parents=True,exist_ok=True)
+    for p in (RUN/name).iterdir():
+        if p.is_file() and p.suffix in ['.json','.txt','.md']:
+            shutil.copy2(p,dest/p.name)
+for name in ['independent-source-review.json','postrun-regression.json','final-audit.json']:
+    shutil.copy2(RUN/'review'/name,REP/name)
+shutil.copy2(RUN/'cumulative-ledger-after.json',REP/'cumulative-ledger-after.json')
+shutil.copy2(ROOT/'authoring/writer/skill/SKILL.md',REP/'actual-writer-skill.used.md')
+
+comparison='''# 이전 24쪽 검토본과 변경 비교
+
+| 항목 | 이전 | 이번 검토본 | 보존·검증 |
+|---|---|---|---|
+| 분량 | 24쪽 | 22쪽 | 20쪽 기준 미충족; 강제 압축 없음 |
+| 선정 이유 | 내부 지시 표현·반복 포함 | 약학적 용도·아미노/에스터 구조·세 전략의 교육적 가치 | 실제 Solar 문장만 선택, 개인 동기 생성 없음 |
+| 첫 페이지 | 중복 요약 | route-01 우선 검토와 문헌 수율, 목표 정보·구조식 | 예측과 실험 수율 분리 |
+| 경로 비교·결론 | 우선순위 근거 분산 | 세 경로의 출발물질·단계·수율 표, 장단점·근거·실험 확인 표 | route-05 에스터화 절차와 전체 공급 경로 미검증 구분 |
+| 수율 모델 | 상세 필드·문체 혼재 | 실제 Yield-BERT 실행과 참고용 DRFP 구분, 정규화·평가 범위 보존 | 평가 통계는 표시 정밀도만 조정; 원시값 별도 보존 |
+| 추가 분석 | MOPAC/EPI/Visualizer/하네스 | 네 분석 모두 유지 | Visualizer 추가 측정·계산 0건 |
+| 하네스 | 16기준 및 실행 메타데이터 혼재 | 16기준·판정 수·문체 비교 유지 | 과거 각 1회 한계 유지; 긴 요청·해시는 재현 자료로 분리 |
+| 그림·캡션 | 13개 | 13개 | 원본 이미지 바이트 동일, 검증된 캡션 보존 |
+| 참고문헌 | 28개 | 29개 | 기존 번호 유지, 공식 DailyMed 1개 추가 |
+| 검증 | 기존 자료 | 원시 응답 형식 실패와 과학적 제외 사유 별도 기록 | 검증된 문장 단위만 병합, 임의 재작성 없음 |
+
+실제 응답 전체가 검증을 통과한 것은 아니다. JSON 구조 문제는 별도 처리했고, 근거 없는 온도·압력 차이 주장 및 내부 작성 지시는 해당 문장 단위로 제외했다. 이미 검증된 이전 Solar 문장을 재사용한 경우 출처와 해시를 기록했다. 원래 제출본·원시 응답·GitHub는 변경하지 않았다.
+'''
+(RUN/'review/comparison.md').write_text(comparison,encoding='utf-8')
+shutil.copy2(RUN/'review/comparison.md',REP/'comparison.md')
+(REP/'README.md').write_text('''# 재현·검증 자료
+
+- `context.original.json`: 원래 정밀도·입력 근거 및 참고문헌 연결.
+- `Solar-sentence-provenance.json`: 채택한 실제 Solar 문장·표 셀 58개와 원문 해시.
+- `excluded-or-relocated-units.json`: 제외·이동한 문장 및 제어 표식의 사유.
+- `detailed-harness.UNCHANGED.md`, `execution-timeline.UNCHANGED.md`: 본문에서 이동한 원래 실행 상세.
+- `actual-requests-and-responses/`: 변경하지 않은 실제 요청·응답 사본. 키는 포함하지 않음.
+- `actual-writer-skill.used.md`: 실제 호출 때 사용한 작성 스킬 사본.
+- `independent-source-review.json`: 출처별 과학적 검토와 원시 형식 실패.
+- `postrun-regression.json`, `final-audit.json`: 오프라인 회귀·보존·수치·인용·전체 페이지 검사.
+- `cumulative-ledger-after.json`: 사용량 기준 VAT 포함 보수적 비용. Console 실차감액은 별도 조회하지 않음.
+- `comparison.md`: 이전 24쪽 검토본과 변경 비교.
+
+자동 추가 호출·재시도 승인 없음. 원시 응답 전체의 프로토콜 통과를 주장하지 않는다.
+''',encoding='utf-8')
+
+account=ROOT/'accounting-current.json'
+if not (RUN/'accounting-before-close.json').exists(): shutil.copy2(account,RUN/'accounting-before-close.json')
+ledger=load(RUN/'cumulative-ledger-after.json')
+save(account,{'project_cumulative_conservative_USD':ledger['project_cumulative_conservative_USD'],'project_limit_USD':1.5,'remaining_USD':round(1.5-ledger['project_cumulative_conservative_USD'],8),'Solar_calls_this_stage':3,'further_calls_approved':False,'work_cost_USD_VAT':ledger['work_accounted_USD_VAT'],'actual_Console_debit':None,'ledger_source':'runs/remaining-live-20261219-01/cumulative-ledger-after.json'})
+
+status='''이번 승인 실행은 완료·종료되었다. Solar 3회, 재시도·추가 호출 0회. 사용량 기준 VAT 포함 $0.00638220, 프로젝트 누적 $1.47141200. 새 호출 승인은 없다. 최종 검토본: [PDF](runs/remaining-live-20261219-01/document-reviewed/benzocaine.REVIEWED.pdf) · [DOCX](runs/remaining-live-20261219-01/document-reviewed/benzocaine.REVIEWED.docx) · [검증 및 비교](runs/remaining-live-20261219-01/review/comparison.md). 22쪽이며 20쪽 기준은 미충족이다. 아래 준비 단계 안내는 실행 당시 기록이다. 다시 실행하지 않는다.
+'''
+for fname in ['README.md','SKILL.md']:
+    p=ROOT/fname
+    old=p.read_text(encoding='utf-8')
+    if '이번 승인 실행은 완료·종료되었다.' not in old:
+        if old.startswith('---\n'):
+            end=old.index('\n---',4)+4
+            old=old[:end]+'\n\n'+status+'\n'+old[end:]
+        else: old=status+'\n'+old
+        old=old.replace('현재는 오프라인이며 호출·계산은 미승인.','승인된 3회 작성 완료. 추가 호출·계산은 미승인.')
+        old=old.replace('**아직 실행 승인이 없다.** 이번 폴더에는 API 실행기가 없다.','**3회 실행은 완료·종료되었다.** 실행기는 attempt.claim과 비용 기록을 보존한다. 재실행하지 않는다.')
+        p.write_text(old,encoding='utf-8')
+(RUN/'README.md').write_text('# Solar 재현 보완 실행 결과\n\n'+status+'\n원시 응답은 모두 정상 종료(stop)했지만 전체 형식 검사는 실패했다. 이 실패를 유지한 채 문장 단위 독립 출처 검토로 통과한 실제 Solar 원문만 채택했다. 과학적 문장을 코드가 재작성하지 않았다. 형식 복구·사실 표·인용 연결·조판은 코드가 수행했다. 자세한 과학적 제외 사유와 추적 기록은 document-reviewed/reproducibility에 있다.\n\n전체 22쪽 시각 검사 및 기계 검사를 완료했다. 원본 그림 13개·캡션·추가 분석 4종·기존 참고문헌 28개를 보존하고 공식 DailyMed 출처를 추가했다. 기존 제출본과 GitHub는 변경하지 않았다.\n',encoding='utf-8')
+save(RUN/'final-summary.json',{'status':'REVIEW_READY','PDF':'document-reviewed/benzocaine.REVIEWED.pdf','DOCX':'document-reviewed/benzocaine.REVIEWED.docx','pages':22,'assignment20_met':False,'figures':13,'analyses':4,'references':29,'calls':3,'retries':0,'cost_USD_VAT':ledger['work_accounted_USD_VAT'],'project_USD':ledger['project_cumulative_conservative_USD'],'raw_full_protocol_pass':False,'selected_units_reviewed':True,'scientific_sentences_written_by_code':0,'original_submission_replaced':False,'GitHub_push':False,'audit':'review/final-audit.json'})
+print(json.dumps({'status':'CLOSED','regressions':len(tests),'pages':22,'cost':ledger['work_accounted_USD_VAT']},ensure_ascii=False))

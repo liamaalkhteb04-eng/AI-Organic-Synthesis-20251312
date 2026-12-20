@@ -1,5 +1,5 @@
 # Separate conversion/validation environment. Install outside the submission package;
-# the actual isolated environment path is recorded in REPRODUCIBILITY-REVIEW.md.
+# environment requirements and supported platform are documented in references/environments.md.
 # Python 3.13. Word pagination/PDF export additionally requires Microsoft Word 16 COM.
 python-docx==1.2.0
 markdown-it-py==4.2.0

@@ -1,0 +1,14 @@
+{
+  "prior_project_USD": 1.59411062,
+  "work_accounted_USD_VAT": 0.04766553,
+  "project_cumulative_conservative_USD": 1.64177615,
+  "project_cap_USD": 2.0,
+  "remaining_reserved_USD_VAT": 0,
+  "status": "INDEPENDENT_SECTIONS_COMPLETED_WITH_VALIDATION_FAILURES",
+  "actual_Console_debit": null,
+  "calls": 6,
+  "retries": 0,
+  "Paid_with_credits": null,
+  "Postpaid": null,
+  "closed": true
+}

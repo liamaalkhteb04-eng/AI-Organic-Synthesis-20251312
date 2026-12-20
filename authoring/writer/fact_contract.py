@@ -3,7 +3,7 @@ from collections import Counter
 from decimal import Decimal,InvalidOperation
 import hashlib,json,re
 
-VERSION='short-facts-layout-v3'
+VERSION='linkage-v4'
 FACT=re.compile(r'\[fact:\s*([^\]\n]+)\]')
 ITEM=re.compile(r'^\[\[item:([^\]\n]+)\]\][ \t]*\n(.*?)^\[\[/item\]\][ \t]*$',re.M|re.S)
 CAPTION=re.compile(r'^\[caption:\s*([^\]\n]+)\][ \t]*\n(.*?)^\[/caption\][ \t]*$',re.M|re.S)
@@ -60,7 +60,7 @@ class Contract:
   # Preserve descriptive aliases; add compact typed source keys where needed.
   for ref,fact in sorted(self.facts.items()):
    key=fact['pointer'].rsplit('/',1)[-1]
-   if fact['kind']=='identity' or key in {'route_id','step_id','atoms_visualizer_names','measurement_id','element','max_seq_length','num_train_epochs','evaluate_during_training'}:
+   if fact['kind']=='identity' or key in {'route_id','step_id','formula','rdkit_formula','atoms_visualizer_names','measurement_id','element','method','model','run','roles','containers','max_seq_length','num_train_epochs','evaluate_during_training'}:
     alias='F'+hashlib.sha256(ref.encode()).hexdigest()[:12]
     self.aliases[alias]=ref
   self._validate_layout()
@@ -152,7 +152,7 @@ class Contract:
 
  def audit_literals(self,section,text):
   errors=[];uses=[]
-  if self.config.get('authoring_protocol')=='short-facts-v3':
+  if self.config.get('authoring_protocol') in {'short-facts-v3','linkage-v4'}:
    for m in FACT.finditer(text):
     if m[1].strip() not in self.request_catalog(section):errors.append('UNLISTED_SHORT_ALIAS: '+m[1].strip())
   if re.search(r'`[^`\n]*\[fact:',text):errors.append('WRAPPED_FACT_REFERENCE: code formats facts; do not add inline code delimiters')
@@ -250,6 +250,7 @@ class Contract:
     item_ids=s.get('fragment_item_ownership',{}).get(tag,[i['id'] for i in s['items']]);parts=[]
     for item in item_ids:
      raw=r['items'][item]
+     if item in s.get('table_only_items',[]):continue
      # Only control syntax is removed. Literal wrong values are rejected before this step.
      prose=CAPTION.sub('',raw);prose=LEGACY_CAPTION.sub('',prose);prose=re.sub(r'^\[table:[^\]]+\][ \t]*$','',prose,flags=re.M).strip()
      for para in clean(prose).split('\n\n'):
@@ -257,13 +258,17 @@ class Contract:
       if len(key)>50 and key in paragraphs and paragraphs[key]!=s['id']:raise ValueError('Duplicate prose across sections')
       paragraphs[key]=s['id']
      rendered,ledger=self.expand(s,prose,s['id']+'/'+item)
+     body_start=len(parts)
      if item in self.config.get('display_titles',{}):parts.append('### '+self.config['display_titles'][item])
      parts.append(rendered);insertions+=ledger
      for entry in s['layout_plan']:
       if entry['after_item']!=item:continue
       ident=entry['id'];events.append({'section':s['id'],'after_item':item,**entry})
       if entry['type']=='table':
-       t=self.tables[ident];parts+=['### '+entry['title'],t['markdown'],' '.join('[cite: '+c+']' for c in t['cites'])];allcites.update(t['cites']);seen_t[ident]+=1
+       t=self.tables[ident];addition=['### '+entry['title'],t['markdown'],' '.join('[cite: '+c+']' for c in t['cites'])]
+       if entry.get('position')=='before':parts[body_start:body_start]=addition;body_start+=len(addition)
+       else:parts+=addition
+       allcites.update(t['cites']);seen_t[ident]+=1
       else:
        f=self.figures[ident];caption,ledger=self.expand(s,r['captions'][ident],s['id']+'/caption/'+ident);insertions+=ledger
        parts+=['!['+ident+']('+f['asset_path']+')',caption];seen_f[ident]+=1

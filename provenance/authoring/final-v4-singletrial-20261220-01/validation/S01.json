@@ -1,0 +1,342 @@
+{
+  "structural_pass": false,
+  "errors": [
+    "LITERAL_STRUCTURE: SMILES"
+  ],
+  "review_flags": [],
+  "semantic_status": "PENDING_INDEPENDENT_REVIEW",
+  "fact_uses": [
+    {
+      "ref": "target#/name_ko",
+      "source": "target",
+      "pointer": "/name_ko",
+      "display": "벤조카인",
+      "unit": null,
+      "start": 25,
+      "end": 44
+    },
+    {
+      "ref": "target#/name_ko",
+      "source": "target",
+      "pointer": "/name_ko",
+      "display": "벤조카인",
+      "unit": null,
+      "start": 45,
+      "end": 64
+    },
+    {
+      "ref": "mapping#/atoms_and_components/0/route_id",
+      "source": "mapping",
+      "pointer": "/atoms_and_components/0/route_id",
+      "display": "route-01",
+      "unit": null,
+      "start": 103,
+      "end": 124
+    },
+    {
+      "ref": "mapping#/atoms_and_components/2/route_id",
+      "source": "mapping",
+      "pointer": "/atoms_and_components/2/route_id",
+      "display": "route-02",
+      "unit": null,
+      "start": 126,
+      "end": 147
+    },
+    {
+      "ref": "mapping#/atoms_and_components/0/material_name",
+      "source": "mapping",
+      "pointer": "/atoms_and_components/0/material_name",
+      "display": "Ethyl 4-nitrobenzoate",
+      "unit": null,
+      "start": 160,
+      "end": 181
+    },
+    {
+      "ref": "target#/name_ko",
+      "source": "target",
+      "pointer": "/name_ko",
+      "display": "벤조카인",
+      "unit": null,
+      "start": 184,
+      "end": 203
+    },
+    {
+      "ref": "mapping#/atoms_and_components/4/route_id",
+      "source": "mapping",
+      "pointer": "/atoms_and_components/4/route_id",
+      "display": "route-05",
+      "unit": null,
+      "start": 215,
+      "end": 236
+    },
+    {
+      "ref": "mapping#/atoms_and_components/4/material_name",
+      "source": "mapping",
+      "pointer": "/atoms_and_components/4/material_name",
+      "display": "Acetic acid",
+      "unit": null,
+      "start": 252,
+      "end": 273
+    },
+    {
+      "ref": "mapping#/atoms_and_components/5/material_name",
+      "source": "mapping",
+      "pointer": "/atoms_and_components/5/material_name",
+      "display": "Ethanol",
+      "unit": null,
+      "start": 275,
+      "end": 296
+    },
+    {
+      "ref": "mapping#/atoms_and_components/7/material_name",
+      "source": "mapping",
+      "pointer": "/atoms_and_components/7/material_name",
+      "display": "4-Aminobenzoic acid (PABA)",
+      "unit": null,
+      "start": 321,
+      "end": 342
+    },
+    {
+      "ref": "target#/name_ko",
+      "source": "target",
+      "pointer": "/name_ko",
+      "display": "벤조카인",
+      "unit": null,
+      "start": 348,
+      "end": 367
+    },
+    {
+      "ref": "mapping#/atoms_and_components/0/route_id",
+      "source": "mapping",
+      "pointer": "/atoms_and_components/0/route_id",
+      "display": "route-01",
+      "unit": null,
+      "start": 666,
+      "end": 687
+    },
+    {
+      "ref": "mapping#/atoms_and_components/2/route_id",
+      "source": "mapping",
+      "pointer": "/atoms_and_components/2/route_id",
+      "display": "route-02",
+      "unit": null,
+      "start": 738,
+      "end": 759
+    },
+    {
+      "ref": "mapping#/atoms_and_components/4/route_id",
+      "source": "mapping",
+      "pointer": "/atoms_and_components/4/route_id",
+      "display": "route-05",
+      "unit": null,
+      "start": 799,
+      "end": 820
+    },
+    {
+      "ref": "mapping#/atoms_and_components/4/route_id",
+      "source": "mapping",
+      "pointer": "/atoms_and_components/4/route_id",
+      "display": "route-05",
+      "unit": null,
+      "start": 1543,
+      "end": 1564
+    },
+    {
+      "ref": "mapping#/atoms_and_components/0/route_id",
+      "source": "mapping",
+      "pointer": "/atoms_and_components/0/route_id",
+      "display": "route-01",
+      "unit": null,
+      "start": 2012,
+      "end": 2033
+    },
+    {
+      "ref": "mapping#/atoms_and_components/0/material_name",
+      "source": "mapping",
+      "pointer": "/atoms_and_components/0/material_name",
+      "display": "Ethyl 4-nitrobenzoate",
+      "unit": null,
+      "start": 2043,
+      "end": 2064
+    },
+    {
+      "ref": "target#/name_ko",
+      "source": "target",
+      "pointer": "/name_ko",
+      "display": "벤조카인",
+      "unit": null,
+      "start": 2066,
+      "end": 2085
+    },
+    {
+      "ref": "mapping#/atoms_and_components/2/route_id",
+      "source": "mapping",
+      "pointer": "/atoms_and_components/2/route_id",
+      "display": "route-02",
+      "unit": null,
+      "start": 2203,
+      "end": 2224
+    },
+    {
+      "ref": "mapping#/atoms_and_components/2/material_name",
+      "source": "mapping",
+      "pointer": "/atoms_and_components/2/material_name",
+      "display": "Ethyl 4-acetamidobenzoate",
+      "unit": null,
+      "start": 2234,
+      "end": 2255
+    },
+    {
+      "ref": "target#/name_ko",
+      "source": "target",
+      "pointer": "/name_ko",
+      "display": "벤조카인",
+      "unit": null,
+      "start": 2257,
+      "end": 2276
+    },
+    {
+      "ref": "mapping#/atoms_and_components/4/route_id",
+      "source": "mapping",
+      "pointer": "/atoms_and_components/4/route_id",
+      "display": "route-05",
+      "unit": null,
+      "start": 2394,
+      "end": 2415
+    },
+    {
+      "ref": "mapping#/atoms_and_components/5/material_name",
+      "source": "mapping",
+      "pointer": "/atoms_and_components/5/material_name",
+      "display": "Ethanol",
+      "unit": null,
+      "start": 2427,
+      "end": 2448
+    },
+    {
+      "ref": "mapping#/atoms_and_components/7/material_name",
+      "source": "mapping",
+      "pointer": "/atoms_and_components/7/material_name",
+      "display": "4-Aminobenzoic acid (PABA)",
+      "unit": null,
+      "start": 2450,
+      "end": 2471
+    },
+    {
+      "ref": "target#/name_ko",
+      "source": "target",
+      "pointer": "/name_ko",
+      "display": "벤조카인",
+      "unit": null,
+      "start": 2477,
+      "end": 2496
+    },
+    {
+      "ref": "mapping#/atoms_and_components/4/route_id",
+      "source": "mapping",
+      "pointer": "/atoms_and_components/4/route_id",
+      "display": "route-05",
+      "unit": null,
+      "start": 2602,
+      "end": 2623
+    }
+  ],
+  "cited_IDs": [
+    "D1",
+    "D12",
+    "D13",
+    "D14"
+  ],
+  "table_placement": "CODE_OWNED",
+  "contract_version": "linkage-v4",
+  "raw_response_text_SHA256": "01f94f4c245e213a469090ca493369250b9571aee88c85c25afbba403bbc2cbf",
+  "scientific_errors": [],
+  "machine_normalization": [
+    {
+      "block": "ROUTES",
+      "operation": "verified_identity_reference",
+      "literal": "벤조카인",
+      "alias": "target_name",
+      "count": 1
+    },
+    {
+      "block": "ROUTES",
+      "operation": "verified_identity_reference",
+      "literal": "route-01",
+      "alias": "F8acc1644ba89",
+      "count": 1
+    },
+    {
+      "block": "ROUTES",
+      "operation": "verified_identity_reference",
+      "literal": "route-02",
+      "alias": "Ffff1efaa8674",
+      "count": 1
+    },
+    {
+      "block": "ROUTES",
+      "operation": "verified_identity_reference",
+      "literal": "route-05",
+      "alias": "F03691d38e679",
+      "count": 1
+    },
+    {
+      "block": "MAPPING",
+      "operation": "verified_identity_reference",
+      "literal": "route-01",
+      "alias": "F8acc1644ba89",
+      "count": 1
+    },
+    {
+      "block": "MAPPING",
+      "operation": "verified_identity_reference",
+      "literal": "route-02",
+      "alias": "Ffff1efaa8674",
+      "count": 1
+    },
+    {
+      "block": "MAPPING",
+      "operation": "verified_identity_reference",
+      "literal": "route-05",
+      "alias": "F03691d38e679",
+      "count": 1
+    },
+    {
+      "block": "SUPPLY",
+      "operation": "verified_identity_reference",
+      "literal": "route-05",
+      "alias": "F03691d38e679",
+      "count": 1
+    },
+    {
+      "block": "DETAIL-route-01-step-01",
+      "operation": "verified_identity_reference",
+      "literal": "route-01",
+      "alias": "F8acc1644ba89",
+      "count": 1
+    },
+    {
+      "block": "DETAIL-route-02-step-01",
+      "operation": "verified_identity_reference",
+      "literal": "route-02",
+      "alias": "Ffff1efaa8674",
+      "count": 1
+    },
+    {
+      "block": "DETAIL-route-05-step-02",
+      "operation": "verified_identity_reference",
+      "literal": "route-05",
+      "alias": "F03691d38e679",
+      "count": 1
+    },
+    {
+      "block": "RESTORE-supply",
+      "operation": "verified_identity_reference",
+      "literal": "route-05",
+      "alias": "F03691d38e679",
+      "count": 1
+    }
+  ],
+  "protocol_raw_text_SHA256": "59d63582bae57412117609a7b2d20d23c48379648baf5023c9e8b1711ea92d85",
+  "public_scope": "Diagnostics only; failed prose fields omitted; full local record preserved"
+}

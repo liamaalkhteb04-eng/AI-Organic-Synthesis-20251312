@@ -1,0 +1,66 @@
+{
+  "report_mode": "assembled accepted Solar prose, not a single fresh run of the latest skill",
+  "last_three_calls": [
+    "P01-narrative",
+    "P03-harness-method",
+    "P04-limits-style"
+  ],
+  "earlier_responses": [
+    "language",
+    "selection-decision",
+    "visualizer"
+  ],
+  "stages": [
+    {
+      "stage": "actual request construction",
+      "files": [
+        "*/api-request.json",
+        "*/frozen-request.json"
+      ],
+      "skill": "../solar-three-call-skill.used.md; only SYSTEM_START/SYSTEM_END segment for the last three"
+    },
+    {
+      "stage": "real Solar responses",
+      "files": [
+        "*/response.raw.json",
+        "*/receipt.json"
+      ]
+    },
+    {
+      "stage": "accepted text and exclusions",
+      "files": [
+        "../previous-accepted-units.json",
+        "review/excluded-or-relocated-units.json",
+        "review/independent-source-review.json"
+      ]
+    },
+    {
+      "stage": "merge and formatting",
+      "files": [
+        "process-sources/build_source_reviewed.py.source.txt",
+        "process-sources/assemble_after_review.py.source.txt",
+        "review/data-formatting.json"
+      ]
+    },
+    {
+      "stage": "final route02 replacement",
+      "files": [
+        "../route02-reuse.json",
+        "selection-decision/response.raw.json"
+      ]
+    },
+    {
+      "stage": "final stored report and layout",
+      "files": [
+        "../../../report/manuscript.Solar-reviewed.md",
+        "../../../report/records/render-figures.json",
+        "../../../authoring/assemble_saved.py",
+        "../../final-report-preservation.json"
+      ]
+    }
+  ],
+  "limits": "Unchanged earlier baseline portions retain existing source indexes. This archive proves the final correction/merge chain and selected prior responses, not every historical API call. Archived prose is never a fresh-writing input.",
+  "earlier_baseline_response": "earlier-baseline-S04: retained MOPAC units only; other blocks not approved by this archive",
+  "adoption_index_raw_match_count": 58,
+  "route02_source_hash_artifact": "selection-decision/Solar-content.txt"
+}
